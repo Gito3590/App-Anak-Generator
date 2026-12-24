@@ -1,0 +1,89 @@
+{
+  "id": "pelangi-desa",
+  "emoji": "🌈",
+  "level": 2,
+  "category": "Alam & Sains",
+  "cover": "assets/book_covers/pelangi-desa.jpg",
+  "shortTitle": "Pelangi Desa",
+  "title": "Mengapa Pelangi Muncul?",
+  "titleEn": "Why Do Rainbows Appear?",
+  "moral": "Pesan Moral: Rasa ingin tahu membuka pintu ilmu pengetahuan yang menyenangkan.",
+  "moralEn": "Moral: Curiosity opens the door to joyful discovery.",
+  "discussion": "Warna pelangi mana yang paling kamu sukai?",
+  "discussionEn": "Which color of the rainbow is your favorite?",
+  "quiz": {
+    "q": "Dua hal apa yang membuat pelangi muncul?",
+    "qEn": "Which two things combine to make a rainbow?",
+    "opts": [
+      "Cahaya matahari & titik hujan",
+      "Malam gelap & angin",
+      "Es batu & pasir"
+    ],
+    "optsEn": [
+      "Sunlight & raindrops",
+      "Dark night & wind",
+      "Ice & sand"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": false,
+  "hasAiAudio": false,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/book_covers/pelangi-desa.jpg",
+      "audio": "",
+      "text": "Di di jendela depan rumah desa, Rian — pengamat cuaca cilik — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
+      "textEn": "In di jendela depan rumah desa, Rian started the day with a warm smile and a curious heart."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/book_covers/kupu-warna.jpg",
+      "audio": "",
+      "text": "Tiba-tiba, Rian melihat hujan turun tapi matahari bersinar. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/book_covers/layang-angin.jpg",
+      "audio": "",
+      "text": "Namun tidak lama kemudian, tiba-tiba garis warna-warni melengkung di langit. Situasi ini membuat Rian sempat terdiam dan berpikir sejenak.",
+      "textEn": "Soon after, a small challenge appeared. It made Rian pause and think carefully for a moment."
+    },
+    {
+      "mood": "sedih",
+      "img": "assets/book_covers/kebun-nenek.jpg",
+      "audio": "",
+      "text": "Pada awalnya, Rian bertanya kepada Kakak mengapa warna itu muncul. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/book_covers/apel-merah.jpg",
+      "audio": "",
+      "text": "Lalu teringat sebuah ide baik: Kakak menjelaskan tentang cahaya menembus titik hujan. Semangat Rian kembali menyala lebih terang!",
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/book_covers/lebah-sari.jpg",
+      "audio": "",
+      "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. Rian langsung menggambar pelangi tujuh warna di bukunya dengan penuh tawa dan rasa syukur.",
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/story_imgs/s3_p1.jpg",
+      "audio": "",
+      "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Rian sebuah pelajaran berharga untuk esok hari.",
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/story_imgs/s3_p2.jpg",
+      "audio": "",
+      "text": "Sorenya, Rian menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
+      "textEn": "That afternoon, Rian retold the whole adventure while sketching the favorite moment in a notebook."
+    }
+  ]
+}

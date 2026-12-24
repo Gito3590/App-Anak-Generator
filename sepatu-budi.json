@@ -1,0 +1,82 @@
+{
+  "id": "sepatu-budi",
+  "emoji": "👟",
+  "level": 1,
+  "category": "Petualangan",
+  "cover": "assets/book_covers/sepatu-budi.jpg",
+  "shortTitle": "Sepatu Budi",
+  "title": "Sepatu Merah Budi",
+  "titleEn": "Budi's Red Sneakers",
+  "moral": "Pesan Moral: Menaruh barang di tempatnya membuat kita mudah menemukannya.",
+  "moralEn": "Moral: Putting things in their place makes them easy to find.",
+  "discussion": "Di mana kamu menaruh sepatumu setelah pulang bermain?",
+  "discussionEn": "Where do you put your shoes after coming home?",
+  "quiz": {
+    "q": "Di mana Budi akhirnya menemukan sepatunya?",
+    "qEn": "Where did Budi finally find his sneaker?",
+    "opts": [
+      "Di balik rak buku",
+      "Di atas pohon",
+      "Di dalam kulkas"
+    ],
+    "optsEn": [
+      "Behind the bookshelf",
+      "Up in a tree",
+      "Inside the fridge"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": false,
+  "hasAiAudio": false,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/book_covers/sepatu-budi.jpg",
+      "audio": "",
+      "text": "Di di teras depan rumah, Budi — bocah ceria suka berlari — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
+      "textEn": "In di teras depan rumah, Budi started the day with a warm smile and a curious heart."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/book_covers/bebek-lala.jpg",
+      "audio": "",
+      "text": "Tiba-tiba, Budi siap berangkat main ke taman. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/book_covers/gigi-rara.jpg",
+      "audio": "",
+      "text": "Namun tidak lama kemudian, satu sepatu merahnya hilang entah ke mana. Situasi ini membuat Budi sempat terdiam dan berpikir sejenak.",
+      "textEn": "Soon after, a small challenge appeared. It made Budi pause and think carefully for a moment."
+    },
+    {
+      "mood": "sedih",
+      "img": "assets/book_covers/kado-ibu.jpg",
+      "audio": "",
+      "text": "Pada awalnya, Budi mencari pelan ke bawah meja dan sofa. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/book_covers/angklung-sari.jpg",
+      "audio": "",
+      "text": "Lalu teringat sebuah ide baik: akhirnya ketemu di balik rak buku kesayangan. Semangat Budi kembali menyala lebih terang!",
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/book_covers/kereta-cilik.jpg",
+      "audio": "",
+      "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. Budi berjanji selalu merapikan sepatu di raknya dengan penuh tawa dan rasa syukur.",
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/book_covers/sampah-ajaib.jpg",
+      "audio": "",
+      "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Budi sebuah pelajaran berharga untuk esok hari.",
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+    }
+  ]
+}

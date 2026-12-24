@@ -1,0 +1,82 @@
+{
+  "id": "penyu-tiko",
+  "emoji": "🐢",
+  "level": 1,
+  "category": "Hewan",
+  "cover": "assets/book_covers/penyu-tiko.jpg",
+  "shortTitle": "Penyu Tiko",
+  "title": "Penyu Kecil yang Sabar",
+  "titleEn": "Tiko the Patient Little Turtle",
+  "moral": "Pesan Moral: Kesabaran dan usaha yang konsisten akan membawa kita sampai ke tujuan.",
+  "moralEn": "Moral: Patience and steady effort will carry us all the way to our goal.",
+  "discussion": "Pernahkah kamu gagal saat pertama mencoba sesuatu, lalu berhasil setelah mencoba lagi?",
+  "discussionEn": "Have you ever struggled on your first try, then succeeded after trying again?",
+  "quiz": {
+    "q": "Apa yang Tiko lakukan saat ombak mendorongnya mundur?",
+    "qEn": "What did Tiko do when the wave pushed him back?",
+    "opts": [
+      "Tarik napas & coba lagi",
+      "Langsung tidur di pasir",
+      "Pulang ke dalam telur"
+    ],
+    "optsEn": [
+      "Took a breath & tried again",
+      "Went to sleep on the sand",
+      "Went back into the egg"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": true,
+  "hasAiAudio": true,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/story_imgs/s1_p1.jpg",
+      "audio": "assets/audio/s1_p1.mp3",
+      "text": "Di sebuah pantai berpasir keemasan yang hangat, sebutir telur putih mulai retak perlahan. Dari dalamnya muncul seekor penyu hijau kecil bernama Tiko yang tersenyum lebar menyambut cahaya pagi pertamanya.",
+      "textEn": "On a warm golden sandy beach, a little white egg slowly began to crack. Out popped a tiny green sea turtle named Tiko, smiling brightly at his very first morning light."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/story_imgs/s1_p2.jpg",
+      "audio": "assets/audio/s1_p2.mp3",
+      "text": "Tiko melihat kilauan air laut biru di kejauhan. Dengan kaki siripnya yang mungil, ia mulai melangkah pelan melewati kerang warna-warni dan bintang laut yang ikut memperhatikan perjalanannya.",
+      "textEn": "Tiko spotted the sparkling blue ocean far ahead. With his tiny flippers, he crawled slowly past colorful seashells and starfish watching his journey."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/story_imgs/s1_p3.jpg",
+      "audio": "assets/audio/s1_p3.mp3",
+      "text": "Byur! Tiba-tiba ombak putih kecil datang dan mendorong tubuh Tiko sedikit mundur ke pasir. Tiko mengedipkan matanya, menarik napas dalam-dalam, lalu bertekad mencoba melangkah lagi tanpa menyerah.",
+      "textEn": "Splash! Suddenly a little white wave rolled in and pushed Tiko back onto the sand. He blinked, took a deep breath, and decided to keep trying without giving up."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/story_imgs/s1_p4.jpg",
+      "audio": "assets/audio/s1_p4.mp3",
+      "text": "Di dekat buih ombak, seekor kepiting merah ramah menghampiri Tiko sambil melambaikan capitnya. 'Ayo, Tiko! Sedikit lagi sampai ke air yang dalam. Aku yakin kamu pasti bisa!' ucap kepiting penuh semangat.",
+      "textEn": "Near the foamy waves, a friendly red crab waved his claw at Tiko. 'Come on, Tiko! Almost to the deep water. I know you can do it!' cheered the crab."
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/story_imgs/s1_p5.jpg",
+      "audio": "assets/audio/s1_p5.mp3",
+      "text": "Akhirnya, Tiko berhasil masuk ke dalam laut yang jernih dan sejuk! Untuk pertama kalinya, ia mengepakkan siripnya dan berenang bebas di antara sinar matahari keemasan serta kawanan ikan kecil.",
+      "textEn": "At last, Tiko reached the cool, clear ocean! For the first time, he flapped his flippers and swam freely through golden sunbeams and schools of little fish."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/story_imgs/s1_p6.jpg",
+      "audio": "assets/audio/s1_p6.mp3",
+      "text": "Tiko sangat bahagia karena tidak pernah menyerah. Kini ia bermain bersama teman-teman barunya: lumba-lumba ceria, ikan kuning lincah, dan gurita ramah di sekitar terumbu karang yang indah.",
+      "textEn": "Tiko felt so happy because he never gave up. Now he plays with his new friends: a cheerful dolphin, speedy yellow fish, and a kind octopus around the coral reef."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/book_covers/penyu-tiko.jpg",
+      "audio": "",
+      "text": "Saat matahari sore mulai terbenam di laut biru, Tiko beristirahat di balik terumbu karang yang tenang. Ia berbisik pelan dalam hati, 'Besok aku akan berenang lebih jauh dan tetap bersabar!'",
+      "textEn": "As the afternoon sun dipped over the blue sea, Tiko rested gently beside the calm coral reef. He whispered softly to himself, 'Tomorrow I will swim even farther and stay patient!'"
+    }
+  ]
+}

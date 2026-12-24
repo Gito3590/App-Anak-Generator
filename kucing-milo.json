@@ -1,0 +1,82 @@
+{
+  "id": "kucing-milo",
+  "emoji": "🐱",
+  "level": 1,
+  "category": "Budi Pekerti",
+  "cover": "assets/book_covers/kucing-milo.jpg",
+  "shortTitle": "Milo Berbagi",
+  "title": "Milo Belajar Berbagi",
+  "titleEn": "Milo Learns to Share",
+  "moral": "Pesan Moral: Berbagi mainan membuat waktu bermain menjadi dua kali lebih seru.",
+  "moralEn": "Moral: Sharing toys makes playtime twice as fun.",
+  "discussion": "Mainan apa yang paling suka kamu mainkan bersama teman atau saudara?",
+  "discussionEn": "Which toy do you love sharing most with friends or siblings?",
+  "quiz": {
+    "q": "Apa yang Milo bagikan kepada temannya?",
+    "qEn": "What did Milo share with his friend?",
+    "opts": [
+      "Bola benang merah",
+      "Sepatu hujan",
+      "Topi tidur"
+    ],
+    "optsEn": [
+      "A red yarn ball",
+      "Rain boots",
+      "A night cap"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": false,
+  "hasAiAudio": false,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/book_covers/kucing-milo.jpg",
+      "audio": "",
+      "text": "Di di ruang tamu hangat, Milo — kucing oranye kecil — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
+      "textEn": "In di ruang tamu hangat, Milo started the day with a warm smile and a curious heart."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/book_covers/pelangi-desa.jpg",
+      "audio": "",
+      "text": "Tiba-tiba, Milo menemukan bola benang merah baru. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/story_imgs/s3_p5.jpg",
+      "audio": "",
+      "text": "Namun tidak lama kemudian, teman kucingnya, Kiki, ikut ingin bermain. Situasi ini membuat Milo sempat terdiam dan berpikir sejenak.",
+      "textEn": "Soon after, a small challenge appeared. It made Milo pause and think carefully for a moment."
+    },
+    {
+      "mood": "sedih",
+      "img": "assets/story_imgs/s2_p4.jpg",
+      "audio": "",
+      "text": "Pada awalnya, awalnya Milo ragu dan memeluk bolanya. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/book_covers/bebek-lala.jpg",
+      "audio": "",
+      "text": "Lalu teringat sebuah ide baik: Ibu mengingatkan bahwa bermain berdua lebih seru. Semangat Milo kembali menyala lebih terang!",
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/book_covers/gigi-rara.jpg",
+      "audio": "",
+      "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. Milo menggulirkan bola ke Kiki dan mereka tertawa riang dengan penuh tawa dan rasa syukur.",
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/book_covers/sepatu-budi.jpg",
+      "audio": "",
+      "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Milo sebuah pelajaran berharga untuk esok hari.",
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+    }
+  ]
+}
