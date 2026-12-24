@@ -584,36 +584,84 @@
       </div>
     </div>
 
+    <!-- Lencana Juara Strip -->
+    <div id="learnBadgesWrap" class="bg-white/90 border border-purple-100 rounded-2xl p-3 sm:p-3.5 shadow-sm">
+      <div class="flex items-center justify-between gap-2 mb-2">
+        <span class="font-kid text-xs sm:text-sm font-bold text-[#2e1065]">🏅 Lencana Juara</span>
+        <span id="learnBadgeSummary" class="text-[11px] font-bold text-violet-700 bg-violet-50 border border-violet-200 px-2.5 py-0.5 rounded-full">0 / 6 Terbuka</span>
+      </div>
+      <div id="learnBadgesRow" class="flex flex-wrap gap-1.5"></div>
+    </div>
+
     <!-- Module Grid -->
     <div id="learnMenu" class="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
-      <button type="button" data-module="story" class="learn-mod-btn bg-white hover:bg-amber-50 border-2 border-purple-100 hover:border-amber-300 rounded-3xl p-4 sm:p-5 text-left shadow-sm transition active:scale-[0.98]">
-        <div class="w-12 h-12 rounded-2xl bg-purple-100 flex items-center justify-center text-2xl mb-3">📖</div>
-        <div class="font-kid text-base sm:text-lg font-bold text-[#2e1065]">Cerita Cerdas</div>
-        <div class="text-[11px] sm:text-xs text-slate-500 mt-0.5">30 buku cerita (7–9 hal) dibagi 3 level usia + ID/EN</div>
+      <button type="button" data-module="story" class="learn-mod-btn bg-white hover:bg-amber-50 border-2 border-purple-100 hover:border-amber-300 rounded-3xl p-4 sm:p-5 text-left shadow-sm transition active:scale-[0.98] flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-2xl bg-purple-100 flex items-center justify-center text-2xl mb-3">📖</div>
+          <div class="font-kid text-base sm:text-lg font-bold text-[#2e1065]">Cerita Cerdas</div>
+          <div class="text-[11px] sm:text-xs text-slate-500 mt-0.5">30 buku (7–9 hal) • 3 level + ID/EN</div>
+        </div>
+        <div class="mt-3 pt-2 border-t border-slate-100">
+          <div class="flex justify-between text-[10px] font-bold text-slate-500 mb-1"><span>Progres</span><span id="progText_story">0/30</span></div>
+          <div class="h-1.5 w-full bg-purple-100 rounded-full overflow-hidden"><div id="progBar_story" class="h-full bg-violet-600 rounded-full transition-all" style="width:0%"></div></div>
+        </div>
       </button>
-      <button type="button" data-module="lang" class="learn-mod-btn bg-white hover:bg-teal-50 border-2 border-teal-100 hover:border-purple-300 rounded-3xl p-4 sm:p-5 text-left shadow-sm transition active:scale-[0.98]">
-        <div class="w-12 h-12 rounded-2xl bg-teal-100 flex items-center justify-center text-2xl mb-3">🗣️</div>
-        <div class="font-kid text-base sm:text-lg font-bold text-[#2e1065]">4 Bahasa</div>
-        <div class="text-[11px] sm:text-xs text-slate-500 mt-0.5">Indonesia • Inggris • Arab • Mandarin</div>
+      <button type="button" data-module="lang" class="learn-mod-btn bg-white hover:bg-teal-50 border-2 border-teal-100 hover:border-purple-300 rounded-3xl p-4 sm:p-5 text-left shadow-sm transition active:scale-[0.98] flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-2xl bg-teal-100 flex items-center justify-center text-2xl mb-3">🗣️</div>
+          <div class="font-kid text-base sm:text-lg font-bold text-[#2e1065]">4 Bahasa</div>
+          <div class="text-[11px] sm:text-xs text-slate-500 mt-0.5">48 kartu • ID • EN • AR • ZH + Kuis</div>
+        </div>
+        <div class="mt-3 pt-2 border-t border-slate-100">
+          <div class="flex justify-between text-[10px] font-bold text-slate-500 mb-1"><span>Dikuasai</span><span id="progText_lang">0/48</span></div>
+          <div class="h-1.5 w-full bg-teal-100 rounded-full overflow-hidden"><div id="progBar_lang" class="h-full bg-teal-500 rounded-full transition-all" style="width:0%"></div></div>
+        </div>
       </button>
-      <button type="button" data-module="math" class="learn-mod-btn bg-white hover:bg-sky-50 border-2 border-sky-100 hover:border-sky-300 rounded-3xl p-4 sm:p-5 text-left shadow-sm transition active:scale-[0.98]">
-        <div class="w-12 h-12 rounded-2xl bg-sky-100 flex items-center justify-center text-2xl mb-3">🔢</div>
-        <div class="font-kid text-base sm:text-lg font-bold text-[#2e1065]">Kuis Hitung</div>
-        <div class="text-[11px] sm:text-xs text-slate-500 mt-0.5">Berhitung visual, tambah &amp; kurang interaktif</div>
+      <button type="button" data-module="math" class="learn-mod-btn bg-white hover:bg-sky-50 border-2 border-sky-100 hover:border-sky-300 rounded-3xl p-4 sm:p-5 text-left shadow-sm transition active:scale-[0.98] flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-2xl bg-sky-100 flex items-center justify-center text-2xl mb-3">🔢</div>
+          <div class="font-kid text-base sm:text-lg font-bold text-[#2e1065]">Kuis Hitung</div>
+          <div class="text-[11px] sm:text-xs text-slate-500 mt-0.5">15 misi (45 soal) • 3 level usia</div>
+        </div>
+        <div class="mt-3 pt-2 border-t border-slate-100">
+          <div class="flex justify-between text-[10px] font-bold text-slate-500 mb-1"><span>Misi Lulus</span><span id="progText_math">0/15</span></div>
+          <div class="h-1.5 w-full bg-sky-100 rounded-full overflow-hidden"><div id="progBar_math" class="h-full bg-sky-500 rounded-full transition-all" style="width:0%"></div></div>
+        </div>
       </button>
-      <button type="button" data-module="science" class="learn-mod-btn bg-white hover:bg-emerald-50 border-2 border-emerald-100 hover:border-emerald-300 rounded-3xl p-4 sm:p-5 text-left shadow-sm transition active:scale-[0.98]">
-        <div class="w-12 h-12 rounded-2xl bg-emerald-100 flex items-center justify-center text-2xl mb-3">🌍</div>
-        <div class="font-kid text-base sm:text-lg font-bold text-[#2e1065]">Sains (IPA)</div>
-        <div class="text-[11px] sm:text-xs text-slate-500 mt-0.5">Penjelasan singkat alam &amp; kuis pemahaman</div>
+      <button type="button" data-module="science" class="learn-mod-btn bg-white hover:bg-emerald-50 border-2 border-emerald-100 hover:border-emerald-300 rounded-3xl p-4 sm:p-5 text-left shadow-sm transition active:scale-[0.98] flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-2xl bg-emerald-100 flex items-center justify-center text-2xl mb-3">🌍</div>
+          <div class="font-kid text-base sm:text-lg font-bold text-[#2e1065]">Sains (IPA)</div>
+          <div class="text-[11px] sm:text-xs text-slate-500 mt-0.5">24 kartu &amp; kuis • 3 level alam</div>
+        </div>
+        <div class="mt-3 pt-2 border-t border-slate-100">
+          <div class="flex justify-between text-[10px] font-bold text-slate-500 mb-1"><span>Dikuasai</span><span id="progText_science">0/24</span></div>
+          <div class="h-1.5 w-full bg-emerald-100 rounded-full overflow-hidden"><div id="progBar_science" class="h-full bg-emerald-500 rounded-full transition-all" style="width:0%"></div></div>
+        </div>
       </button>
-      <button type="button" data-module="social" class="learn-mod-btn bg-white hover:bg-orange-50 border-2 border-orange-100 hover:border-orange-300 rounded-3xl p-4 sm:p-5 text-left shadow-sm transition active:scale-[0.98]">
-        <div class="w-12 h-12 rounded-2xl bg-orange-100 flex items-center justify-center text-2xl mb-3">🗺️</div>
-        <div class="font-kid text-base sm:text-lg font-bold text-[#2e1065]">Nusantara (IPS)</div>
-        <div class="text-[11px] sm:text-xs text-slate-500 mt-0.5">Budaya, kuliner &amp; karakter baik Indonesia</div>
+      <button type="button" data-module="social" class="learn-mod-btn bg-white hover:bg-orange-50 border-2 border-orange-100 hover:border-orange-300 rounded-3xl p-4 sm:p-5 text-left shadow-sm transition active:scale-[0.98] flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-2xl bg-orange-100 flex items-center justify-center text-2xl mb-3">🗺️</div>
+          <div class="font-kid text-base sm:text-lg font-bold text-[#2e1065]">Nusantara (IPS)</div>
+          <div class="text-[11px] sm:text-xs text-slate-500 mt-0.5">24 kartu budaya, kuliner &amp; peta</div>
+        </div>
+        <div class="mt-3 pt-2 border-t border-slate-100">
+          <div class="flex justify-between text-[10px] font-bold text-slate-500 mb-1"><span>Dikuasai</span><span id="progText_social">0/24</span></div>
+          <div class="h-1.5 w-full bg-orange-100 rounded-full overflow-hidden"><div id="progBar_social" class="h-full bg-orange-500 rounded-full transition-all" style="width:0%"></div></div>
+        </div>
       </button>
-      <button type="button" data-module="spell" class="learn-mod-btn bg-white hover:bg-purple-50 border-2 border-purple-100 hover:border-purple-300 rounded-3xl p-4 sm:p-5 text-left shadow-sm transition active:scale-[0.98]">
-        <div class="w-12 h-12 rounded-2xl bg-purple-100 flex items-center justify-center text-2xl mb-3">🔤</div>
-        <div class="font-kid text-base sm:text-lg font-bold text-[#2e1065]">Eja &amp; Tebak</div>
+      <button type="button" data-module="spell" class="learn-mod-btn bg-white hover:bg-pink-50 border-2 border-pink-100 hover:border-pink-300 rounded-3xl p-4 sm:p-5 text-left shadow-sm transition active:scale-[0.98] flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-2xl bg-pink-100 flex items-center justify-center text-2xl mb-3">🔤</div>
+          <div class="font-kid text-base sm:text-lg font-bold text-[#2e1065]">Eja &amp; Tebak</div>
+          <div class="text-[11px] sm:text-xs text-slate-500 mt-0.5">36 kata berjenjang • 3 level ejaan</div>
+        </div>
+        <div class="mt-3 pt-2 border-t border-slate-100">
+          <div class="flex justify-between text-[10px] font-bold text-slate-500 mb-1"><span>Sudah Dieja</span><span id="progText_spell">0/36</span></div>
+          <div class="h-1.5 w-full bg-pink-100 rounded-full overflow-hidden"><div id="progBar_spell" class="h-full bg-pink-500 rounded-full transition-all" style="width:0%"></div></div>
+        </div>
+      </button>
+    </div>
         <div class="text-[11px] sm:text-xs text-slate-500 mt-0.5">Susun huruf jadi kata seru sesuai tema</div>
       </button>
     </div>
@@ -2072,7 +2120,29 @@
         socIdx: 0,
         quizMath: null,
         spellCurrent: null,
-        spellTyped: ""
+        spellTyped: "",
+        modulesLoaded: false,
+        scienceData: [],
+        socialData: [],
+        langData: [],
+        mathMissions: [],
+        spellingData: [],
+        scienceDoneMap: {},
+        socialDoneMap: {},
+        langDoneMap: {},
+        mathDoneMap: {},
+        spellDoneMap: {},
+        sciLevel: "all",
+        socLevel: "all",
+        langCat: "Semua",
+        langSubMode: "card",
+        langQuizTarget: null,
+        mathLevel: "all",
+        activeMathMission: null,
+        mathQIdx: 0,
+        mathMissionScore: 0,
+        spellLevel: "all",
+        spellIdx: 0
       };
       try {
         const ls = localStorage.getItem("anak1_learn_v1");
@@ -2082,6 +2152,11 @@
           if (Array.isArray(p.customStories)) learnState.customStories = p.customStories;
           if (p.storyCompletedMap && typeof p.storyCompletedMap === "object") learnState.storyCompletedMap = p.storyCompletedMap;
           if (p.quizAnsweredMap && typeof p.quizAnsweredMap === "object") learnState.quizAnsweredMap = p.quizAnsweredMap;
+          if (p.scienceDoneMap && typeof p.scienceDoneMap === "object") learnState.scienceDoneMap = p.scienceDoneMap;
+          if (p.socialDoneMap && typeof p.socialDoneMap === "object") learnState.socialDoneMap = p.socialDoneMap;
+          if (p.langDoneMap && typeof p.langDoneMap === "object") learnState.langDoneMap = p.langDoneMap;
+          if (p.mathDoneMap && typeof p.mathDoneMap === "object") learnState.mathDoneMap = p.mathDoneMap;
+          if (p.spellDoneMap && typeof p.spellDoneMap === "object") learnState.spellDoneMap = p.spellDoneMap;
           const todayKey = new Date().toISOString().slice(0, 10);
           if (typeof p.dailyGoal === "number") learnState.dailyGoal = p.dailyGoal;
           if (p.dailyDate === todayKey) {
@@ -2108,7 +2183,12 @@
             dailyGoal: learnState.dailyGoal,
             dailyBonusClaimed: learnState.dailyBonusClaimed,
             storyCompletedMap: learnState.storyCompletedMap,
-            quizAnsweredMap: learnState.quizAnsweredMap
+            quizAnsweredMap: learnState.quizAnsweredMap,
+            scienceDoneMap: learnState.scienceDoneMap,
+            socialDoneMap: learnState.socialDoneMap,
+            langDoneMap: learnState.langDoneMap,
+            mathDoneMap: learnState.mathDoneMap,
+            spellDoneMap: learnState.spellDoneMap
           }));
         } catch (e) {
           try {
@@ -2116,13 +2196,87 @@
           } catch (e2) {}
         }
         document.getElementById("learnStarsCount").textContent = learnState.stars;
+        if (typeof updateLearnHubProgress === "function") updateLearnHubProgress();
         document.getElementById("learnSolvedCount").textContent = learnState.solved;
+      }
+
+
+      async function ensureModulesLoaded() {
+        if (learnState.modulesLoaded) return;
+        const v = "20261224b";
+        try {
+          const [sci, soc, lg, mt, sp] = await Promise.all([
+            fetch(`data/modules/science.json?v=${v}`, { cache: "no-store" }).then(r => r.json()),
+            fetch(`data/modules/social.json?v=${v}`, { cache: "no-store" }).then(r => r.json()),
+            fetch(`data/modules/multilang.json?v=${v}`, { cache: "no-store" }).then(r => r.json()),
+            fetch(`data/modules/math_missions.json?v=${v}`, { cache: "no-store" }).then(r => r.json()),
+            fetch(`data/modules/spelling.json?v=${v}`, { cache: "no-store" }).then(r => r.json()),
+          ]);
+          learnState.scienceData = sci;
+          learnState.socialData = soc;
+          learnState.langData = lg;
+          learnState.mathMissions = mt;
+          learnState.spellingData = sp;
+          learnState.modulesLoaded = true;
+        } catch (e) {
+          showToast("Gagal memuat data modul belajar. Pastikan dibuka via Vercel / web server.");
+        }
+      }
+
+      function updateLearnHubProgress() {
+        const storyDone = Object.keys(learnState.storyCompletedMap || {}).length;
+        const langDone = Object.keys(learnState.langDoneMap || {}).length;
+        const mathDone = Object.keys(learnState.mathDoneMap || {}).length;
+        const sciDone = Object.keys(learnState.scienceDoneMap || {}).length;
+        const socDone = Object.keys(learnState.socialDoneMap || {}).length;
+        const spellDone = Object.keys(learnState.spellDoneMap || {}).length;
+
+        const stats = [
+          ["story", storyDone, 30],
+          ["lang", langDone, 48],
+          ["math", mathDone, 15],
+          ["science", sciDone, 24],
+          ["social", socDone, 24],
+          ["spell", spellDone, 36],
+        ];
+        stats.forEach(([key, done, total]) => {
+          const txt = document.getElementById("progText_" + key);
+          const bar = document.getElementById("progBar_" + key);
+          if (txt) txt.textContent = `${Math.min(done, total)}/${total}`;
+          if (bar) bar.style.width = `${Math.min(100, Math.round((done / total) * 100))}%`;
+        });
+
+        const badges = [
+          { icon: "📚", name: "Kutu Buku", desc: "3 cerita", unlocked: storyDone >= 3 },
+          { icon: "🔬", name: "Peneliti Cilik", desc: "6 IPA", unlocked: sciDone >= 6 },
+          { icon: "🗺️", name: "Duta Nusantara", desc: "6 IPS", unlocked: socDone >= 6 },
+          { icon: "🗣️", name: "Polyglot Junior", desc: "10 kata", unlocked: langDone >= 10 },
+          { icon: "🧮", name: "Master Hitung", desc: "5 misi", unlocked: mathDone >= 5 },
+          { icon: "🔤", name: "Jago Mengeja", desc: "10 ejaan", unlocked: spellDone >= 10 },
+        ];
+        const unlockedCount = badges.filter(b => b.unlocked).length;
+        const sumEl = document.getElementById("learnBadgeSummary");
+        if (sumEl) sumEl.textContent = `${unlockedCount} / ${badges.length} Terbuka`;
+        const rowEl = document.getElementById("learnBadgesRow");
+        if (rowEl) {
+          rowEl.innerHTML = badges.map(b => `
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold border transition ${
+              b.unlocked
+                ? "bg-amber-50 border-amber-300 text-amber-800 shadow-sm"
+                : "bg-slate-50 border-slate-200 text-slate-400 opacity-75"
+            }" title="${b.name} (${b.desc})">
+              <span>${b.unlocked ? b.icon : "🔒"}</span>
+              <span>${b.name}</span>
+            </div>
+          `).join("");
+        }
       }
 
       function addReward(pts = 1, msg = "Hebat! +1 Bintang ⭐") {
         learnState.stars += pts;
         learnState.solved += 1;
         saveLearnStats();
+        updateLearnHubProgress();
         showToast(msg);
       }
 
@@ -2450,6 +2604,10 @@
         if (mod === "story") { learnState.storySubMode = "shelf"; learnState.storyPageIdx = 0; learnState.storyFlipDir = "next"; }
         else if (mod === "math") newMathQuiz();
         else if (mod === "spell") newSpellQuiz();
+        if (["lang", "math", "science", "social", "spell"].includes(mod) && !learnState.modulesLoaded) {
+          ensureModulesLoaded().then(() => renderLearnModule());
+          return;
+        }
         renderLearnModule();
       }
 
@@ -3036,73 +3194,257 @@ Nilai mood: ceria, penasaran, sedih, tegang, semangat, hangat.`;
             if (learnState.storyPageIdx < st.pages.length - 1) { stopStoryAutoPlay(false); learnState.storyFlipDir = "next"; learnState.storyPageIdx++; playFlipSfx(); renderLearnModule(); }
           });
         } else if (mod === "lang") {
-          const c = MULTI_LANG_CARDS[learnState.langIdx];
+          if (!learnState.modulesLoaded) {
+            cont.innerHTML = `<div class="py-12 text-center text-sm font-bold text-violet-700 animate-pulse">Memuat 48 kartu 4 Bahasa...</div>`;
+            ensureModulesLoaded().then(() => renderLearnModule());
+            return;
+          }
+          const cats = ["Semua", "Hewan", "Buah & Makanan", "Benda Sekolah", "Keluarga & Alam"];
+          const filtered = learnState.langCat === "Semua"
+            ? learnState.langData
+            : learnState.langData.filter(x => x.category === learnState.langCat);
+          if (learnState.langIdx >= filtered.length) learnState.langIdx = 0;
+          const c = filtered[learnState.langIdx] || learnState.langData[0];
+          const isMastered = Boolean(learnState.langDoneMap[c.id]);
+          const doneTotal = Object.keys(learnState.langDoneMap).length;
+
           const langTabs = [
             { id: "en", label: "🇬🇧 Inggris", word: c.en, sub: "Bahasa Inggris", code: "en-US" },
             { id: "ar", label: "🇸🇦 Arab", word: c.ar, sub: c.arLat, code: "ar-SA" },
             { id: "zh", label: "🇨🇳 Mandarin", word: c.zh, sub: c.zhPin, code: "zh-CN" }
           ];
           const cur = langTabs.find(t => t.id === learnState.langMode) || langTabs[0];
-          cont.innerHTML = `
-            <div class="max-w-lg mx-auto space-y-4 text-center">
-              <div class="flex justify-center gap-1.5 bg-slate-100 p-1 rounded-xl">
-                ${langTabs.map(t => `<button type="button" data-lm="${t.id}" class="lm-tab flex-1 py-2 rounded-lg text-xs font-bold transition ${learnState.langMode === t.id ? "bg-white text-violet-700 shadow-sm" : "text-slate-600"}">${t.label}</button>`).join("")}
+
+          const topControls = `
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap gap-1">
+                ${cats.map(cat => `<button type="button" data-lcat="${cat}" class="lcat-btn px-2.5 py-1 rounded-full text-[11px] font-bold border transition ${learnState.langCat === cat ? "bg-teal-600 border-teal-600 text-white" : "bg-white border-teal-200 text-teal-800 hover:bg-teal-50"}">${cat}</button>`).join("")}
               </div>
-              <div id="langCardBox" class="cursor-pointer bg-gradient-to-br from-teal-50 to-amber-50 border-4 border-teal-200 rounded-3xl p-8 space-y-3 shadow-sm transition active:scale-[0.98]">
-                <div class="text-7xl">${c.e}</div>
-                <div class="text-xs font-bold uppercase tracking-wider text-slate-400">${learnState.langFlipped ? cur.sub : "Bahasa Indonesia"}</div>
-                <div class="font-kid text-3xl sm:text-4xl font-bold text-[#2e1065]">${learnState.langFlipped ? cur.word : c.id}</div>
-                <div class="text-[11px] font-semibold text-violet-700 pt-1">${learnState.langFlipped ? "Ketuk untuk kembali ke Bahasa Indonesia" : "Ketuk kartu untuk balik ke " + cur.label}</div>
-              </div>
-              <div class="flex justify-center gap-2">
-                <button id="btnLangSpeakId" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">🔊 ID: ${c.id}</button>
-                <button id="btnLangSpeakTarget" type="button" class="px-3.5 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-bold">🔊 Dengar ${cur.label.split(" ")[1]}</button>
-              </div>
-              <div class="flex items-center justify-between pt-2">
-                <button id="btnLangPrev" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">‹ Sebelumnya</button>
-                <span class="text-xs font-semibold text-slate-500">Kartu ${learnState.langIdx + 1} / ${MULTI_LANG_CARDS.length}</span>
-                <button id="btnLangNext" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">Berikutnya ›</button>
-              </div>
+              <span class="px-2.5 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-[11px] font-bold">✅ ${doneTotal}/${learnState.langData.length}</span>
+            </div>
+            <div class="flex justify-center gap-1.5 bg-slate-100 p-1 rounded-xl">
+              <button type="button" data-lsm="card" class="lsm-btn flex-1 py-1.5 rounded-lg text-xs font-bold transition ${learnState.langSubMode === "card" ? "bg-white text-violet-700 shadow-sm" : "text-slate-600"}">🗂️ Kartu Belajar</button>
+              <button type="button" data-lsm="quiz" class="lsm-btn flex-1 py-1.5 rounded-lg text-xs font-bold transition ${learnState.langSubMode === "quiz" ? "bg-white text-violet-700 shadow-sm" : "text-slate-600"}">🎧 Kuis Tebak Kata</button>
             </div>
           `;
+
+          if (learnState.langSubMode === "card") {
+            cont.innerHTML = `
+              <div class="max-w-lg mx-auto space-y-3.5 text-center">
+                ${topControls}
+                <div class="flex justify-center gap-1.5 bg-slate-100 p-1 rounded-xl">
+                  ${langTabs.map(t => `<button type="button" data-lm="${t.id}" class="lm-tab flex-1 py-2 rounded-lg text-xs font-bold transition ${learnState.langMode === t.id ? "bg-white text-violet-700 shadow-sm" : "text-slate-600"}">${t.label}</button>`).join("")}
+                </div>
+                <div id="langCardBox" class="relative cursor-pointer bg-gradient-to-br from-teal-50 to-amber-50 border-4 border-teal-200 rounded-3xl p-7 space-y-2.5 shadow-sm transition active:scale-[0.98]">
+                  ${isMastered ? `<span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-emerald-100 border border-emerald-300 text-emerald-800 text-[10px] font-bold">✅ Dikuasai</span>` : ""}
+                  <div class="text-[10px] font-bold uppercase tracking-wider text-teal-700">${c.category}</div>
+                  <div class="text-7xl">${c.e}</div>
+                  <div class="text-xs font-bold uppercase tracking-wider text-slate-400">${learnState.langFlipped ? cur.sub : "Bahasa Indonesia"}</div>
+                  <div class="font-kid text-3xl sm:text-4xl font-bold text-[#2e1065]">${learnState.langFlipped ? cur.word : c.id_w}</div>
+                  <div class="text-[11px] font-semibold text-violet-700 pt-1">${learnState.langFlipped ? "Ketuk untuk kembali ke Bahasa Indonesia" : "Ketuk kartu untuk balik ke " + cur.label}</div>
+                </div>
+                <div class="flex flex-wrap justify-center gap-2">
+                  <button id="btnLangSpeakId" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">🔊 ID: ${c.id_w}</button>
+                  <button id="btnLangSpeakTarget" type="button" class="px-3.5 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-bold">🔊 Dengar ${cur.label.split(" ")[1]}</button>
+                  <button id="btnLangMaster" type="button" class="px-3.5 py-2 rounded-xl ${isMastered ? "bg-emerald-100 text-emerald-800" : "bg-amber-500 hover:bg-amber-600 text-white"} text-xs font-bold">${isMastered ? "✅ Bintang Maksimal (1/1)" : "⭐ Tandai Hapal (+1 ⭐)"}</button>
+                </div>
+                <div class="flex items-center justify-between pt-1">
+                  <button id="btnLangPrev" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">‹ Sebelumnya</button>
+                  <span class="text-xs font-semibold text-slate-500">Kartu ${learnState.langIdx + 1} / ${filtered.length}</span>
+                  <button id="btnLangNext" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">Berikutnya ›</button>
+                </div>
+              </div>
+            `;
+            document.getElementById("langCardBox").addEventListener("click", () => { learnState.langFlipped = !learnState.langFlipped; renderLearnModule(); });
+            document.getElementById("btnLangSpeakId").addEventListener("click", () => speakText(c.id_w, "id-ID"));
+            document.getElementById("btnLangSpeakTarget").addEventListener("click", () => speakText(cur.word, cur.code));
+            document.getElementById("btnLangMaster").addEventListener("click", () => {
+              if (!learnState.langDoneMap[c.id]) {
+                learnState.langDoneMap[c.id] = true;
+                addReward(1, `Hebat! "${c.id_w}" dikuasai (+1 Bintang ⭐)`);
+              } else {
+                showToast(`"${c.id_w}" sudah dikuasai • Bintang maksimal (1/1)`);
+              }
+              renderLearnModule();
+            });
+            document.getElementById("btnLangPrev").addEventListener("click", () => { learnState.langIdx = (learnState.langIdx - 1 + filtered.length) % filtered.length; learnState.langFlipped = false; renderLearnModule(); });
+            document.getElementById("btnLangNext").addEventListener("click", () => { learnState.langIdx = (learnState.langIdx + 1) % filtered.length; learnState.langFlipped = false; renderLearnModule(); });
+          } else {
+            // Quiz Mode
+            const qItem = learnState.langQuizTarget || filtered[Math.floor(Math.random() * filtered.length)];
+            learnState.langQuizTarget = qItem;
+            const qCur = [
+              { id: "en", label: "Inggris", word: qItem.en, sub: "English", code: "en-US" },
+              { id: "ar", label: "Arab", word: qItem.ar, sub: qItem.arLat, code: "ar-SA" },
+              { id: "zh", label: "Mandarin", word: qItem.zh, sub: qItem.zhPin, code: "zh-CN" }
+            ].find(t => t.id === learnState.langMode) || { id: "en", label: "Inggris", word: qItem.en, sub: "English", code: "en-US" };
+            const others = learnState.langData.filter(x => x.id !== qItem.id).sort(() => 0.5 - Math.random()).slice(0, 3);
+            const opts = [qItem, ...others].sort(() => 0.5 - Math.random());
+            const qMastered = Boolean(learnState.langDoneMap[qItem.id]);
+
+            cont.innerHTML = `
+              <div class="max-w-lg mx-auto space-y-3.5 text-center">
+                ${topControls}
+                <div class="flex justify-center gap-1.5 bg-slate-100 p-1 rounded-xl">
+                  ${langTabs.map(t => `<button type="button" data-lm="${t.id}" class="lm-tab flex-1 py-2 rounded-lg text-xs font-bold transition ${learnState.langMode === t.id ? "bg-white text-violet-700 shadow-sm" : "text-slate-600"}">${t.label}</button>`).join("")}
+                </div>
+                <div class="bg-teal-50 border-2 border-teal-200 rounded-3xl p-6 space-y-2.5">
+                  <div class="text-xs font-bold text-teal-700">Apa arti kata ${qCur.label} ini? ${qMastered ? "• ✅ Sudah Dikuasai" : ""}</div>
+                  <div class="font-kid text-3xl sm:text-4xl font-bold text-[#2e1065]">${qCur.word}</div>
+                  <div class="text-xs text-slate-500 font-semibold">${qCur.sub}</div>
+                  <button id="btnLangQuizSpeak" type="button" class="mt-1 px-4 py-1.5 rounded-xl bg-violet-600 text-white text-xs font-bold">🔊 Dengarkan</button>
+                </div>
+                <div class="grid grid-cols-2 gap-2.5">
+                  ${opts.map(o => `<button type="button" data-qid="${o.id}" class="lquiz-opt py-3.5 px-3 rounded-2xl border-2 border-slate-200 hover:border-teal-400 bg-white hover:bg-teal-50 font-kid text-base font-bold text-slate-800 transition active:scale-95">${o.e} ${o.id_w}</button>`).join("")}
+                </div>
+              </div>
+            `;
+            document.getElementById("btnLangQuizSpeak").addEventListener("click", () => speakText(qCur.word, qCur.code));
+            cont.querySelectorAll(".lquiz-opt").forEach(btn => btn.addEventListener("click", () => {
+              if (btn.dataset.qid === qItem.id) {
+                if (!learnState.langDoneMap[qItem.id]) {
+                  learnState.langDoneMap[qItem.id] = true;
+                  addReward(1, `Benar! ${qItem.e} ${qItem.id_w} (+1 Bintang ⭐)`);
+                } else {
+                  showToast(`Benar! "${qItem.id_w}" sudah dikuasai (Bintang tidak nambah lagi)`);
+                }
+                learnState.langQuizTarget = null;
+                renderLearnModule();
+              } else {
+                showToast("Belum tepat, coba dengarkan & pilih lagi!");
+              }
+            }));
+          }
+          cont.querySelectorAll(".lcat-btn").forEach(b => b.addEventListener("click", () => { learnState.langCat = b.dataset.lcat; learnState.langIdx = 0; learnState.langFlipped = false; learnState.langQuizTarget = null; renderLearnModule(); }));
+          cont.querySelectorAll(".lsm-btn").forEach(b => b.addEventListener("click", () => { learnState.langSubMode = b.dataset.lsm; learnState.langQuizTarget = null; renderLearnModule(); }));
           cont.querySelectorAll(".lm-tab").forEach(b => b.addEventListener("click", () => { learnState.langMode = b.dataset.lm; learnState.langFlipped = true; renderLearnModule(); }));
-          document.getElementById("langCardBox").addEventListener("click", () => { learnState.langFlipped = !learnState.langFlipped; renderLearnModule(); });
-          document.getElementById("btnLangSpeakId").addEventListener("click", () => speakText(c.id, "id-ID"));
-          document.getElementById("btnLangSpeakTarget").addEventListener("click", () => speakText(cur.word, cur.code));
-          document.getElementById("btnLangPrev").addEventListener("click", () => { learnState.langIdx = (learnState.langIdx - 1 + MULTI_LANG_CARDS.length) % MULTI_LANG_CARDS.length; learnState.langFlipped = false; renderLearnModule(); });
-          document.getElementById("btnLangNext").addEventListener("click", () => { learnState.langIdx = (learnState.langIdx + 1) % MULTI_LANG_CARDS.length; learnState.langFlipped = false; renderLearnModule(); });
         } else if (mod === "math") {
-          const q = learnState.quizMath;
-          cont.innerHTML = `
-            <div class="max-w-lg mx-auto text-center space-y-5">
-              <div class="bg-sky-50 border-2 border-sky-200 rounded-3xl p-6 space-y-3">
-                <div class="flex flex-wrap justify-center gap-1 text-3xl">${Array.from({ length: Math.min(q.a, 8) }).map(() => q.emoji).join("")} <span class="font-kid font-bold text-sky-600 mx-1">${q.op}</span> ${Array.from({ length: Math.min(q.b, 8) }).map(() => q.emoji).join("")}</div>
-                <div class="font-kid text-4xl font-bold text-[#2e1065]">${q.a} ${q.op} ${q.b} = ?</div>
+          if (!learnState.modulesLoaded) {
+            cont.innerHTML = `<div class="py-12 text-center text-sm font-bold text-violet-700 animate-pulse">Memuat 15 Misi Kuis Hitung...</div>`;
+            ensureModulesLoaded().then(() => renderLearnModule());
+            return;
+          }
+          const doneCount = Object.keys(learnState.mathDoneMap).length;
+          if (!learnState.activeMathMission) {
+            const mList = learnState.mathLevel === "all"
+              ? learnState.mathMissions
+              : learnState.mathMissions.filter(m => String(m.level) === String(learnState.mathLevel));
+            cont.innerHTML = `
+              <div class="max-w-3xl mx-auto space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    ${[["all","Semua (15)"],["1","Lv.1 Visual"],["2","Lv.2 +/-"],["3","Lv.3 Cerita & ×"]].map(([v,lbl]) =>
+                      `<button type="button" data-mlv="${v}" class="mlv-btn px-3 py-1.5 rounded-full text-xs font-bold border transition ${String(learnState.mathLevel) === v ? "bg-sky-600 border-sky-600 text-white" : "bg-white border-sky-200 text-sky-800 hover:bg-sky-50"}">${lbl}</button>`
+                    ).join("")}
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-800 text-xs font-bold">🏆 ${doneCount}/15 Misi • Maks 45 ⭐</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  ${mList.map(m => {
+                    const done = Boolean(learnState.mathDoneMap[m.id]);
+                    const lvCls = m.level === 1 ? "bg-emerald-100 text-emerald-800" : m.level === 2 ? "bg-sky-100 text-sky-800" : "bg-violet-100 text-violet-800";
+                    return `
+                      <button type="button" data-mid="${m.id}" class="math-mission-btn text-left p-4 rounded-2xl border-2 transition active:scale-[0.98] ${done ? "bg-emerald-50/70 border-emerald-300" : "bg-white border-sky-100 hover:border-sky-400 shadow-sm"}">
+                        <div class="flex items-center justify-between mb-2">
+                          <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${lvCls}">Lv.${m.level}</span>
+                          <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${done ? "bg-emerald-100 text-emerald-800" : "bg-amber-50 text-amber-800"}">${done ? "✅ 3/3 ⭐" : "0/3 ⭐"}</span>
+                        </div>
+                        <div class="text-3xl mb-1.5">${m.e}</div>
+                        <div class="font-kid text-sm font-bold text-[#2e1065] leading-snug">${m.title}</div>
+                        <div class="text-[11px] text-slate-500 mt-0.5">3 soal • ${done ? "Mode Latihan" : "+3 Bintang"}</div>
+                      </button>
+                    `;
+                  }).join("")}
+                </div>
               </div>
-              <div class="grid grid-cols-2 gap-3">
-                ${q.options.map(opt => `<button type="button" data-ans="${opt}" class="math-opt py-4 rounded-2xl border-2 border-slate-200 hover:border-sky-400 bg-white hover:bg-sky-50 font-kid text-2xl font-bold text-slate-800 transition active:scale-95">${opt}</button>`).join("")}
+            `;
+            cont.querySelectorAll(".mlv-btn").forEach(b => b.addEventListener("click", () => { learnState.mathLevel = b.dataset.mlv; renderLearnModule(); }));
+            cont.querySelectorAll(".math-mission-btn").forEach(b => b.addEventListener("click", () => {
+              const found = learnState.mathMissions.find(x => x.id === b.dataset.mid);
+              if (!found) return;
+              learnState.activeMathMission = found;
+              learnState.mathQIdx = 0;
+              learnState.mathMissionScore = 0;
+              renderLearnModule();
+            }));
+          } else {
+            const m = learnState.activeMathMission;
+            const q = m.qs[learnState.mathQIdx];
+            const alreadyDone = Boolean(learnState.mathDoneMap[m.id]);
+            cont.innerHTML = `
+              <div class="max-w-lg mx-auto text-center space-y-4">
+                <div class="flex items-center justify-between">
+                  <button type="button" id="btnMathBack" class="px-3 py-1.5 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-800 text-xs font-bold">← Daftar Misi</button>
+                  <span class="px-3 py-1 rounded-full text-[11px] font-bold ${alreadyDone ? "bg-emerald-100 text-emerald-800" : "bg-amber-50 text-amber-800"}">${alreadyDone ? "✅ Sudah Lulus (Mode Latihan)" : `Soal ${learnState.mathQIdx + 1} / ${m.qs.length}`}</span>
+                </div>
+                <div class="bg-sky-50 border-2 border-sky-200 rounded-3xl p-6 space-y-2.5">
+                  <div class="text-xs font-bold text-sky-700">${m.e} ${m.title}</div>
+                  <div class="text-3xl sm:text-4xl py-1">${q.visual}</div>
+                  <div class="font-kid text-lg sm:text-xl font-bold text-[#2e1065]">${q.q}</div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  ${q.opts.map(opt => `<button type="button" data-ans="${opt}" class="math-opt py-4 rounded-2xl border-2 border-slate-200 hover:border-sky-400 bg-white hover:bg-sky-50 font-kid text-2xl font-bold text-slate-800 transition active:scale-95">${opt}</button>`).join("")}
+                </div>
               </div>
-            </div>
-          `;
-          cont.querySelectorAll(".math-opt").forEach(btn => btn.addEventListener("click", () => {
-            if (Number(btn.dataset.ans) === q.ans) {
-              addReward(1, "Benar sekali! +1 Bintang ⭐");
-              newMathQuiz(); renderLearnModule();
-            } else {
-              showToast("Belum tepat, coba hitung lagi ya!");
-            }
-          }));
+            `;
+            document.getElementById("btnMathBack").addEventListener("click", () => { learnState.activeMathMission = null; renderLearnModule(); });
+            cont.querySelectorAll(".math-opt").forEach(btn => btn.addEventListener("click", () => {
+              if (Number(btn.dataset.ans) === q.ans) {
+                if (learnState.mathQIdx + 1 < m.qs.length) {
+                  learnState.mathQIdx += 1;
+                  showToast("Benar! Lanjut ke soal berikutnya 🎉");
+                  renderLearnModule();
+                } else {
+                  if (!learnState.mathDoneMap[m.id]) {
+                    learnState.mathDoneMap[m.id] = true;
+                    addReward(3, `Misi "${m.title}" selesai! +3 Bintang ⭐`);
+                  } else {
+                    showToast(`Mantap! Misi "${m.title}" sudah dikuasai (Bintang maksimal 3/3)`);
+                  }
+                  learnState.activeMathMission = null;
+                  renderLearnModule();
+                }
+              } else {
+                showToast("Belum tepat, coba hitung lagi ya!");
+              }
+            }));
+          }
         } else if (mod === "science" || mod === "social") {
-          const list = mod === "science" ? SCIENCE_CARDS : SOCIAL_CARDS;
-          const idxKey = mod === "science" ? "sciIdx" : "socIdx";
-          const c = list[learnState[idxKey]];
-          const color = mod === "science" ? "emerald" : "orange";
+          if (!learnState.modulesLoaded) {
+            cont.innerHTML = `<div class="py-12 text-center text-sm font-bold text-violet-700 animate-pulse">Memuat 24 kartu ${mod === "science" ? "Sains (IPA)" : "Nusantara (IPS)"}...</div>`;
+            ensureModulesLoaded().then(() => renderLearnModule());
+            return;
+          }
+          const isSci = mod === "science";
+          const allList = isSci ? learnState.scienceData : learnState.socialData;
+          const doneMap = isSci ? learnState.scienceDoneMap : learnState.socialDoneMap;
+          const lvKey = isSci ? "sciLevel" : "socLevel";
+          const idxKey = isSci ? "sciIdx" : "socIdx";
+          const color = isSci ? "emerald" : "orange";
+          const curLv = learnState[lvKey] || "all";
+          const filtered = curLv === "all" ? allList : allList.filter(x => String(x.level) === String(curLv));
+          if (learnState[idxKey] >= filtered.length) learnState[idxKey] = 0;
+          const c = filtered[learnState[idxKey]] || allList[0];
+          const isMastered = Boolean(doneMap[c.id]);
+          const doneTotal = Object.keys(doneMap).length;
+          const lvLabels = isSci
+            ? [["all","Semua (24)"],["1","Lv.1 Tubuh"],["2","Lv.2 Hayati"],["3","Lv.3 Alam"]]
+            : [["all","Semua (24)"],["1","Lv.1 Karakter"],["2","Lv.2 Kuliner"],["3","Lv.3 Budaya"]];
+
           cont.innerHTML = `
-            <div class="max-w-2xl mx-auto space-y-4">
-              <div class="bg-${color}-50 border-2 border-${color}-200 rounded-3xl p-5 sm:p-6 space-y-2.5 text-center">
-                <div class="text-5xl">${c.e}</div>
+            <div class="max-w-2xl mx-auto space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap gap-1.5">
+                  ${lvLabels.map(([v,lbl]) => `<button type="button" data-flv="${v}" class="flv-btn px-3 py-1 rounded-full text-[11px] font-bold border transition ${String(curLv) === v ? `bg-${color}-600 border-${color}-600 text-white` : `bg-white border-${color}-200 text-${color}-800 hover:bg-${color}-50`}">${lbl}</button>`).join("")}
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-${color}-50 border border-${color}-200 text-${color}-800 text-[11px] font-bold">✅ ${doneTotal}/${allList.length} • Maks ${allList.length * 2} ⭐</span>
+              </div>
+              <div class="relative bg-${color}-50 border-2 border-${color}-200 rounded-3xl p-5 sm:p-6 space-y-2.5 text-center">
+                ${isMastered ? `<span class="absolute top-3.5 right-3.5 px-2.5 py-1 rounded-full bg-emerald-100 border border-emerald-300 text-emerald-800 text-[10px] font-bold">✅ Sudah Dikuasai (2/2 ⭐)</span>` : `<span class="absolute top-3.5 right-3.5 px-2.5 py-1 rounded-full bg-white/90 border border-amber-200 text-amber-800 text-[10px] font-bold">Lv.${c.level} • +2 ⭐</span>`}
+                <div class="text-5xl pt-2">${c.e}</div>
+                <div class="text-[10px] font-bold uppercase tracking-wider text-${color}-700">${c.category}</div>
                 <h3 class="font-kid text-xl sm:text-2xl font-bold text-[#2e1065]">${c.title}</h3>
-                <p class="text-sm text-slate-700 leading-relaxed text-left bg-white/80 rounded-2xl p-4">${c.fact}</p>
+                <p class="text-sm text-slate-700 leading-relaxed text-left bg-white/85 rounded-2xl p-4">${c.fact}</p>
                 <button id="btnFactRead" type="button" class="px-4 py-1.5 rounded-xl bg-${color}-600 text-white text-xs font-bold">🔊 Bacakan Penjelasan</button>
               </div>
               <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-3">
@@ -3113,44 +3455,95 @@ Nilai mood: ceria, penasaran, sedih, tegang, semangat, hangat.`;
               </div>
               <div class="flex items-center justify-between">
                 <button id="btnFactPrev" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">‹ Sebelumnya</button>
-                <span class="text-xs font-semibold text-slate-500">Materi ${learnState[idxKey] + 1} / ${list.length}</span>
+                <span class="text-xs font-semibold text-slate-500">Materi ${learnState[idxKey] + 1} / ${filtered.length}</span>
                 <button id="btnFactNext" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">Berikutnya ›</button>
               </div>
             </div>
           `;
+          cont.querySelectorAll(".flv-btn").forEach(b => b.addEventListener("click", () => { learnState[lvKey] = b.dataset.flv; learnState[idxKey] = 0; renderLearnModule(); }));
           document.getElementById("btnFactRead").addEventListener("click", () => speakText(`${c.title}. ${c.fact}`, "id-ID"));
           cont.querySelectorAll(".fact-opt").forEach(btn => btn.addEventListener("click", () => {
             if (btn.dataset.o === c.ans) {
-              addReward(1, "Pintar sekali! +1 Bintang ⭐");
-              learnState[idxKey] = (learnState[idxKey] + 1) % list.length;
+              if (!doneMap[c.id]) {
+                doneMap[c.id] = true;
+                addReward(2, `Pintar sekali! "${c.title}" dikuasai (+2 Bintang ⭐)`);
+              } else {
+                showToast("Benar! Kartu ini sudah dikuasai • Bintang maksimal (2/2)");
+              }
+              learnState[idxKey] = (learnState[idxKey] + 1) % filtered.length;
               renderLearnModule();
             } else {
               showToast("Yuk baca penjelasannya sekali lagi!");
             }
           }));
-          document.getElementById("btnFactPrev").addEventListener("click", () => { learnState[idxKey] = (learnState[idxKey] - 1 + list.length) % list.length; renderLearnModule(); });
-          document.getElementById("btnFactNext").addEventListener("click", () => { learnState[idxKey] = (learnState[idxKey] + 1) % list.length; renderLearnModule(); });
+          document.getElementById("btnFactPrev").addEventListener("click", () => { learnState[idxKey] = (learnState[idxKey] - 1 + filtered.length) % filtered.length; renderLearnModule(); });
+          document.getElementById("btnFactNext").addEventListener("click", () => { learnState[idxKey] = (learnState[idxKey] + 1) % filtered.length; renderLearnModule(); });
         } else if (mod === "spell") {
+          if (!learnState.modulesLoaded) {
+            cont.innerHTML = `<div class="py-12 text-center text-sm font-bold text-violet-700 animate-pulse">Memuat 36 kata Eja & Tebak...</div>`;
+            ensureModulesLoaded().then(() => renderLearnModule());
+            return;
+          }
+          const filtered = learnState.spellLevel === "all"
+            ? learnState.spellingData
+            : learnState.spellingData.filter(x => String(x.level) === String(learnState.spellLevel));
+          if (learnState.spellIdx >= filtered.length) learnState.spellIdx = 0;
+          const spItem = filtered[learnState.spellIdx] || learnState.spellingData[0];
+
+          if (!learnState.spellCurrent || learnState.spellCurrent.item.id !== spItem.id) {
+            const letters = spItem.w.toUpperCase().split("");
+            const extra = "AIUEOBKLMNPRSTG".split("");
+            const pool = letters.slice();
+            while (pool.length < letters.length + 2) pool.push(extra[Math.floor(Math.random() * extra.length)]);
+            for (let i = pool.length - 1; i > 0; i--) {
+              const j = Math.floor(Math.random() * (i + 1));
+              [pool[i], pool[j]] = [pool[j], pool[i]];
+            }
+            learnState.spellCurrent = { item: spItem, word: spItem.w.toUpperCase(), tiles: pool.map((ch, idx) => ({ id: idx, ch, used: false })) };
+            learnState.spellTyped = "";
+          }
           const sp = learnState.spellCurrent;
+          const isMastered = Boolean(learnState.spellDoneMap[spItem.id]);
+          const doneTotal = Object.keys(learnState.spellDoneMap).length;
           const slots = sp.word.split("").map((_, i) => `
             <div class="w-10 h-12 sm:w-12 sm:h-14 rounded-xl border-2 border-dashed border-purple-400 bg-purple-50 flex items-center justify-center font-kid text-2xl font-bold text-purple-900">
               ${learnState.spellTyped[i] || ""}
             </div>
           `).join("");
+
           cont.innerHTML = `
-            <div class="max-w-lg mx-auto text-center space-y-5">
-              <div class="text-7xl">${sp.item.e}</div>
-              <div class="text-xs font-bold text-slate-500">Susun huruf menjadi nama gambar di atas!</div>
+            <div class="max-w-lg mx-auto text-center space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap gap-1.5">
+                  ${[["all","Semua (36)"],["1","Lv.1 (3–4)"],["2","Lv.2 (5)"],["3","Lv.3 (6+)"]].map(([v,lbl]) =>
+                    `<button type="button" data-slv="${v}" class="slv-btn px-2.5 py-1 rounded-full text-[11px] font-bold border transition ${String(learnState.spellLevel) === v ? "bg-pink-600 border-pink-600 text-white" : "bg-white border-pink-200 text-pink-800 hover:bg-pink-50"}">${lbl}</button>`
+                  ).join("")}
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-pink-50 border border-pink-200 text-pink-800 text-[11px] font-bold">✅ ${doneTotal}/${learnState.spellingData.length}</span>
+              </div>
+              <div class="relative bg-pink-50/50 border-2 border-pink-200 rounded-3xl p-5 space-y-2">
+                ${isMastered ? `<span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-emerald-100 border border-emerald-300 text-emerald-800 text-[10px] font-bold">✅ Sudah Dieja</span>` : ""}
+                <div class="text-7xl">${sp.item.e}</div>
+                <div class="text-xs font-bold text-pink-700">Petunjuk: ${sp.item.hint}</div>
+              </div>
               <div class="flex flex-wrap justify-center gap-1.5">${slots}</div>
-              <div class="flex flex-wrap justify-center gap-2 pt-2">
+              <div class="flex flex-wrap justify-center gap-2 pt-1">
                 ${sp.tiles.map(t => `<button type="button" data-tid="${t.id}" ${t.used ? "disabled" : ""} class="spell-tile w-11 h-11 rounded-xl font-kid text-xl font-bold border-2 transition ${t.used ? "bg-slate-100 border-slate-100 text-slate-300" : "bg-white border-purple-200 hover:border-purple-500 text-slate-800 shadow-sm active:scale-95"}">${t.ch}</button>`).join("")}
               </div>
-              <div class="flex justify-center gap-2">
-                <button id="btnSpellReset" type="button" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">↺ Ulangi</button>
-                <button id="btnSpellSkip" type="button" class="px-4 py-2 rounded-xl bg-purple-100 hover:bg-purple-200 text-purple-800 text-xs font-bold">Kata Baru ›</button>
+              <div class="flex flex-wrap justify-center gap-2">
+                <button id="btnSpellSpeak" type="button" class="px-3.5 py-2 rounded-xl bg-violet-600 text-white text-xs font-bold">🔊 Dengar Kata</button>
+                <button id="btnSpellReset" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">↺ Ulangi</button>
+                <button id="btnSpellPrev" type="button" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">‹ Sebelumnya</button>
+                <button id="btnSpellSkip" type="button" class="px-3.5 py-2 rounded-xl bg-pink-100 hover:bg-pink-200 text-pink-800 text-xs font-bold">Berikutnya ›</button>
               </div>
+              <div class="text-[11px] font-semibold text-slate-500">Kata ${learnState.spellIdx + 1} / ${filtered.length}</div>
             </div>
           `;
+          cont.querySelectorAll(".slv-btn").forEach(b => b.addEventListener("click", () => { learnState.spellLevel = b.dataset.slv; learnState.spellIdx = 0; learnState.spellCurrent = null; renderLearnModule(); }));
+          document.getElementById("btnSpellSpeak").addEventListener("click", () => speakText(sp.word, "id-ID"));
+          document.getElementById("btnSpellReset").addEventListener("click", () => { learnState.spellCurrent = null; renderLearnModule(); });
+          document.getElementById("btnSpellPrev").addEventListener("click", () => { learnState.spellIdx = (learnState.spellIdx - 1 + filtered.length) % filtered.length; learnState.spellCurrent = null; renderLearnModule(); });
+          document.getElementById("btnSpellSkip").addEventListener("click", () => { learnState.spellIdx = (learnState.spellIdx + 1) % filtered.length; learnState.spellCurrent = null; renderLearnModule(); });
           cont.querySelectorAll(".spell-tile").forEach(btn => btn.addEventListener("click", () => {
             const t = sp.tiles.find(x => x.id === Number(btn.dataset.tid));
             if (!t || t.used || learnState.spellTyped.length >= sp.word.length) return;
@@ -3158,21 +3551,26 @@ Nilai mood: ceria, penasaran, sedih, tegang, semangat, hangat.`;
             learnState.spellTyped += t.ch;
             if (learnState.spellTyped.length === sp.word.length) {
               if (learnState.spellTyped === sp.word) {
-                addReward(2, `Keren! Ejaan "${sp.word}" benar! (+2 Bintang ⭐)`);
                 speakText(sp.word, "id-ID");
-                newSpellQuiz();
+                if (!learnState.spellDoneMap[spItem.id]) {
+                  learnState.spellDoneMap[spItem.id] = true;
+                  addReward(1, `Keren! Ejaan "${sp.word}" benar! (+1 Bintang ⭐)`);
+                } else {
+                  showToast(`Benar! "${sp.word}" sudah dikuasai (Bintang maksimal 1/1)`);
+                }
+                learnState.spellIdx = (learnState.spellIdx + 1) % filtered.length;
+                learnState.spellCurrent = null;
+                renderLearnModule();
+                return;
               } else {
-                showToast("Hampir benar! Yuk susun ulang.");
-                learnState.spellTyped = "";
-                sp.tiles.forEach(x => x.used = false);
+                showToast("Susunan huruf belum tepat, yuk coba ulang!");
+                learnState.spellCurrent = null;
+                renderLearnModule();
+                return;
               }
             }
             renderLearnModule();
           }));
-          document.getElementById("btnSpellReset").addEventListener("click", () => {
-            learnState.spellTyped = ""; sp.tiles.forEach(x => x.used = false); renderLearnModule();
-          });
-          document.getElementById("btnSpellSkip").addEventListener("click", () => { newSpellQuiz(); renderLearnModule(); });
         }
       }
 
