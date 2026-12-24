@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ips-01",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🇮🇩",
+    "title": "Bhinneka Tunggal Ika",
+    "fact": "Semboyan bangsa Indonesia artinya berbeda-beda tetapi tetap satu jua. Walau berbeda suku dan bahasa, kita tetap hidup rukun sebagai satu keluarga.",
+    "q": "Apa arti semboyan Bhinneka Tunggal Ika?",
+    "opts": [
+      "Berbeda-beda tetap satu",
+      "Sama semua tanpa beda",
+      "Menang sendiri"
+    ],
+    "ans": "Berbeda-beda tetap satu"
+  },
+  {
+    "id": "ips-02",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🤝",
+    "title": "Budaya Gotong Royong",
+    "fact": "Gotong royong artinya bekerja sama membantu sesama agar pekerjaan berat terasa ringan dan cepat selesai, misalnya kerja bakti membersihkan lingkungan.",
+    "q": "Manfaat gotong royong adalah?",
+    "opts": [
+      "Pekerjaan berat jadi ringan",
+      "Membuat pertengkaran",
+      "Bekerja sendirian"
+    ],
+    "ans": "Pekerjaan berat jadi ringan"
+  },
+  {
+    "id": "ips-03",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🙏",
+    "title": "3 Kata Ajaib Sehari-hari",
+    "fact": "Mengucapkan Tolong saat meminta bantuan, Maaf saat berbuat salah, dan Terima Kasih saat dibantu adalah tanda anak sopan dan disayangi.",
+    "q": "Kata apa yang kita ucapkan setelah dibantu?",
+    "opts": [
+      "Terima kasih",
+      "Pergi sana",
+      "Tidak mau"
+    ],
+    "ans": "Terima kasih"
+  },
+  {
+    "id": "ips-04",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "👩‍🏫",
+    "title": "Jasa Guru di Sekolah",
+    "fact": "Guru membimbing kita belajar membaca, berhitung, dan bersikap baik setiap hari. Menghormati guru membuat ilmu lebih mudah dipahami.",
+    "q": "Siapa yang membimbing kita belajar di sekolah?",
+    "opts": [
+      "Guru",
+      "Pilot",
+      "Koki"
+    ],
+    "ans": "Guru"
+  },
+  {
+    "id": "ips-05",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "👨‍⚕️",
+    "title": "Dokter & Perawat",
+    "fact": "Dokter dan perawat bertugas memeriksa serta merawat orang sakit agar cepat sembuh. Mereka juga mengingatkan kita hidup bersih dan sehat.",
+    "q": "Tugas utama dokter adalah?",
+    "opts": [
+      "Mengobati orang sakit",
+      "Memperbaiki kapal",
+      "Menanam padi"
+    ],
+    "ans": "Mengobati orang sakit"
+  },
+  {
+    "id": "ips-06",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🌾",
+    "title": "Petani Penghasil Padi",
+    "fact": "Nasi yang kita makan setiap hari berawal dari kerja keras petani di sawah. Karena itu kita sebaiknya menghabiskan makanan dan tidak menyisakannya.",
+    "q": "Siapa yang menanam padi untuk menjadi nasi?",
+    "opts": [
+      "Petani",
+      "Nelayan",
+      "Astronot"
+    ],
+    "ans": "Petani"
+  },
+  {
+    "id": "ips-07",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🚒",
+    "title": "Petugas Pemadam Kebakaran",
+    "fact": "Petugas pemadam kebakaran bekerja berani memadamkan api dan membantu warga yang terjebak bahaya atau banjir.",
+    "q": "Profesi apa yang bertugas memadamkan api?",
+    "opts": [
+      "Pemadam kebakaran",
+      "Pelukis",
+      "Penyanyi"
+    ],
+    "ans": "Pemadam kebakaran"
+  },
+  {
+    "id": "ips-08",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🗑️",
+    "title": "Membuang Sampah pada Tempatnya",
+    "fact": "Menjaga kebersihan sekolah dan rumah dimulai dari kebiasaan kecil membuang sampah pada tempatnya dan memilah sampah organik serta daur ulang.",
+    "q": "Di mana kita seharusnya membuang bungkus makanan?",
+    "opts": [
+      "Di tempat sampah",
+      "Di selokan",
+      "Di kolong meja"
+    ],
+    "ans": "Di tempat sampah"
+  },
+  {
+    "id": "ips-09",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🍛",
+    "title": "Rendang dari Sumatra Barat",
+    "fact": "Rendang adalah masakan khas Minangkabau yang dimasak perlahan dengan santan dan rempah. Rendang dikenal lezat hingga ke seluruh dunia.",
+    "q": "Rendang berasal dari daerah mana?",
+    "opts": [
+      "Sumatra Barat",
+      "Papua",
+      "Bali"
+    ],
+    "ans": "Sumatra Barat"
+  },
+  {
+    "id": "ips-10",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🍲",
+    "title": "Gudeg Manis dari Yogyakarta",
+    "fact": "Gudeg terbuat dari nangka muda yang dimasak lama bersama gula aren dan santan sehingga rasanya manis gurih dan warnanya cokelat keemasan.",
+    "q": "Bahan utama masakan gudeg adalah?",
+    "opts": [
+      "Nangka muda",
+      "Jagung manis",
+      "Singkong"
+    ],
+    "ans": "Nangka muda"
+  },
+  {
+    "id": "ips-11",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🐟",
+    "title": "Pempek dari Palembang",
+    "fact": "Pempek adalah makanan khas Palembang berbahan ikan dan tepung sagu yang disajikan bersama kuah cuko segar yang asam manis.",
+    "q": "Pempek merupakan kuliner khas kota?",
+    "opts": [
+      "Palembang",
+      "Bandung",
+      "Manado"
+    ],
+    "ans": "Palembang"
+  },
+  {
+    "id": "ips-12",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🥣",
+    "title": "Papeda dari Maluku & Papua",
+    "fact": "Papeda adalah bubur sagu kental khas Indonesia Timur. Biasanya disantap hangat bersama ikan kuah kuning yang kaya rempah.",
+    "q": "Papeda dibuat dari bahan apa?",
+    "opts": [
+      "Tepung sagu",
+      "Gandum",
+      "Kentang"
+    ],
+    "ans": "Tepung sagu"
+  },
+  {
+    "id": "ips-13",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🍜",
+    "title": "Soto dari Berbagai Daerah",
+    "fact": "Hampir setiap daerah di Indonesia punya soto sendiri, seperti Soto Lamongan, Soto Betawi, dan Coto Makassar dengan bumbu khas masing-masing.",
+    "q": "Kuah soto Betawi biasanya memakai?",
+    "opts": [
+      "Santan atau susu gurih",
+      "Sirup buah",
+      "Madu manis"
+    ],
+    "ans": "Santan atau susu gurih"
+  },
+  {
+    "id": "ips-14",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🍢",
+    "title": "Sate Madura yang Terkenal",
+    "fact": "Sate Madura adalah potongan daging ayam atau kambing yang ditusuk bambu, dibakar di atas arang, lalu disiram bumbu kacang gurih.",
+    "q": "Sate Madura umumnya disajikan dengan bumbu?",
+    "opts": [
+      "Bumbu kacang",
+      "Cokelat cair",
+      "Keju manis"
+    ],
+    "ans": "Bumbu kacang"
+  },
+  {
+    "id": "ips-15",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🏠",
+    "title": "Rumah Gadang Sumatra Barat",
+    "fact": "Rumah Gadang adalah rumah adat suku Minangkabau. Atapnya melengkung runcing ke atas seperti tanduk kerbau yang gagah.",
+    "q": "Atap Rumah Gadang berbentuk mirip apa?",
+    "opts": [
+      "Tanduk kerbau",
+      "Payung bulat",
+      "Segitiga rata"
+    ],
+    "ans": "Tanduk kerbau"
+  },
+  {
+    "id": "ips-16",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🛖",
+    "title": "Rumah Honai dari Papua",
+    "fact": "Rumah Honai memiliki dinding kayu bundar dan atap jerami tebal. Bentuknya dirancang untuk menjaga penghuni tetap hangat di pegunungan dingin.",
+    "q": "Mengapa atap Rumah Honai dibuat tebal?",
+    "opts": [
+      "Agar tetap hangat",
+      "Agar mudah terbang",
+      "Untuk berenang"
+    ],
+    "ans": "Agar tetap hangat"
+  },
+  {
+    "id": "ips-17",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🎶",
+    "title": "Angklung dari Jawa Barat",
+    "fact": "Angklung adalah alat musik tradisional dari bambu asal Jawa Barat. Cara memainkannya digoyangkan agar menghasilkan nada yang merdu dan harmonis.",
+    "q": "Alat musik angklung terbuat dari?",
+    "opts": [
+      "Bambu",
+      "Plastik",
+      "Kaca"
+    ],
+    "ans": "Bambu"
+  },
+  {
+    "id": "ips-18",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🎭",
+    "title": "Wayang Kulit Warisan Dunia",
+    "fact": "Wayang kulit dimainkan oleh seorang dalang di balik layar dengan lampu. Cerita wayang penuh pesan tentang kejujuran, keberanian, dan kebaikan.",
+    "q": "Orang yang memainkan wayang disebut?",
+    "opts": [
+      "Dalang",
+      "Masinis",
+      "Nahkoda"
+    ],
+    "ans": "Dalang"
+  },
+  {
+    "id": "ips-19",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🧵",
+    "title": "Batik Kebanggaan Indonesia",
+    "fact": "Batik dibuat dengan menggambar motif memakai lilin malam dan canting di atas kain. Setiap tanggal 2 Oktober diperingati sebagai Hari Batik Nasional.",
+    "q": "Alat untuk melukis lilin pada batik tulis disebut?",
+    "opts": [
+      "Canting",
+      "Gergaji",
+      "Kuas cat tembok"
+    ],
+    "ans": "Canting"
+  },
+  {
+    "id": "ips-20",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "💃",
+    "title": "Tari Saman dari Aceh",
+    "fact": "Tari Saman terkenal karena gerakan tangan dan tepukan dada para penari yang sangat cepat, serempak, dan kompak tanpa alat musik.",
+    "q": "Tari Saman berasal dari provinsi?",
+    "opts": [
+      "Aceh",
+      "Kalimantan Timur",
+      "Nusa Tenggara"
+    ],
+    "ans": "Aceh"
+  },
+  {
+    "id": "ips-21",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "⛵",
+    "title": "Perahu Pinisi Suku Bugis",
+    "fact": "Pinisi adalah kapal layar kayu tradisional karya pelaut ulung Sulawesi Selatan. Sejak dulu kapal ini dipakai mengarungi samudra Nusantara.",
+    "q": "Perahu Pinisi berasal dari suku pelaut di?",
+    "opts": [
+      "Sulawesi Selatan",
+      "Jawa Tengah",
+      "Sumatra Utara"
+    ],
+    "ans": "Sulawesi Selatan"
+  },
+  {
+    "id": "ips-22",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🦎",
+    "title": "Pulau Komodo di NTT",
+    "fact": "Komodo adalah kadal terbesar di dunia yang hanya hidup alami di Indonesia, tepatnya di Kepulauan Komodo, Nusa Tenggara Timur.",
+    "q": "Di provinsi mana Pulau Komodo berada?",
+    "opts": [
+      "Nusa Tenggara Timur",
+      "Jawa Barat",
+      "Riau"
+    ],
+    "ans": "Nusa Tenggara Timur"
+  },
+  {
+    "id": "ips-23",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🗺️",
+    "title": "Lima Pulau Besar Indonesia",
+    "fact": "Indonesia adalah negara kepulauan dengan ribuan pulau. Lima pulau terbesarnya adalah Sumatra, Jawa, Kalimantan, Sulawesi, dan Papua.",
+    "q": "Mana yang BUKAN termasuk 5 pulau besar Indonesia?",
+    "opts": [
+      "Pulau Madagaskar",
+      "Pulau Kalimantan",
+      "Pulau Sulawesi"
+    ],
+    "ans": "Pulau Madagaskar"
+  },
+  {
+    "id": "ips-24",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🦅",
+    "title": "Garuda Pancasila",
+    "fact": "Burung Garuda adalah lambang negara Indonesia. Di dadanya terdapat perisai berisi lima simbol sila Pancasila sebagai pedoman hidup rukun.",
+    "q": "Berapa jumlah sila dalam Pancasila?",
+    "opts": [
+      "5 sila",
+      "3 sila",
+      "7 sila"
+    ],
+    "ans": "5 sila"
+  }
+]

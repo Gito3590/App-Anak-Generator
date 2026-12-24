@@ -1,0 +1,617 @@
+[
+  {
+    "id": "mt-01",
+    "level": 1,
+    "e": "🍎",
+    "title": "Hitung Apel di Kebun",
+    "qs": [
+      {
+        "visual": "🍎🍎🍎",
+        "q": "Ada berapa apel di atas?",
+        "opts": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "ans": 3
+      },
+      {
+        "visual": "🍎🍎🍎🍎🍎",
+        "q": "Ada berapa apel sekarang?",
+        "opts": [
+          4,
+          5,
+          6,
+          3
+        ],
+        "ans": 5
+      },
+      {
+        "visual": "🍎🍎",
+        "q": "Ada berapa apel merah ini?",
+        "opts": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "ans": 2
+      }
+    ]
+  },
+  {
+    "id": "mt-02",
+    "level": 1,
+    "e": "⭐",
+    "title": "Bintang Malam Berkilau",
+    "qs": [
+      {
+        "visual": "⭐⭐⭐⭐",
+        "q": "Hitung bintang yang bersinar!",
+        "opts": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "ans": 4
+      },
+      {
+        "visual": "⭐⭐⭐⭐⭐⭐",
+        "q": "Berapa jumlah bintang ini?",
+        "opts": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "ans": 6
+      },
+      {
+        "visual": "⭐⭐⭐⭐⭐⭐⭐",
+        "q": "Ada berapa bintang di langit?",
+        "opts": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "ans": 7
+      }
+    ]
+  },
+  {
+    "id": "mt-03",
+    "level": 1,
+    "e": "🐟",
+    "title": "Ikan di Kolam Jernih",
+    "qs": [
+      {
+        "visual": "🐟🐟 + 🐟",
+        "q": "2 ikan datang 1 teman. Jadi berapa?",
+        "opts": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "ans": 3
+      },
+      {
+        "visual": "🐟 + 🐟🐟🐟",
+        "q": "1 ditambah 3 sama dengan?",
+        "opts": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "ans": 4
+      },
+      {
+        "visual": "🐟🐟 + 🐟🐟",
+        "q": "2 ikan + 2 ikan = ?",
+        "opts": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "ans": 4
+      }
+    ]
+  },
+  {
+    "id": "mt-04",
+    "level": 1,
+    "e": "🎈",
+    "title": "Balon Pesta Ulang Tahun",
+    "qs": [
+      {
+        "visual": "🎈🎈🎈 + 🎈🎈",
+        "q": "3 balon + 2 balon = ?",
+        "opts": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "ans": 5
+      },
+      {
+        "visual": "🎈🎈🎈🎈 − 🎈",
+        "q": "4 balon meletus 1. Sisa berapa?",
+        "opts": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "ans": 3
+      },
+      {
+        "visual": "🎈🎈🎈🎈🎈 − 🎈🎈",
+        "q": "5 balon terbang 2. Sisa berapa?",
+        "opts": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "ans": 3
+      }
+    ]
+  },
+  {
+    "id": "mt-05",
+    "level": 1,
+    "e": "🍪",
+    "title": "Kue Kering Hangat",
+    "qs": [
+      {
+        "visual": "🍪🍪🍪🍪 + 🍪🍪",
+        "q": "4 kue + 2 kue = ?",
+        "opts": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "ans": 6
+      },
+      {
+        "visual": "🍪🍪🍪🍪🍪 + 🍪🍪🍪",
+        "q": "5 kue + 3 kue = ?",
+        "opts": [
+          7,
+          8,
+          9,
+          6
+        ],
+        "ans": 8
+      },
+      {
+        "visual": "🍪🍪🍪🍪🍪🍪 − 🍪",
+        "q": "6 kue dimakan 1. Sisa berapa?",
+        "opts": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "ans": 5
+      }
+    ]
+  },
+  {
+    "id": "mt-06",
+    "level": 2,
+    "e": "➕",
+    "title": "Penjumlahan Cepat 10",
+    "qs": [
+      {
+        "visual": "6 + 4",
+        "q": "6 + 4 = ?",
+        "opts": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "ans": 10
+      },
+      {
+        "visual": "7 + 3",
+        "q": "7 + 3 = ?",
+        "opts": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "ans": 10
+      },
+      {
+        "visual": "5 + 5",
+        "q": "5 + 5 = ?",
+        "opts": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "ans": 10
+      }
+    ]
+  },
+  {
+    "id": "mt-07",
+    "level": 2,
+    "e": "➖",
+    "title": "Pengurangan Cermat",
+    "qs": [
+      {
+        "visual": "10 − 4",
+        "q": "10 − 4 = ?",
+        "opts": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "ans": 6
+      },
+      {
+        "visual": "9 − 5",
+        "q": "9 − 5 = ?",
+        "opts": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "ans": 4
+      },
+      {
+        "visual": "12 − 3",
+        "q": "12 − 3 = ?",
+        "opts": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "ans": 9
+      }
+    ]
+  },
+  {
+    "id": "mt-08",
+    "level": 2,
+    "e": "🚀",
+    "title": "Misi Angka Belasan",
+    "qs": [
+      {
+        "visual": "8 + 5",
+        "q": "8 + 5 = ?",
+        "opts": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "ans": 13
+      },
+      {
+        "visual": "9 + 6",
+        "q": "9 + 6 = ?",
+        "opts": [
+          14,
+          15,
+          16,
+          17
+        ],
+        "ans": 15
+      },
+      {
+        "visual": "7 + 7",
+        "q": "7 + 7 = ?",
+        "opts": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "ans": 14
+      }
+    ]
+  },
+  {
+    "id": "mt-09",
+    "level": 2,
+    "e": "🎯",
+    "title": "Kurang Belasan Seru",
+    "qs": [
+      {
+        "visual": "15 − 5",
+        "q": "15 − 5 = ?",
+        "opts": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "ans": 10
+      },
+      {
+        "visual": "14 − 6",
+        "q": "14 − 6 = ?",
+        "opts": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "ans": 8
+      },
+      {
+        "visual": "16 − 7",
+        "q": "16 − 7 = ?",
+        "opts": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "ans": 9
+      }
+    ]
+  },
+  {
+    "id": "mt-10",
+    "level": 2,
+    "e": "🏆",
+    "title": "Tantangan Puluhan",
+    "qs": [
+      {
+        "visual": "10 + 10",
+        "q": "10 + 10 = ?",
+        "opts": [
+          18,
+          19,
+          20,
+          22
+        ],
+        "ans": 20
+      },
+      {
+        "visual": "20 − 8",
+        "q": "20 − 8 = ?",
+        "opts": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "ans": 12
+      },
+      {
+        "visual": "13 + 7",
+        "q": "13 + 7 = ?",
+        "opts": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "ans": 20
+      }
+    ]
+  },
+  {
+    "id": "mt-11",
+    "level": 3,
+    "e": "📖",
+    "title": "Soal Cerita Pasar Buah",
+    "qs": [
+      {
+        "visual": "🍊 6 + 7",
+        "q": "Ibu beli 6 jeruk lalu beli lagi 7 jeruk. Totalnya berapa?",
+        "opts": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "ans": 13
+      },
+      {
+        "visual": "🍌 12 − 5",
+        "q": "Ada 12 pisang, dimakan 5 buah. Berapa sisanya?",
+        "opts": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "ans": 7
+      },
+      {
+        "visual": "🍓 8 + 8",
+        "q": "Dina punya 8 stroberi dan Raka punya 8. Digabung jadi?",
+        "opts": [
+          14,
+          15,
+          16,
+          17
+        ],
+        "ans": 16
+      }
+    ]
+  },
+  {
+    "id": "mt-12",
+    "level": 3,
+    "e": "🚌",
+    "title": "Penumpang Bus Sekolah",
+    "qs": [
+      {
+        "visual": "🚌 9 + 4",
+        "q": "Di bus ada 9 anak, naik lagi 4 anak. Sekarang ada berapa?",
+        "opts": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "ans": 13
+      },
+      {
+        "visual": "🚌 15 − 6",
+        "q": "Dari 15 anak, 6 turun di halte. Sisa berapa di bus?",
+        "opts": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "ans": 9
+      },
+      {
+        "visual": "🚌 11 + 9",
+        "q": "11 anak duduk, 9 anak baru naik. Totalnya?",
+        "opts": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "ans": 20
+      }
+    ]
+  },
+  {
+    "id": "mt-13",
+    "level": 3,
+    "e": "✖️",
+    "title": "Perkalian Kembar (×2)",
+    "qs": [
+      {
+        "visual": "2 × 3",
+        "q": "Ada 2 piring, tiap piring 3 kue. Totalnya?",
+        "opts": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "ans": 6
+      },
+      {
+        "visual": "2 × 4",
+        "q": "2 × 4 = ?",
+        "opts": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "ans": 8
+      },
+      {
+        "visual": "2 × 5",
+        "q": "2 × 5 = ?",
+        "opts": [
+          8,
+          9,
+          10,
+          12
+        ],
+        "ans": 10
+      }
+    ]
+  },
+  {
+    "id": "mt-14",
+    "level": 3,
+    "e": "🍀",
+    "title": "Perkalian Tiga (×3)",
+    "qs": [
+      {
+        "visual": "3 × 2",
+        "q": "3 kotak masing-masing berisi 2 pensil. Totalnya?",
+        "opts": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "ans": 6
+      },
+      {
+        "visual": "3 × 3",
+        "q": "3 × 3 = ?",
+        "opts": [
+          6,
+          8,
+          9,
+          12
+        ],
+        "ans": 9
+      },
+      {
+        "visual": "3 × 4",
+        "q": "3 × 4 = ?",
+        "opts": [
+          9,
+          10,
+          12,
+          15
+        ],
+        "ans": 12
+      }
+    ]
+  },
+  {
+    "id": "mt-15",
+    "level": 3,
+    "e": "👑",
+    "title": "Juara Hitung Hebat",
+    "qs": [
+      {
+        "visual": "25 − 10",
+        "q": "Budi punya 25 kelereng, diberikan 10 ke adik. Sisa?",
+        "opts": [
+          12,
+          14,
+          15,
+          16
+        ],
+        "ans": 15
+      },
+      {
+        "visual": "4 × 5",
+        "q": "4 keranjang masing-masing 5 apel. Jumlah apel?",
+        "opts": [
+          15,
+          18,
+          20,
+          25
+        ],
+        "ans": 20
+      },
+      {
+        "visual": "18 + 12",
+        "q": "18 + 12 = ?",
+        "opts": [
+          28,
+          29,
+          30,
+          32
+        ],
+        "ans": 30
+      }
+    ]
+  }
+]

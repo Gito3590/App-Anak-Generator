@@ -1,0 +1,254 @@
+[
+  {
+    "id": "sp-01",
+    "level": 1,
+    "e": "☀️",
+    "w": "PAGI",
+    "hint": "Waktu matahari terbit"
+  },
+  {
+    "id": "sp-02",
+    "level": 1,
+    "e": "📚",
+    "w": "BUKU",
+    "hint": "Benda yang dibaca di sekolah"
+  },
+  {
+    "id": "sp-03",
+    "level": 1,
+    "e": "🍎",
+    "w": "APEL",
+    "hint": "Buah merah manis & renyah"
+  },
+  {
+    "id": "sp-04",
+    "level": 1,
+    "e": "🐟",
+    "w": "IKAN",
+    "hint": "Hewan yang berenang di air"
+  },
+  {
+    "id": "sp-05",
+    "level": 1,
+    "e": "⚽",
+    "w": "BOLA",
+    "hint": "Mainan bulat untuk ditendang"
+  },
+  {
+    "id": "sp-06",
+    "level": 1,
+    "e": "🥛",
+    "w": "SUSU",
+    "hint": "Minuman putih bergizi tinggi"
+  },
+  {
+    "id": "sp-07",
+    "level": 1,
+    "e": "🍞",
+    "w": "ROTI",
+    "hint": "Menu sarapan empuk dari tepung"
+  },
+  {
+    "id": "sp-08",
+    "level": 1,
+    "e": "🪑",
+    "w": "MEJA",
+    "hint": "Tempat menaruh buku & piring"
+  },
+  {
+    "id": "sp-09",
+    "level": 1,
+    "e": "👀",
+    "w": "MATA",
+    "hint": "Indra tubuh untuk melihat"
+  },
+  {
+    "id": "sp-10",
+    "level": 1,
+    "e": "🤷",
+    "w": "BAHU",
+    "hint": "Bagian tubuh antara leher dan lengan"
+  },
+  {
+    "id": "sp-11",
+    "level": 1,
+    "e": "🐝",
+    "w": "MADU",
+    "hint": "Cairan manis buatan lebah"
+  },
+  {
+    "id": "sp-12",
+    "level": 1,
+    "e": "👩",
+    "w": "IBU",
+    "hint": "Sosok yang melahirkan dan menyayangi kita"
+  },
+  {
+    "id": "sp-13",
+    "level": 2,
+    "e": "🦁",
+    "w": "SINGA",
+    "hint": "Raja hutan bersurai tebal"
+  },
+  {
+    "id": "sp-14",
+    "level": 2,
+    "e": "🐘",
+    "w": "GAJAH",
+    "hint": "Hewan besar berbelalai panjang"
+  },
+  {
+    "id": "sp-15",
+    "level": 2,
+    "e": "🐢",
+    "w": "PENYU",
+    "hint": "Hewan laut bertempurung keras"
+  },
+  {
+    "id": "sp-16",
+    "level": 2,
+    "e": "🦆",
+    "w": "BEBEK",
+    "hint": "Hewan suka berenang bunyi kwek"
+  },
+  {
+    "id": "sp-17",
+    "level": 2,
+    "e": "🌧️",
+    "w": "HUJAN",
+    "hint": "Air yang turun dari awan gelap"
+  },
+  {
+    "id": "sp-18",
+    "level": 2,
+    "e": "🌙",
+    "w": "BULAN",
+    "hint": "Bersinar lembut di langit malam"
+  },
+  {
+    "id": "sp-19",
+    "level": 2,
+    "e": "🌳",
+    "w": "POHON",
+    "hint": "Tumbuhan tinggi berbatang kayu"
+  },
+  {
+    "id": "sp-20",
+    "level": 2,
+    "e": "🌸",
+    "w": "BUNGA",
+    "hint": "Bagian tumbuhan yang harum & indah"
+  },
+  {
+    "id": "sp-21",
+    "level": 2,
+    "e": "🏠",
+    "w": "RUMAH",
+    "hint": "Tempat tinggal bersama keluarga"
+  },
+  {
+    "id": "sp-22",
+    "level": 2,
+    "e": "💡",
+    "w": "LAMPU",
+    "hint": "Benda yang menerangi kamar gelap"
+  },
+  {
+    "id": "sp-23",
+    "level": 2,
+    "e": "🚢",
+    "w": "KAPAL",
+    "hint": "Kendaraan besar di lautan"
+  },
+  {
+    "id": "sp-24",
+    "level": 2,
+    "e": "🍚",
+    "w": "GARAM",
+    "hint": "Bumbu dapur yang rasanya asin"
+  },
+  {
+    "id": "sp-25",
+    "level": 3,
+    "e": "🐰",
+    "w": "KELINCI",
+    "hint": "Hewan bertelinga panjang suka wortel"
+  },
+  {
+    "id": "sp-26",
+    "level": 3,
+    "e": "🦒",
+    "w": "JERAPAH",
+    "hint": "Hewan berleher sangat panjang"
+  },
+  {
+    "id": "sp-27",
+    "level": 3,
+    "e": "🌈",
+    "w": "PELANGI",
+    "hint": "Tujuh warna lengkung sesudah hujan"
+  },
+  {
+    "id": "sp-28",
+    "level": 3,
+    "e": "⭐",
+    "w": "BINTANG",
+    "hint": "Benda langit berkelip di malam hari"
+  },
+  {
+    "id": "sp-29",
+    "level": 3,
+    "e": "🏫",
+    "w": "SEKOLAH",
+    "hint": "Tempat belajar bersama guru & teman"
+  },
+  {
+    "id": "sp-30",
+    "level": 3,
+    "e": "✏️",
+    "w": "PENSIL",
+    "hint": "Alat tulis dari kayu dan grafit"
+  },
+  {
+    "id": "sp-31",
+    "level": 3,
+    "e": "🍉",
+    "w": "SEMANGKA",
+    "hint": "Buah besar hijau di luar merah di dalam"
+  },
+  {
+    "id": "sp-32",
+    "level": 3,
+    "e": "🚂",
+    "w": "KERETA",
+    "hint": "Kendaraan panjang berjalan di atas rel"
+  },
+  {
+    "id": "sp-33",
+    "level": 3,
+    "e": "☀️",
+    "w": "MATAHARI",
+    "hint": "Bintang pusat tata surya yang terang"
+  },
+  {
+    "id": "sp-34",
+    "level": 3,
+    "e": "✈️",
+    "w": "PESAWAT",
+    "hint": "Kendaraan yang terbang tinggi di awan"
+  },
+  {
+    "id": "sp-35",
+    "level": 3,
+    "e": "🎵",
+    "w": "ANGKLUNG",
+    "hint": "Alat musik bambu dari Jawa Barat"
+  },
+  {
+    "id": "sp-36",
+    "level": 3,
+    "e": "🦎",
+    "w": "KOMODO",
+    "hint": "Kadal raksasa asli Indonesia"
+  }
+]

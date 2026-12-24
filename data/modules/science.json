@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ipa-01",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "☀️",
+    "title": "Kenapa Langit Terang di Siang Hari?",
+    "fact": "Cahaya matahari menyinari udara di sekitar bumi. Cahaya biru paling banyak tersebar di udara sehingga langit tampak biru cerah.",
+    "q": "Apa yang membuat langit terang saat siang?",
+    "opts": [
+      "Cahaya matahari",
+      "Lampu jalan",
+      "Bulan"
+    ],
+    "ans": "Cahaya matahari"
+  },
+  {
+    "id": "ipa-02",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "👀",
+    "title": "Fungsi Mata untuk Melihat",
+    "fact": "Mata menangkap cahaya dari benda di sekitar kita lalu mengirim gambar ke otak. Kita harus menjaga mata dengan membaca di tempat terang.",
+    "q": "Organ tubuh mana yang dipakai untuk melihat?",
+    "opts": [
+      "Telinga",
+      "Mata",
+      "Hidung"
+    ],
+    "ans": "Mata"
+  },
+  {
+    "id": "ipa-03",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "👂",
+    "title": "Bagaimana Kita Mendengar Suara?",
+    "fact": "Suara merambat lewat getaran di udara menuju telinga. Di dalam telinga ada gendang telinga yang ikut bergetar agar kita bisa mendengar.",
+    "q": "Indra apa yang menangkap getaran suara?",
+    "opts": [
+      "Telinga",
+      "Lidah",
+      "Kulit"
+    ],
+    "ans": "Telinga"
+  },
+  {
+    "id": "ipa-04",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🦷",
+    "title": "Mengapa Harus Sikat Gigi?",
+    "fact": "Sisa makanan manis menempel di gigi dan diubah kuman menjadi asam yang bisa melubangi gigi. Menyikat gigi pagi dan malam menjaga gigi tetap kuat.",
+    "q": "Kapan waktu terbaik menyikat gigi?",
+    "opts": [
+      "Pagi & malam",
+      "Hanya siang",
+      "Seminggu sekali"
+    ],
+    "ans": "Pagi & malam"
+  },
+  {
+    "id": "ipa-05",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "💧",
+    "title": "Air Sangat Penting bagi Tubuh",
+    "fact": "Lebih dari separuh tubuh kita berisi air. Minum air putih setiap hari membantu tubuh tetap segar, fokus belajar, dan tidak cepat lelah.",
+    "q": "Minuman paling sehat untuk tubuh setiap hari adalah?",
+    "opts": [
+      "Air putih",
+      "Minuman bersoda",
+      "Kopi manis"
+    ],
+    "ans": "Air putih"
+  },
+  {
+    "id": "ipa-06",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "👃",
+    "title": "Hidung sebagai Saringan Udara",
+    "fact": "Di dalam hidung terdapat rambut-rambut halus yang menyaring debu saat kita bernapas. Hidung juga membantu kita mencium bau harum bunga.",
+    "q": "Apa fungsi rambut halus di dalam hidung?",
+    "opts": [
+      "Menyaring debu",
+      "Membuat suara",
+      "Mengunyah makanan"
+    ],
+    "ans": "Menyaring debu"
+  },
+  {
+    "id": "ipa-07",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🧲",
+    "title": "Gaya Tarik Magnet",
+    "fact": "Magnet bisa menarik benda berbahan besi dan baja dari jarak dekat. Magnet tidak menarik benda dari plastik, kayu, atau kertas.",
+    "q": "Benda mana yang bisa ditarik magnet?",
+    "opts": [
+      "Penjepit kertas besi",
+      "Penghapus karet",
+      "Daun kering"
+    ],
+    "ans": "Penjepit kertas besi"
+  },
+  {
+    "id": "ipa-08",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🌑",
+    "title": "Kenapa Ada Bayangan?",
+    "fact": "Bayangan muncul saat cahaya terhalang oleh benda padat seperti tubuh kita atau pohon. Bentuk bayangan mengikuti bentuk benda penghalangnya.",
+    "q": "Kapan bayangan bisa terbentuk?",
+    "opts": [
+      "Saat cahaya terhalang benda",
+      "Saat ruangan gelap total",
+      "Saat tidur"
+    ],
+    "ans": "Saat cahaya terhalang benda"
+  },
+  {
+    "id": "ipa-09",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🌱",
+    "title": "Bagian Tumbuhan: Akar",
+    "fact": "Akar tumbuh di dalam tanah untuk menyerap air dan mineral. Akar juga berfungsi menopang batang agar tumbuhan tidak mudah roboh tertiup angin.",
+    "q": "Bagian tumbuhan mana yang menyerap air dari tanah?",
+    "opts": [
+      "Akar",
+      "Bunga",
+      "Buah"
+    ],
+    "ans": "Akar"
+  },
+  {
+    "id": "ipa-10",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🍃",
+    "title": "Daun adalah Dapur Tumbuhan",
+    "fact": "Daun berwarna hijau karena mengandung klorofil. Dengan bantuan sinar matahari, air, dan udara, daun memasak makanan untuk tumbuhan.",
+    "q": "Zat hijau pada daun disebut apa?",
+    "opts": [
+      "Klorofil",
+      "Kalsium",
+      "Protein"
+    ],
+    "ans": "Klorofil"
+  },
+  {
+    "id": "ipa-11",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🦋",
+    "title": "Metamorfosis Kupu-Kupu",
+    "fact": "Kupu-kupu mengalami empat tahap hidup: telur, ulat, kepompong, lalu berubah menjadi kupu-kupu bersayap indah yang membantu penyerbukan bunga.",
+    "q": "Tahap setelah ulat sebelum menjadi kupu-kupu adalah?",
+    "opts": [
+      "Kepompong",
+      "Telur",
+      "Biji"
+    ],
+    "ans": "Kepompong"
+  },
+  {
+    "id": "ipa-12",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🐸",
+    "title": "Katak Hidup di Dua Alam",
+    "fact": "Katak disebut hewan amfibi karena bisa hidup di air dan di darat. Saat masih berudu, katak bernapas dengan insang seperti ikan.",
+    "q": "Hewan yang hidup di air dan darat disebut?",
+    "opts": [
+      "Amfibi",
+      "Herbivora",
+      "Mamalia"
+    ],
+    "ans": "Amfibi"
+  },
+  {
+    "id": "ipa-13",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🐝",
+    "title": "Jasa Lebah bagi Bunga",
+    "fact": "Saat lebah mengisap nektar manis, serbuk sari menempel di kakinya dan terbawa ke bunga lain. Ini membantu bunga tumbuh menjadi buah.",
+    "q": "Apa yang diambil lebah dari bunga?",
+    "opts": [
+      "Nektar",
+      "Pasir",
+      "Air laut"
+    ],
+    "ans": "Nektar"
+  },
+  {
+    "id": "ipa-14",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🐢",
+    "title": "Tempurung Penyu & Kura-Kura",
+    "fact": "Tempurung keras melindungi tubuh lunak penyu dan kura-kura dari bahaya. Tempurung itu sebenarnya menyatu dengan tulang punggung mereka.",
+    "q": "Apa fungsi utama tempurung kura-kura?",
+    "opts": [
+      "Melindungi tubuh",
+      "Terbang tinggi",
+      "Menarik mangsa"
+    ],
+    "ans": "Melindungi tubuh"
+  },
+  {
+    "id": "ipa-15",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🌵",
+    "title": "Kaktus di Gurun Panas",
+    "fact": "Kaktus menyimpan cadangan air di dalam batangnya yang tebal. Daunnya berbentuk duri kecil agar air tidak cepat menguap kepanasan.",
+    "q": "Di mana kaktus menyimpan cadangan air?",
+    "opts": [
+      "Di batangnya",
+      "Di akarnya saja",
+      "Di bunganya"
+    ],
+    "ans": "Di batangnya"
+  },
+  {
+    "id": "ipa-16",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🐟",
+    "title": "Cara Ikan Bernapas",
+    "fact": "Ikan bernapas di dalam air menggunakan insang. Insang mengambil oksigen yang terlarut di air lalu mengeluarkan napas ke luar.",
+    "q": "Ikan bernapas menggunakan apa?",
+    "opts": [
+      "Insang",
+      "Paru-paru manusia",
+      "Daun"
+    ],
+    "ans": "Insang"
+  },
+  {
+    "id": "ipa-17",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🌧️",
+    "title": "Bagaimana Hujan Terbentuk?",
+    "fact": "Panas matahari menguapkan air laut menjadi uap yang naik ke langit. Uap itu mendingin menjadi awan, lalu jatuh kembali sebagai titik air hujan.",
+    "q": "Urutan awal terjadinya hujan adalah?",
+    "opts": [
+      "Air menguap karena panas",
+      "Awan meledak",
+      "Angin berhenti"
+    ],
+    "ans": "Air menguap karena panas"
+  },
+  {
+    "id": "ipa-18",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🌈",
+    "title": "Rahasia Munculnya Pelangi",
+    "fact": "Pelangi muncul saat cahaya matahari menembus tetesan air hujan di udara. Cahaya putih terurai menjadi 7 warna indah dari merah hingga ungu.",
+    "q": "Berapa banyak warna utama pada pelangi?",
+    "opts": [
+      "7 warna",
+      "3 warna",
+      "2 warna"
+    ],
+    "ans": "7 warna"
+  },
+  {
+    "id": "ipa-19",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🌍",
+    "title": "Bumi Berputar pada Porosnya",
+    "fact": "Bumi berputar penuh satu kali setiap 24 jam. Bagian bumi yang menghadap matahari mengalami siang, sedangkan yang membelakangi mengalami malam.",
+    "q": "Berapa lama waktu satu kali rotasi bumi?",
+    "opts": [
+      "24 jam",
+      "7 hari",
+      "12 bulan"
+    ],
+    "ans": "24 jam"
+  },
+  {
+    "id": "ipa-20",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🌙",
+    "title": "Kenapa Bentuk Bulan Berubah?",
+    "fact": "Bulan tidak punya cahaya sendiri, ia memantulkan cahaya matahari. Saat bulan mengelilingi bumi, bagian yang terang terlihat berbeda dari sabit hingga purnama.",
+    "q": "Dari mana cahaya terang bulan berasal?",
+    "opts": [
+      "Pantulan cahaya matahari",
+      "Lampu di bulan",
+      "Api biru"
+    ],
+    "ans": "Pantulan cahaya matahari"
+  },
+  {
+    "id": "ipa-21",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "⚡",
+    "title": "Petir Datang Lebih Dulu",
+    "fact": "Cahaya petir bergerak jauh lebih cepat daripada suara guntur. Itu sebabnya kita selalu melihat kilat dulu sebelum mendengar suara gemuruhnya.",
+    "q": "Mengapa kilat terlihat sebelum suara guntur?",
+    "opts": [
+      "Cahaya lebih cepat dari suara",
+      "Suara tidak punya arah",
+      "Awan menutupi suara"
+    ],
+    "ans": "Cahaya lebih cepat dari suara"
+  },
+  {
+    "id": "ipa-22",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🪐",
+    "title": "Planet Bercincin Saturnus",
+    "fact": "Saturnus adalah planet gas raksasa yang terkenal dengan cincin cantiknya. Cincin tersebut tersusun dari miliaran bongkahan es dan batu kecil.",
+    "q": "Cincin planet Saturnus tersusun dari?",
+    "opts": [
+      "Es dan batu kecil",
+      "Plastik berwarna",
+      "Awan hujan"
+    ],
+    "ans": "Es dan batu kecil"
+  },
+  {
+    "id": "ipa-23",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🌋",
+    "title": "Mengapa Gunung Berapi Meletus?",
+    "fact": "Jauh di dalam perut bumi terdapat batuan sangat panas bernama magma. Jika tekanan gas di bawah tanah terlalu besar, magma bisa terdorong keluar.",
+    "q": "Cairan batu panas di dalam bumi disebut?",
+    "opts": [
+      "Magma",
+      "Lumpur dingin",
+      "Salju"
+    ],
+    "ans": "Magma"
+  },
+  {
+    "id": "ipa-24",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "♻️",
+    "title": "Energi Terbarukan dari Angin & Surya",
+    "fact": "Panel surya menangkap cahaya matahari menjadi listrik, sedangkan kincir angin mengubah tenaga angin menjadi energi bersih yang ramah lingkungan.",
+    "q": "Apa contoh energi bersih ramah lingkungan?",
+    "opts": [
+      "Cahaya matahari & angin",
+      "Asap kendaraan",
+      "Sampah plastik"
+    ],
+    "ans": "Cahaya matahari & angin"
+  }
+]
