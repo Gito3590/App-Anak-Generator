@@ -1,0 +1,82 @@
+{
+  "id": "apel-merah",
+  "emoji": "🍎",
+  "level": 1,
+  "category": "Alam & Sains",
+  "cover": "assets/covers/fruit.jpg",
+  "shortTitle": "Pohon Apel",
+  "title": "Pohon Apel yang Ramah",
+  "titleEn": "The Friendly Apple Tree",
+  "moral": "Pesan Moral: Merawat tanaman dengan rutin akan mendatangkan manfaat besar.",
+  "moralEn": "Moral: Caring for plants daily brings wonderful rewards.",
+  "discussion": "Buah apa yang paling kamu suka makan setiap hari?",
+  "discussionEn": "Which fruit is your favorite to eat every day?",
+  "quiz": {
+    "q": "Apa yang dibutuhkan pohon apel agar tumbuh subur?",
+    "qEn": "What does an apple tree need to grow well?",
+    "opts": [
+      "Air & sinar matahari",
+      "Es krim cokelat",
+      "Mainan plastik"
+    ],
+    "optsEn": [
+      "Water & sunlight",
+      "Chocolate ice cream",
+      "Plastic toys"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": false,
+  "hasAiAudio": false,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/covers/fruit.jpg",
+      "audio": "",
+      "text": "Di di halaman rumah yang cerah, Pohon Apel — pohon apel mungil — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
+      "textEn": "In di halaman rumah yang cerah, Pohon Apel started the day with a warm smile and a curious heart."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/fruit.jpg",
+      "audio": "",
+      "text": "Tiba-tiba, Pohon Apel tumbuh dari satu biji kecil. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/covers/fruit.jpg",
+      "audio": "",
+      "text": "Namun tidak lama kemudian, musim panas membuat daunnya sedikit haus. Situasi ini membuat Pohon Apel sempat terdiam dan berpikir sejenak.",
+      "textEn": "Soon after, a small challenge appeared. It made Pohon Apel pause and think carefully for a moment."
+    },
+    {
+      "mood": "sedih",
+      "img": "assets/covers/fruit.jpg",
+      "audio": "",
+      "text": "Pada awalnya, Dina menyiraminya setiap pagi dengan gembira. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/covers/fruit.jpg",
+      "audio": "",
+      "text": "Lalu teringat sebuah ide baik: kuncup bunga bermekaran menjadi apel merah manis. Semangat Pohon Apel kembali menyala lebih terang!",
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/covers/fruit.jpg",
+      "audio": "",
+      "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. Dina berbagi apel segar dengan tetangganya dengan penuh tawa dan rasa syukur.",
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/covers/fruit.jpg",
+      "audio": "",
+      "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Pohon Apel sebuah pelajaran berharga untuk esok hari.",
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+    }
+  ]
+}

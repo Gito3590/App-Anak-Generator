@@ -1,0 +1,96 @@
+{
+  "id": "astronot-nara",
+  "emoji": "🚀",
+  "level": 3,
+  "category": "Petualangan",
+  "cover": "assets/covers/space.jpg",
+  "shortTitle": "Astronot Nara",
+  "title": "Mimpi Astronot Cilik",
+  "titleEn": "Nara's Little Astronaut Dream",
+  "moral": "Pesan Moral: Rasa ingin tahu dan kebiasaan belajar adalah kunci meraih mimpi besar.",
+  "moralEn": "Moral: Curiosity and good study habits are the keys to reaching big dreams.",
+  "discussion": "Kalau sudah besar nanti, kamu ingin jadi apa dan apa hal seru yang ingin kamu pelajari?",
+  "discussionEn": "When you grow up, what do you dream of becoming and what exciting thing do you want to learn?",
+  "quiz": {
+    "q": "Dari bahan apa Nara membuat helm astronotnya sendiri?",
+    "qEn": "What did Nara use to build her own astronaut helmet?",
+    "opts": [
+      "Kardus bekas",
+      "Pasir pantai",
+      "Daun kering"
+    ],
+    "optsEn": [
+      "A cardboard box",
+      "Beach sand",
+      "Dry leaves"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": true,
+  "hasAiAudio": true,
+  "pages": [
+    {
+      "mood": "penasaran",
+      "img": "assets/story_imgs/s4_p1.jpg",
+      "audio": "assets/audio/s4_p1.mp3",
+      "text": "Di kamar yang hangat, Nara duduk di atas karpet sambil membuka buku bergambar luar angkasa. Matanya berbinar melihat gambar bintang, planet bercincin, dan roket merah yang melesat tinggi.",
+      "textEn": "In her cozy bedroom, Nara sat on the rug flipping through a space picture book. Her eyes sparkled at the drawings of stars, ringed planets, and a soaring red rocket."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/story_imgs/s4_p2.jpg",
+      "audio": "assets/audio/s4_p2.mp3",
+      "text": "Sebelum tidur, Nara senang menatap keluar jendela kamarnya. Bulan sabit bersinar lembut di antara ribuan bintang. Nara pun berbisik penuh harap, 'Suatu hari nanti, aku ingin terbang menyapa bintang-bintang!'",
+      "textEn": "Before bedtime, Nara loved looking out her bedroom window. A crescent moon glowed softly among thousands of stars. She whispered hopefully, 'One day, I want to fly up and say hello to the stars!'"
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/story_imgs/s4_p3.jpg",
+      "audio": "assets/audio/s4_p3.mp3",
+      "text": "Esok sorenya, Nara rajin merapikan meja belajarnya sendiri. Ibu tersenyum hangat sambil menunjuk globe bumi dan mainan roket, menjelaskan bahwa astronot hebat selalu rajin membaca dan bertanya.",
+      "textEn": "The next afternoon, Nara neatly tidied her study desk all by herself. Mom smiled warmly, pointing at the globe and toy rocket, explaining that great astronauts always love reading and asking questions."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/story_imgs/s4_p4.jpg",
+      "audio": "assets/audio/s4_p4.mp3",
+      "text": "Dengan penuh kreativitas, Nara membuat helm astronot dari kardus bekas dan roket warna-warni dari kertas. Ia bermain penuh semangat sambil membayangkan sedang menghitung mundur peluncuran roketnya.",
+      "textEn": "With lots of creativity, Nara crafted an astronaut helmet from a cardboard box and colorful paper rockets. She played joyfully, pretending to count down to liftoff."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/story_imgs/s4_p5.jpg",
+      "audio": "assets/audio/s4_p5.mp3",
+      "text": "Malamnya, Nara bermimpi indah melayang bebas memakai baju astronot di tengah angkasa pastel yang penuh bintang, planet lucu, dan bulan sabit yang tersenyum. Mimpi besar selalu dimulai dari langkah belajar kecil.",
+      "textEn": "That night, Nara dreamed sweetly of floating in a spacesuit across a pastel sky full of stars, cute planets, and a smiling crescent moon. Big dreams always start with small steps of learning."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/space.jpg",
+      "audio": "",
+      "text": "Di dalam mimpinya, Nara mampir ke sebuah planet bercincin pastel. Ia mencatat warna awan dan menghitung bintang yang berkilau seperti lentera.",
+      "textEn": "In her dream, Nara visited a pastel ringed planet. She noted the cloud colors and counted stars twinkling like tiny lanterns."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/covers/robot.jpg",
+      "audio": "",
+      "text": "Seekor robot kecil ramah menyambutnya dengan lambaian ceria. Mereka bersama-sama memperbaiki satelit mainan yang miring menggunakan obeng bintang.",
+      "textEn": "A friendly little robot greeted her with a cheerful wave. Together they fixed a tilted toy satellite using a star-shaped wrench."
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/covers/space.jpg",
+      "audio": "",
+      "text": "Saat alarm pagi berbunyi, Nara bangun dengan penuh semangat. Ia langsung membuka buku tulis barunya dan menggambar semua planet yang ia temui di mimpi.",
+      "textEn": "When the morning alarm rang, Nara woke up full of energy. She opened her notebook right away and sketched every planet from her dream."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/covers/profesi.jpg",
+      "audio": "",
+      "text": "Ayah dan Ibu tersenyum melihat semangat Nara. Siapa tahu suatu hari nanti, astronot kecil dari kamar hangat ini benar-benar terbang menjelajah angkasa.",
+      "textEn": "Mom and Dad smiled at Nara's curiosity. Who knows—one day this little dreamer from a cozy bedroom might truly explore the stars."
+    }
+  ]
+}

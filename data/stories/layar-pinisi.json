@@ -1,0 +1,96 @@
+{
+  "id": "layar-pinisi",
+  "emoji": "⛵",
+  "level": 3,
+  "category": "Nusantara",
+  "cover": "assets/covers/ocean.jpg",
+  "shortTitle": "Perahu Pinisi",
+  "title": "Pelayaran Perahu Pinisi",
+  "titleEn": "Voyage of the Pinisi Boat",
+  "moral": "Pesan Moral: Warisan leluhur Nusantara penuh ilmu dan keberanian.",
+  "moralEn": "Moral: Our maritime heritage teaches skill and courage.",
+  "discussion": "Apa yang paling menakjubkan dari kapal layar tanpa mesin besar?",
+  "discussionEn": "What amazes you most about wooden sailing ships?",
+  "quiz": {
+    "q": "Apa tenaga utama yang menggerakkan layar Pinisi?",
+    "qEn": "What mainly powers the sails of a Pinisi ship?",
+    "opts": [
+      "Tiupan angin laut",
+      "Baterai jam",
+      "Roda sepeda"
+    ],
+    "optsEn": [
+      "Ocean wind",
+      "Watch batteries",
+      "Bicycle wheels"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": false,
+  "hasAiAudio": false,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/covers/ocean.jpg",
+      "audio": "",
+      "text": "Di di galangan kapal kayu tepi pantai, Raka — cucu pelaut dari Sulawesi Selatan — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
+      "textEn": "In di galangan kapal kayu tepi pantai, Raka started the day with a warm smile and a curious heart."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/ocean.jpg",
+      "audio": "",
+      "text": "Tiba-tiba, Raka mengamati perajin menyusun papan perahu Pinisi. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/covers/ocean.jpg",
+      "audio": "",
+      "text": "Namun tidak lama kemudian, ia takjub tidak semua sambungan memakai paku besi. Situasi ini membuat Raka sempat terdiam dan berpikir sejenak.",
+      "textEn": "Soon after, a small challenge appeared. It made Raka pause and think carefully for a moment."
+    },
+    {
+      "mood": "sedih",
+      "img": "assets/covers/ocean.jpg",
+      "audio": "",
+      "text": "Pada awalnya, Kakek menjelaskan bagaimana layar menangkap angin musim. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/covers/ocean.jpg",
+      "audio": "",
+      "text": "Lalu teringat sebuah ide baik: saat perahu meluncur ke laut, seluruh desa bersorak bangga. Semangat Raka kembali menyala lebih terang!",
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/covers/ocean.jpg",
+      "audio": "",
+      "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. Raka bercita-cita menjaga budaya bahari Indonesia dengan penuh tawa dan rasa syukur.",
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/covers/ocean.jpg",
+      "audio": "",
+      "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Raka sebuah pelajaran berharga untuk esok hari.",
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/ocean.jpg",
+      "audio": "",
+      "text": "Sorenya, Raka menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
+      "textEn": "That afternoon, Raka retold the whole adventure while sketching the favorite moment in a notebook."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/covers/ocean.jpg",
+      "audio": "",
+      "text": "Saat langit berubah pastel lembut, Raka tersenyum tenang mengetahui setiap tantangan selalu bisa diatasi dengan hati yang baik dan pikiran yang terbuka.",
+      "textEn": "As the sky softened into gentle pastels, Raka smiled knowing every challenge can be met with kindness and curiosity."
+    }
+  ]
+}

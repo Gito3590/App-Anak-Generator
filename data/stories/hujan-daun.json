@@ -1,0 +1,89 @@
+{
+  "id": "hujan-daun",
+  "emoji": "🐸",
+  "level": 2,
+  "category": "Hewan",
+  "cover": "assets/covers/alam.jpg",
+  "shortTitle": "Katak Hijau",
+  "title": "Katak Hijau & Daun Teratai",
+  "titleEn": "The Green Frog and Lotus Leaf",
+  "moral": "Pesan Moral: Menolong dengan tulus akan membawa kebahagiaan tak terduga.",
+  "moralEn": "Moral: Helping sincerely brings unexpected joy.",
+  "discussion": "Bagaimana perasaanmu setelah menolong teman yang sedang kesulitan?",
+  "discussionEn": "How do you feel after helping a friend in need?",
+  "quiz": {
+    "q": "Siapa yang berlindung di bawah daun teratai Katak?",
+    "qEn": "Who took shelter under the frog's lotus leaf?",
+    "opts": [
+      "Kumbang kecil",
+      "Gajah besar",
+      "Burung elang"
+    ],
+    "optsEn": [
+      "A tiny beetle",
+      "A big elephant",
+      "An eagle"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": false,
+  "hasAiAudio": false,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/covers/alam.jpg",
+      "audio": "",
+      "text": "Di di kolam teratai sejuk, Kiko — katak hijau bersuara merdu — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
+      "textEn": "In di kolam teratai sejuk, Kiko started the day with a warm smile and a curious heart."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/alam.jpg",
+      "audio": "",
+      "text": "Tiba-tiba, Kiko senang bersantai saat gerimis turun. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/covers/alam.jpg",
+      "audio": "",
+      "text": "Namun tidak lama kemudian, ia melihat kumbang kecil basah kedinginan. Situasi ini membuat Kiko sempat terdiam dan berpikir sejenak.",
+      "textEn": "Soon after, a small challenge appeared. It made Kiko pause and think carefully for a moment."
+    },
+    {
+      "mood": "sedih",
+      "img": "assets/covers/alam.jpg",
+      "audio": "",
+      "text": "Pada awalnya, Kiko menggeser daun teratai lebarnya untuk berbagi. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/covers/alam.jpg",
+      "audio": "",
+      "text": "Lalu teringat sebuah ide baik: kumbang menghangatkan diri sambil bercerita seru. Semangat Kiko kembali menyala lebih terang!",
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/covers/alam.jpg",
+      "audio": "",
+      "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. saat pelangi muncul mereka jadi sahabat terbaik dengan penuh tawa dan rasa syukur.",
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/covers/alam.jpg",
+      "audio": "",
+      "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Kiko sebuah pelajaran berharga untuk esok hari.",
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/alam.jpg",
+      "audio": "",
+      "text": "Sorenya, Kiko menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
+      "textEn": "That afternoon, Kiko retold the whole adventure while sketching the favorite moment in a notebook."
+    }
+  ]
+}

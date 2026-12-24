@@ -1,0 +1,82 @@
+{
+  "id": "semut-kecil",
+  "emoji": "🐜",
+  "level": 1,
+  "category": "Hewan",
+  "cover": "assets/covers/kebun.jpg",
+  "shortTitle": "Semut Rajin",
+  "title": "Barisan Semut Rajin",
+  "titleEn": "The Busy Little Ants",
+  "moral": "Pesan Moral: Pekerjaan berat terasa ringan saat dikerjakan bersama-sama.",
+  "moralEn": "Moral: Heavy work feels light when we do it together.",
+  "discussion": "Pekerjaan kecil apa di rumah yang bisa kita bereskan bersama?",
+  "discussionEn": "What small chore at home can we tidy up together?",
+  "quiz": {
+    "q": "Bagaimana semut membawa potongan roti besar?",
+    "qEn": "How did the ants carry the big bread crumb?",
+    "opts": [
+      "Bekerja sama dalam barisan",
+      "Meninggalkannya saja",
+      "Menangis keras"
+    ],
+    "optsEn": [
+      "Teamwork in a line",
+      "Leaving it behind",
+      "Crying loudly"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": false,
+  "hasAiAudio": false,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/covers/kebun.jpg",
+      "audio": "",
+      "text": "Di di pinggir taman bunga, Sema — semut cokelat kecil — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
+      "textEn": "In di pinggir taman bunga, Sema started the day with a warm smile and a curious heart."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/kebun.jpg",
+      "audio": "",
+      "text": "Tiba-tiba, Sema menemukan remah roti yang sangat besar. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/covers/kebun.jpg",
+      "audio": "",
+      "text": "Namun tidak lama kemudian, Sema tidak kuat mengangkatnya sendiri. Situasi ini membuat Sema sempat terdiam dan berpikir sejenak.",
+      "textEn": "Soon after, a small challenge appeared. It made Sema pause and think carefully for a moment."
+    },
+    {
+      "mood": "sedih",
+      "img": "assets/covers/kebun.jpg",
+      "audio": "",
+      "text": "Pada awalnya, ia memanggil teman-teman semutnya dengan ramah. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/covers/kebun.jpg",
+      "audio": "",
+      "text": "Lalu teringat sebuah ide baik: semua semut berbaris rapi dan mengangkat bersama. Semangat Sema kembali menyala lebih terang!",
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/covers/kebun.jpg",
+      "audio": "",
+      "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. roti sampai di sarang sebelum matahari sore dengan penuh tawa dan rasa syukur.",
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/covers/kebun.jpg",
+      "audio": "",
+      "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Sema sebuah pelajaran berharga untuk esok hari.",
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+    }
+  ]
+}

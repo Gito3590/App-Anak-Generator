@@ -1,0 +1,96 @@
+{
+  "id": "robot-ramah",
+  "emoji": "🤖",
+  "level": 3,
+  "category": "Alam & Sains",
+  "cover": "assets/covers/robot.jpg",
+  "shortTitle": "Robot Rafa",
+  "title": "Robot Kardus Karya Rafa",
+  "titleEn": "Rafa's Cardboard Robot",
+  "moral": "Pesan Moral: Kreativitas mengubah barang sederhana menjadi karya luar biasa.",
+  "moralEn": "Moral: Creativity turns simple materials into amazing creations.",
+  "discussion": "Barang bekas apa di rumah yang bisa kamu sulap jadi mainan seru?",
+  "discussionEn": "What recycled item at home could become a fun craft?",
+  "quiz": {
+    "q": "Dari apa Rafa merakit robot pamerannya?",
+    "qEn": "What did Rafa use to build his exhibition robot?",
+    "opts": [
+      "Kardus bekas & tutup botol",
+      "Emas murni",
+      "Kaca pecah"
+    ],
+    "optsEn": [
+      "Cardboard boxes & bottle caps",
+      "Pure gold",
+      "Broken glass"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": false,
+  "hasAiAudio": false,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/covers/robot.jpg",
+      "audio": "",
+      "text": "Di di ruang kelas penuh meja proyek, Rafa — penemu cilik kelas dua — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
+      "textEn": "In di ruang kelas penuh meja proyek, Rafa started the day with a warm smile and a curious heart."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/robot.jpg",
+      "audio": "",
+      "text": "Tiba-tiba, Rafa hendak mengikuti pameran sains sekolah. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/covers/robot.jpg",
+      "audio": "",
+      "text": "Namun tidak lama kemudian, ia khawatir karena tidak membeli kit robot mahal. Situasi ini membuat Rafa sempat terdiam dan berpikir sejenak.",
+      "textEn": "Soon after, a small challenge appeared. It made Rafa pause and think carefully for a moment."
+    },
+    {
+      "mood": "sedih",
+      "img": "assets/covers/robot.jpg",
+      "audio": "",
+      "text": "Pada awalnya, gurunya memuji idenya memakai kardus dan tutup botol. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/covers/robot.jpg",
+      "audio": "",
+      "text": "Lalu teringat sebuah ide baik: Rafa menambahkan lengan pengait sederhana dari benang. Semangat Rafa kembali menyala lebih terang!",
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/covers/robot.jpg",
+      "audio": "",
+      "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. robot kardus Rafa justru memenangkan piala terunik dengan penuh tawa dan rasa syukur.",
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/covers/robot.jpg",
+      "audio": "",
+      "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Rafa sebuah pelajaran berharga untuk esok hari.",
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/robot.jpg",
+      "audio": "",
+      "text": "Sorenya, Rafa menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
+      "textEn": "That afternoon, Rafa retold the whole adventure while sketching the favorite moment in a notebook."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/covers/robot.jpg",
+      "audio": "",
+      "text": "Saat langit berubah pastel lembut, Rafa tersenyum tenang mengetahui setiap tantangan selalu bisa diatasi dengan hati yang baik dan pikiran yang terbuka.",
+      "textEn": "As the sky softened into gentle pastels, Rafa smiled knowing every challenge can be met with kindness and curiosity."
+    }
+  ]
+}

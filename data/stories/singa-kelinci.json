@@ -1,0 +1,89 @@
+{
+  "id": "singa-kelinci",
+  "emoji": "🦁",
+  "level": 2,
+  "category": "Budi Pekerti",
+  "cover": "assets/covers/land.jpg",
+  "shortTitle": "Singa & Kelinci",
+  "title": "Singa & Kelinci yang Saling Bantu",
+  "titleEn": "The Little Lion and the Brave Rabbit",
+  "moral": "Pesan Moral: Jangan meremehkan siapa pun dan biasakan saling menolong dengan tulus.",
+  "moralEn": "Moral: Never underestimate anyone, and always help others with a kind heart.",
+  "discussion": "Siapa teman atau keluarga yang paling sering kamu bantu di rumah?",
+  "discussionEn": "Who in your family or circle of friends do you like helping the most?",
+  "quiz": {
+    "q": "Siapa yang pertama kali berani mendekati Singa kecil?",
+    "qEn": "Who was the first animal brave enough to approach the little lion?",
+    "opts": [
+      "Kelinci putih",
+      "Burung hantu",
+      "Kura-kura"
+    ],
+    "optsEn": [
+      "A white rabbit",
+      "An owl",
+      "A tortoise"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": true,
+  "hasAiAudio": true,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/story_imgs/s2_p1.jpg",
+      "audio": "assets/audio/s2_p1.mp3",
+      "text": "Suatu pagi yang cerah di padang rumput hijau, Singa kecil berlari riang mengejar kupu-kupu cantik. Udara terasa segar dan semua bunga liar sedang bermekaran.",
+      "textEn": "One sunny morning on a green meadow, a little lion ran happily chasing pretty butterflies. The air felt fresh and wildflowers were blooming everywhere."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/story_imgs/s2_p2.jpg",
+      "audio": "assets/audio/s2_p2.mp3",
+      "text": "Aduh! Saat asyik melompat, kaki depan Singa kecil tersangkut di bawah akar pohon besar yang melengkung. Ia mencoba menarik kakinya berkali-kali, tetapi akar itu terlalu berat dan membuatnya cemas.",
+      "textEn": "Oh no! While leaping playfully, the little lion's paw got trapped under a curved tree root. He pulled and pulled, but the root was too heavy and made him worried."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/story_imgs/s2_p3.jpg",
+      "audio": "assets/audio/s2_p3.mp3",
+      "text": "Banyak hewan merasa ragu untuk mendekat. Namun, seekor Kelinci putih pemberani melompat menghampiri Singa kecil. 'Jangan takut ya, aku akan memanggil teman-teman untuk membantumu!' katanya lembut.",
+      "textEn": "Many animals hesitated to come close. But a brave white rabbit hopped right over. 'Don't be scared, I will call our friends to help you!' she said gently."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/story_imgs/s2_p4.jpg",
+      "audio": "assets/audio/s2_p4.mp3",
+      "text": "Tak lama kemudian, Kelinci kembali bersama Gajah kecil dan Monyet lincah. Dengan satu aba-aba, mereka mendorong dan mengangkat akar pohon itu bersama-sama hingga kaki Singa kecil akhirnya terbebas.",
+      "textEn": "Soon the rabbit returned with a little elephant and a playful monkey. On the count of three, they pushed and lifted the root together until the lion's paw was finally free."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/story_imgs/s2_p5.jpg",
+      "audio": "assets/audio/s2_p5.mp3",
+      "text": "Singa kecil memeluk Kelinci dengan hangat sambil mengucapkan terima kasih kepada semua temannya. Sejak hari itu, ia tahu bahwa kebaikan hati jauh lebih hebat daripada ukuran tubuh yang besar.",
+      "textEn": "The little lion hugged the rabbit warmly and thanked all his friends. From that day on, he knew a kind heart is much stronger than a big body."
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/covers/hutan.jpg",
+      "audio": "",
+      "text": "Untuk merayakan persahabatan baru mereka, keempat sahabat itu duduk di bawah pohon beringin sambil berbagi buah-buahan manis yang dipetik Monyet lincah.",
+      "textEn": "To celebrate their new friendship, the four friends sat under a big banyan tree sharing sweet fruits picked by the nimble monkey."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/land.jpg",
+      "audio": "",
+      "text": "Singa kecil berjanji mulai hari itu ia akan menjaga padang rumput agar semua hewan kecil merasa aman saat bermain.",
+      "textEn": "The little lion promised that from that day on, he would help keep the meadow safe so all small animals could play freely."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/covers/hutan.jpg",
+      "audio": "",
+      "text": "Saat senja tiba, tawa mereka masih terdengar hangat di seluruh padang. Persahabatan sejati tidak pernah melihat besar atau kecilnya tubuh.",
+      "textEn": "As dusk fell, their warm laughter echoed across the meadow. True friendship never measures how big or small you are."
+    }
+  ]
+}

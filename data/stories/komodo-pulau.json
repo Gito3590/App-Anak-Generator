@@ -1,0 +1,96 @@
+{
+  "id": "komodo-pulau",
+  "emoji": "🦎",
+  "level": 3,
+  "category": "Nusantara",
+  "cover": "assets/covers/dino.jpg",
+  "shortTitle": "Pulau Komodo",
+  "title": "Penjaga Pulau Komodo",
+  "titleEn": "Guardian of Komodo Island",
+  "moral": "Pesan Moral: Melestarikan satwa langka adalah kebanggaan dan tugas kita bersama.",
+  "moralEn": "Moral: Protecting rare wildlife is a proud shared mission.",
+  "discussion": "Hewan asli Indonesia apa lagi yang pernah kamu dengar atau lihat?",
+  "discussionEn": "What other native Indonesian animals have you heard about?",
+  "quiz": {
+    "q": "Mengapa komodo disebut satwa yang istimewa?",
+    "qEn": "Why is the Komodo dragon considered special?",
+    "opts": [
+      "Kadal terbesar di dunia asli Indonesia",
+      "Bisa terbang tinggi",
+      "Hidup di kutub salju"
+    ],
+    "optsEn": [
+      "World's largest lizard native to Indonesia",
+      "Can fly high",
+      "Lives in polar snow"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": false,
+  "hasAiAudio": false,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/covers/dino.jpg",
+      "audio": "",
+      "text": "Di di bukit savana Pulau Komodo, Bara — penjelajah muda dari Nusa Tenggara — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
+      "textEn": "In di bukit savana Pulau Komodo, Bara started the day with a warm smile and a curious heart."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/dino.jpg",
+      "audio": "",
+      "text": "Tiba-tiba, Bara belajar tentang satwa purba asli Indonesia. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/covers/dino.jpg",
+      "audio": "",
+      "text": "Namun tidak lama kemudian, ia melihat pengunjung hampir membuang botol plastik. Situasi ini membuat Bara sempat terdiam dan berpikir sejenak.",
+      "textEn": "Soon after, a small challenge appeared. It made Bara pause and think carefully for a moment."
+    },
+    {
+      "mood": "sedih",
+      "img": "assets/covers/dino.jpg",
+      "audio": "",
+      "text": "Pada awalnya, Bara mengingatkan dengan sopan agar tetap menjaga jarak. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/covers/dino.jpg",
+      "audio": "",
+      "text": "Lalu teringat sebuah ide baik: ia bercerita bagaimana alam menjaga keseimbangan hidup. Semangat Bara kembali menyala lebih terang!",
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/covers/dino.jpg",
+      "audio": "",
+      "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. pengunjung berterima kasih dan memungut sampah mereka dengan penuh tawa dan rasa syukur.",
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/covers/dino.jpg",
+      "audio": "",
+      "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Bara sebuah pelajaran berharga untuk esok hari.",
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/dino.jpg",
+      "audio": "",
+      "text": "Sorenya, Bara menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
+      "textEn": "That afternoon, Bara retold the whole adventure while sketching the favorite moment in a notebook."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/covers/dino.jpg",
+      "audio": "",
+      "text": "Saat langit berubah pastel lembut, Bara tersenyum tenang mengetahui setiap tantangan selalu bisa diatasi dengan hati yang baik dan pikiran yang terbuka.",
+      "textEn": "As the sky softened into gentle pastels, Bara smiled knowing every challenge can be met with kindness and curiosity."
+    }
+  ]
+}

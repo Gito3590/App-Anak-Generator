@@ -1,0 +1,89 @@
+{
+  "id": "kado-ibu",
+  "emoji": "🎨",
+  "level": 2,
+  "category": "Budi Pekerti",
+  "cover": "assets/covers/musik.jpg",
+  "shortTitle": "Kado Ibu",
+  "title": "Gambar Terbaik untuk Ibu",
+  "titleEn": "The Best Gift for Mom",
+  "moral": "Pesan Moral: Hadiah yang dibuat dengan cinta selalu terasa paling berharga.",
+  "moralEn": "Moral: A gift made with love is always the most precious.",
+  "discussion": "Kalimat terima kasih apa yang ingin kamu ucapkan untuk Ayah dan Bunda?",
+  "discussionEn": "What thank-you words would you love to tell Mom and Dad?",
+  "quiz": {
+    "q": "Apa hadiah yang diberikan Kira untuk Ibunya?",
+    "qEn": "What gift did Kira give her mother?",
+    "opts": [
+      "Kartu gambar buatan sendiri",
+      "Sepeda baru",
+      "Televisi besar"
+    ],
+    "optsEn": [
+      "A handmade drawing card",
+      "A new bicycle",
+      "A big TV"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": false,
+  "hasAiAudio": false,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/covers/musik.jpg",
+      "audio": "",
+      "text": "Di di meja belajar penuh krayon, Kira — pelukis cilik yang penyayang — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
+      "textEn": "In di meja belajar penuh krayon, Kira started the day with a warm smile and a curious heart."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/musik.jpg",
+      "audio": "",
+      "text": "Tiba-tiba, Kira ingin memberi hadiah ulang tahun untuk Ibu. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/covers/musik.jpg",
+      "audio": "",
+      "text": "Namun tidak lama kemudian, celengannya belum cukup untuk membeli kue besar. Situasi ini membuat Kira sempat terdiam dan berpikir sejenak.",
+      "textEn": "Soon after, a small challenge appeared. It made Kira pause and think carefully for a moment."
+    },
+    {
+      "mood": "sedih",
+      "img": "assets/covers/musik.jpg",
+      "audio": "",
+      "text": "Pada awalnya, Kira membuat kartu bergambar keluarga sambil tersenyum. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/covers/musik.jpg",
+      "audio": "",
+      "text": "Lalu teringat sebuah ide baik: ia menulis ucapan terima kasih yang tulus di dalamnya. Semangat Kira kembali menyala lebih terang!",
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/covers/musik.jpg",
+      "audio": "",
+      "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. Ibu memeluk Kira erat dengan mata berkaca-kaca bahagia dengan penuh tawa dan rasa syukur.",
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/covers/musik.jpg",
+      "audio": "",
+      "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Kira sebuah pelajaran berharga untuk esok hari.",
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/covers/musik.jpg",
+      "audio": "",
+      "text": "Sorenya, Kira menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
+      "textEn": "That afternoon, Kira retold the whole adventure while sketching the favorite moment in a notebook."
+    }
+  ]
+}
