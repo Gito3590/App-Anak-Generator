@@ -2455,6 +2455,54 @@
         document.getElementById("learnStage").classList.remove("hidden");
         const titles = { story: "📖 Cerita Cerdas", lang: "🗣️ 4 Bahasa", math: "🔢 Kuis Hitung", science: "🌍 Sains (IPA)", social: "🗺️ Nusantara (IPS)", spell: "🔤 Eja & Tebak" };
         document.getElementById("learnModuleTitle").textContent = titles[mod] || "Belajar";
+        if (mod === "story") { learnState.storyPageIdx = 0; learnState.storyFlipDir = "next"; }
+        else if (mod === "math") newMathQuiz();
+        else if (mod === "spell") newSpellQuiz();
+        renderLearnModule();
+      }
+
+      function newMathQuiz() {
+        const profile = AGE_PROFILES[state.age];
+        const items = getActiveItems();
+        const it = items[Math.floor(Math.random() * items.length)];
+        const isSub = state.age === "7-8" && Math.random() > 0.5;
+        let a, b, op, ans;
+        if (isSub) {
+          a = Math.floor(Math.random() * Math.max(3, profile.maxAdd - 1)) + 3;
+          b = Math.floor(Math.random() * (a - 1)) + 1;
+          op = "−"; ans = a - b;
+        } else {
+          a = Math.floor(Math.random() * Math.max(2, Math.floor(profile.maxAdd / 2))) + 1;
+          b = Math.floor(Math.random() * Math.max(2, Math.floor(profile.maxAdd / 2))) + 1;
+          op = "+"; ans = a + b;
+        }
+        const set = new Set([ans]);
+        while (set.size < 4) {
+          const c = Math.max(0, ans + Math.floor(Math.random() * 7) - 3);
+          set.add(c);
+        }
+        learnState.quizMath = { a, b, op, ans, emoji: it.e, options: Array.from(set).sort((x, y) => x - y) };
+      }
+
+      function newSpellQuiz() {
+        const items = getActiveItems();
+        const it = items[Math.floor(Math.random() * items.length)];
+        const letters = it.w.toUpperCase().split("");
+        const extra = "AIUEOBKLMNPRST".split("");
+        const pool = letters.slice();
+        while (pool.length < letters.length + 2) pool.push(extra[Math.floor(Math.random() * extra.length)]);
+        for (let i = pool.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [pool[i], pool[j]] = [pool[j], pool[i]];
+        }
+        learnState.spellCurrent = { item: it, word: it.w.toUpperCase(), tiles: pool.map((ch, i) => ({ id: i, ch, used: false })) };
+        learnState.spellTyped = "";
+      }
+
+      function renderLearnModule() {
+        const cont = document.getElementById("learnContent");
+        const mod = learnState.activeModule;
+
         if (mod === "story") {
           const allStories = getAllStories();
           if (learnState.storyIdx >= allStories.length) learnState.storyIdx = 0;
