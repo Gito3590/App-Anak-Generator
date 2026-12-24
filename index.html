@@ -2351,7 +2351,7 @@
       async function ensureCatalogLoaded() {
         if (learnState.catalogLoaded) return;
         try {
-          const res = await fetch("data/stories_catalog.json");
+          const res = await fetch("data/stories_catalog.json?v=20261224", { cache: "no-store" });
           if (!res.ok) throw new Error("Catalog fetch failed");
           learnState.storyCatalog = await res.json();
           learnState.catalogLoaded = true;
@@ -2579,7 +2579,7 @@
                   ${pg.parentAudio ? `<button type="button" data-epplay="${i}" class="ed-play px-2 py-1 rounded-lg bg-slate-100 text-slate-700 text-[10px] font-bold">▶ Putar</button>` : ""}
                   ${pg.imagePrompt ? `<button type="button" data-epcopy="${i}" class="ed-copy-prompt px-2 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-bold">📋 Prompt Gambar</button>` : ""}
                 </div>
-                ${pg.img ? `<img src="${pg.img}" alt="Preview hal ${i + 1}" class="h-24 rounded-xl object-cover border border-purple-100" />` : ""}
+                ${pg.img ? `<img src="${pg.img && !String(pg.img).startsWith('data:') ? pg.img + '?v=20261224' : pg.img}" alt="Preview hal ${i + 1}" class="h-24 rounded-xl object-cover border border-purple-100" />` : ""}
               </div>
             `).join("");
 
@@ -2795,7 +2795,7 @@ Nilai mood: ceria, penasaran, sedih, tegang, semangat, hangat.`;
               return `
                 <button type="button" data-bid="${escapeHtml(b.id)}" class="book-card group bg-white border-2 border-purple-100 hover:border-violet-400 rounded-2xl overflow-hidden text-left shadow-sm hover:shadow-md transition flex flex-col">
                   <div class="relative aspect-[3/4] w-full bg-purple-50 overflow-hidden">
-                    <img src="${b.cover}" alt="${escapeHtml(b.title)}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                    <img src="${b.cover && !String(b.cover).startsWith('data:') ? b.cover + '?v=20261224' : b.cover}" alt="${escapeHtml(b.title)}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
                     <span class="absolute top-2 left-2 px-2 py-0.5 rounded-full border text-[9px] font-extrabold shadow-sm ${lv.cls}">${lv.short}</span>
                     <span class="absolute top-2 right-2 px-1.5 py-0.5 rounded-full bg-[#2e1065]/80 text-white text-[9px] font-bold">${b.pageCount} hal</span>
                     ${b.hasAiAudio ? `<span class="absolute bottom-2 left-2 px-1.5 py-0.5 rounded-full bg-pink-500 text-white text-[9px] font-bold shadow">🎧 VO AI</span>` : ""}
@@ -2947,7 +2947,7 @@ Nilai mood: ceria, penasaran, sedih, tegang, semangat, hangat.`;
               <div class="story-book-wrap">
                 <div class="${flipCls} bg-gradient-to-b from-amber-50/40 to-white border-2 border-purple-200 rounded-3xl overflow-hidden shadow-md">
                   <div class="relative aspect-[4/3] w-full bg-purple-50 overflow-hidden">
-                    <img key="${curStoryKey}-${learnState.storyPageIdx}" src="${pg.img}" alt="${escapeHtml(displayTitle)} halaman ${learnState.storyPageIdx + 1}" class="w-full h-full object-cover kb-anim-${learnState.storyPageIdx % 4}" />
+                    <img key="${curStoryKey}-${learnState.storyPageIdx}" src="${pg.img && !String(pg.img).startsWith('data:') ? pg.img + '?v=20261224' : pg.img}" alt="${escapeHtml(displayTitle)} halaman ${learnState.storyPageIdx + 1}" class="w-full h-full object-cover kb-anim-${learnState.storyPageIdx % 4}" />
                     <div class="pointer-events-none absolute inset-0 story-mood-${pg.mood || 'ceria'}"></div>
                     <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/90 backdrop-blur-sm text-[11px] font-bold text-[#2e1065] shadow-sm">${st.emoji} ${escapeHtml(displayTitle)}</div>
                     <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-[#2e1065]/80 text-white text-[11px] font-bold">Hal ${learnState.storyPageIdx + 1} / ${st.pages.length}</div>
