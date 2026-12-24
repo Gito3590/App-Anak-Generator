@@ -3,7 +3,7 @@
   "emoji": "🗼",
   "level": 3,
   "category": "Petualangan",
-  "cover": "assets/covers/pantai.jpg",
+  "cover": "assets/book_covers/lentera-laut.jpg",
   "shortTitle": "Mercusuar Tua",
   "title": "Mercusuar Tua di Ujung Pantai",
   "titleEn": "The Old Coastal Lighthouse",
@@ -31,63 +31,63 @@
   "pages": [
     {
       "mood": "ceria",
-      "img": "assets/covers/pantai.jpg",
+      "img": "assets/book_covers/lentera-laut.jpg",
       "audio": "",
       "text": "Di di menara putih tepi laut, Sena — anak penjaga mercusuar — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
       "textEn": "In di menara putih tepi laut, Sena started the day with a warm smile and a curious heart."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/pantai.jpg",
+      "img": "assets/story_imgs/s1_p1.jpg",
       "audio": "",
       "text": "Tiba-tiba, Sena membantu Kakek memeriksa lampu besar menara. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
       "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
     },
     {
       "mood": "tegang",
-      "img": "assets/covers/pantai.jpg",
+      "img": "assets/story_imgs/s1_p2.jpg",
       "audio": "",
       "text": "Namun tidak lama kemudian, badai malam datang membuat langit sangat gelap. Situasi ini membuat Sena sempat terdiam dan berpikir sejenak.",
       "textEn": "Soon after, a small challenge appeared. It made Sena pause and think carefully for a moment."
     },
     {
       "mood": "sedih",
-      "img": "assets/covers/pantai.jpg",
+      "img": "assets/story_imgs/s1_p3.jpg",
       "audio": "",
       "text": "Pada awalnya, kaca lampu sedikit buram terkena percikan garam. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
       "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
     },
     {
       "mood": "semangat",
-      "img": "assets/covers/pantai.jpg",
+      "img": "assets/story_imgs/s1_p4.jpg",
       "audio": "",
       "text": "Lalu teringat sebuah ide baik: Sena dan Kakek membersihkannya dengan sigap dan teliti. Semangat Sena kembali menyala lebih terang!",
       "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
     },
     {
       "mood": "ceria",
-      "img": "assets/covers/pantai.jpg",
+      "img": "assets/story_imgs/s1_p5.jpg",
       "audio": "",
       "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. berkas cahaya terang kembali memandu perahu nelayan pulang dengan penuh tawa dan rasa syukur.",
       "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/pantai.jpg",
+      "img": "assets/story_imgs/s1_p6.jpg",
       "audio": "",
       "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Sena sebuah pelajaran berharga untuk esok hari.",
       "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/pantai.jpg",
+      "img": "assets/book_covers/ikan-terumbu.jpg",
       "audio": "",
       "text": "Sorenya, Sena menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
       "textEn": "That afternoon, Sena retold the whole adventure while sketching the favorite moment in a notebook."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/pantai.jpg",
+      "img": "assets/book_covers/layar-pinisi.jpg",
       "audio": "",
       "text": "Saat langit berubah pastel lembut, Sena tersenyum tenang mengetahui setiap tantangan selalu bisa diatasi dengan hati yang baik dan pikiran yang terbuka.",
       "textEn": "As the sky softened into gentle pastels, Sena smiled knowing every challenge can be met with kindness and curiosity."

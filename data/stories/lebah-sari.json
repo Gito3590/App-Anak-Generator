@@ -3,7 +3,7 @@
   "emoji": "🐝",
   "level": 2,
   "category": "Budi Pekerti",
-  "cover": "assets/covers/kebun.jpg",
+  "cover": "assets/book_covers/lebah-sari.jpg",
   "shortTitle": "Lebah Sari",
   "title": "Sari Si Lebah Jujur",
   "titleEn": "Sari the Honest Little Bee",
@@ -31,56 +31,56 @@
   "pages": [
     {
       "mood": "ceria",
-      "img": "assets/covers/kebun.jpg",
+      "img": "assets/book_covers/lebah-sari.jpg",
       "audio": "",
       "text": "Di di sarang madu hangat, Sari — lebah kecil bersayap tipis — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
       "textEn": "In di sarang madu hangat, Sari started the day with a warm smile and a curious heart."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/kebun.jpg",
+      "img": "assets/book_covers/awan-puti.jpg",
       "audio": "",
       "text": "Tiba-tiba, Sari sedang membantu merapikan toples madu. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
       "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
     },
     {
       "mood": "tegang",
-      "img": "assets/covers/kebun.jpg",
+      "img": "assets/book_covers/pelangi-desa.jpg",
       "audio": "",
       "text": "Namun tidak lama kemudian, tanpa sengaja sayapnya menyenggol satu toples. Situasi ini membuat Sari sempat terdiam dan berpikir sejenak.",
       "textEn": "Soon after, a small challenge appeared. It made Sari pause and think carefully for a moment."
     },
     {
       "mood": "sedih",
-      "img": "assets/covers/kebun.jpg",
+      "img": "assets/book_covers/kupu-warna.jpg",
       "audio": "",
       "text": "Pada awalnya, toples jatuh dan madu mengalir di daun. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
       "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
     },
     {
       "mood": "semangat",
-      "img": "assets/covers/kebun.jpg",
+      "img": "assets/book_covers/layang-angin.jpg",
       "audio": "",
       "text": "Lalu teringat sebuah ide baik: Sari menarik napas lalu jujur bercerita kepada Ratu. Semangat Sari kembali menyala lebih terang!",
       "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
     },
     {
       "mood": "ceria",
-      "img": "assets/covers/kebun.jpg",
+      "img": "assets/book_covers/kebun-nenek.jpg",
       "audio": "",
       "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. Ratu tersenyum bangga dan mereka membersihkan bersama dengan penuh tawa dan rasa syukur.",
       "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/kebun.jpg",
+      "img": "assets/book_covers/apel-merah.jpg",
       "audio": "",
       "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Sari sebuah pelajaran berharga untuk esok hari.",
       "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/kebun.jpg",
+      "img": "assets/story_imgs/s3_p1.jpg",
       "audio": "",
       "text": "Sorenya, Sari menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
       "textEn": "That afternoon, Sari retold the whole adventure while sketching the favorite moment in a notebook."

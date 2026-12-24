@@ -3,7 +3,7 @@
   "emoji": "♻️",
   "level": 3,
   "category": "Alam & Sains",
-  "cover": "assets/covers/bentuk.jpg",
+  "cover": "assets/book_covers/sampah-ajaib.jpg",
   "shortTitle": "Daur Ulang",
   "title": "Pasukan Daur Ulang Cilik",
   "titleEn": "The Little Recycling Squad",
@@ -31,63 +31,63 @@
   "pages": [
     {
       "mood": "ceria",
-      "img": "assets/covers/bentuk.jpg",
+      "img": "assets/book_covers/sampah-ajaib.jpg",
       "audio": "",
       "text": "Di di taman sekolah yang rimbun, Dina & Tim — kelompok sahabat peduli bumi — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
       "textEn": "In di taman sekolah yang rimbun, Dina & Tim started the day with a warm smile and a curious heart."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/bentuk.jpg",
+      "img": "assets/book_covers/angklung-sari.jpg",
       "audio": "",
       "text": "Tiba-tiba, Dina & Tim melihat tempat sampah sering tercampur. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
       "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
     },
     {
       "mood": "tegang",
-      "img": "assets/covers/bentuk.jpg",
+      "img": "assets/book_covers/kereta-cilik.jpg",
       "audio": "",
       "text": "Namun tidak lama kemudian, mereka mengusulkan tiga tong sampah berwarna jelas. Situasi ini membuat Dina & Tim sempat terdiam dan berpikir sejenak.",
       "textEn": "Soon after, a small challenge appeared. It made Dina & Tim pause and think carefully for a moment."
     },
     {
       "mood": "sedih",
-      "img": "assets/covers/bentuk.jpg",
+      "img": "assets/book_covers/kebun-nenek.jpg",
       "audio": "",
       "text": "Pada awalnya, sampah daun dikumpulkan untuk pupuk kompos taman. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
       "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
     },
     {
       "mood": "semangat",
-      "img": "assets/covers/bentuk.jpg",
+      "img": "assets/book_covers/pelangi-desa.jpg",
       "audio": "",
       "text": "Lalu teringat sebuah ide baik: botol plastik bersih didaur ulang jadi pot gantung. Semangat Dina & Tim kembali menyala lebih terang!",
       "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
     },
     {
       "mood": "ceria",
-      "img": "assets/covers/bentuk.jpg",
+      "img": "assets/story_imgs/s3_p5.jpg",
       "audio": "",
       "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. taman sekolah berubah menjadi sudut hijau paling favorit dengan penuh tawa dan rasa syukur.",
       "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/bentuk.jpg",
+      "img": "assets/story_imgs/s2_p4.jpg",
       "audio": "",
       "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Dina & Tim sebuah pelajaran berharga untuk esok hari.",
       "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/bentuk.jpg",
+      "img": "assets/book_covers/kucing-milo.jpg",
       "audio": "",
       "text": "Sorenya, Dina & Tim menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
       "textEn": "That afternoon, Dina & Tim retold the whole adventure while sketching the favorite moment in a notebook."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/bentuk.jpg",
+      "img": "assets/book_covers/bebek-lala.jpg",
       "audio": "",
       "text": "Saat langit berubah pastel lembut, Dina & Tim tersenyum tenang mengetahui setiap tantangan selalu bisa diatasi dengan hati yang baik dan pikiran yang terbuka.",
       "textEn": "As the sky softened into gentle pastels, Dina & Tim smiled knowing every challenge can be met with kindness and curiosity."

@@ -3,7 +3,7 @@
   "emoji": "🚀",
   "level": 3,
   "category": "Petualangan",
-  "cover": "assets/covers/space.jpg",
+  "cover": "assets/book_covers/astronot-nara.jpg",
   "shortTitle": "Astronot Nara",
   "title": "Mimpi Astronot Cilik",
   "titleEn": "Nara's Little Astronaut Dream",
@@ -66,28 +66,28 @@
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/space.jpg",
+      "img": "assets/book_covers/astronot-nara.jpg",
       "audio": "",
       "text": "Di dalam mimpinya, Nara mampir ke sebuah planet bercincin pastel. Ia mencatat warna awan dan menghitung bintang yang berkilau seperti lentera.",
       "textEn": "In her dream, Nara visited a pastel ringed planet. She noted the cloud colors and counted stars twinkling like tiny lanterns."
     },
     {
       "mood": "semangat",
-      "img": "assets/covers/robot.jpg",
+      "img": "assets/story_imgs/s4_p1.jpg",
       "audio": "",
       "text": "Seekor robot kecil ramah menyambutnya dengan lambaian ceria. Mereka bersama-sama memperbaiki satelit mainan yang miring menggunakan obeng bintang.",
       "textEn": "A friendly little robot greeted her with a cheerful wave. Together they fixed a tilted toy satellite using a star-shaped wrench."
     },
     {
       "mood": "ceria",
-      "img": "assets/covers/space.jpg",
+      "img": "assets/story_imgs/s4_p2.jpg",
       "audio": "",
       "text": "Saat alarm pagi berbunyi, Nara bangun dengan penuh semangat. Ia langsung membuka buku tulis barunya dan menggambar semua planet yang ia temui di mimpi.",
       "textEn": "When the morning alarm rang, Nara woke up full of energy. She opened her notebook right away and sketched every planet from her dream."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/profesi.jpg",
+      "img": "assets/story_imgs/s4_p3.jpg",
       "audio": "",
       "text": "Ayah dan Ibu tersenyum melihat semangat Nara. Siapa tahu suatu hari nanti, astronot kecil dari kamar hangat ini benar-benar terbang menjelajah angkasa.",
       "textEn": "Mom and Dad smiled at Nara's curiosity. Who knows—one day this little dreamer from a cozy bedroom might truly explore the stars."

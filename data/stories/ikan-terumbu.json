@@ -3,7 +3,7 @@
   "emoji": "🐠",
   "level": 2,
   "category": "Alam & Sains",
-  "cover": "assets/covers/ocean.jpg",
+  "cover": "assets/book_covers/ikan-terumbu.jpg",
   "shortTitle": "Bimo Karang",
   "title": "Petualangan Bimo di Terumbu Karang",
   "titleEn": "Bimo's Coral Reef Adventure",
@@ -31,56 +31,56 @@
   "pages": [
     {
       "mood": "ceria",
-      "img": "assets/covers/ocean.jpg",
+      "img": "assets/book_covers/ikan-terumbu.jpg",
       "audio": "",
       "text": "Di di terumbu karang warna-warni, Bimo — ikan badut ceria — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
       "textEn": "In di terumbu karang warna-warni, Bimo started the day with a warm smile and a curious heart."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/ocean.jpg",
+      "img": "assets/book_covers/layar-pinisi.jpg",
       "audio": "",
       "text": "Tiba-tiba, Bimo bermain petak umpet bersama anemon. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
       "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
     },
     {
       "mood": "tegang",
-      "img": "assets/covers/ocean.jpg",
+      "img": "assets/book_covers/lentera-laut.jpg",
       "audio": "",
       "text": "Namun tidak lama kemudian, tiba-tiba selembar plastik menutupi pintu karang. Situasi ini membuat Bimo sempat terdiam dan berpikir sejenak.",
       "textEn": "Soon after, a small challenge appeared. It made Bimo pause and think carefully for a moment."
     },
     {
       "mood": "sedih",
-      "img": "assets/covers/ocean.jpg",
+      "img": "assets/book_covers/penyu-tiko.jpg",
       "audio": "",
       "text": "Pada awalnya, Bimo dan kawan-kawan ikan merasa kebingungan. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
       "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
     },
     {
       "mood": "semangat",
-      "img": "assets/covers/ocean.jpg",
+      "img": "assets/book_covers/komodo-pulau.jpg",
       "audio": "",
       "text": "Lalu teringat sebuah ide baik: seekor penyelam cilik memungut plastik itu ke jaring. Semangat Bimo kembali menyala lebih terang!",
       "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
     },
     {
       "mood": "ceria",
-      "img": "assets/covers/ocean.jpg",
+      "img": "assets/story_imgs/s1_p1.jpg",
       "audio": "",
       "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. terumbu karang kembali jernih dan ikan menari bebas dengan penuh tawa dan rasa syukur.",
       "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/ocean.jpg",
+      "img": "assets/story_imgs/s1_p2.jpg",
       "audio": "",
       "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Bimo sebuah pelajaran berharga untuk esok hari.",
       "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/ocean.jpg",
+      "img": "assets/story_imgs/s1_p3.jpg",
       "audio": "",
       "text": "Sorenya, Bimo menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
       "textEn": "That afternoon, Bimo retold the whole adventure while sketching the favorite moment in a notebook."

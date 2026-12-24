@@ -3,7 +3,7 @@
   "emoji": "🦁",
   "level": 2,
   "category": "Budi Pekerti",
-  "cover": "assets/covers/land.jpg",
+  "cover": "assets/book_covers/singa-kelinci.jpg",
   "shortTitle": "Singa & Kelinci",
   "title": "Singa & Kelinci yang Saling Bantu",
   "titleEn": "The Little Lion and the Brave Rabbit",
@@ -66,21 +66,21 @@
     },
     {
       "mood": "ceria",
-      "img": "assets/covers/hutan.jpg",
+      "img": "assets/book_covers/singa-kelinci.jpg",
       "audio": "",
       "text": "Untuk merayakan persahabatan baru mereka, keempat sahabat itu duduk di bawah pohon beringin sambil berbagi buah-buahan manis yang dipetik Monyet lincah.",
       "textEn": "To celebrate their new friendship, the four friends sat under a big banyan tree sharing sweet fruits picked by the nimble monkey."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/land.jpg",
+      "img": "assets/story_imgs/s2_p1.jpg",
       "audio": "",
       "text": "Singa kecil berjanji mulai hari itu ia akan menjaga padang rumput agar semua hewan kecil merasa aman saat bermain.",
       "textEn": "The little lion promised that from that day on, he would help keep the meadow safe so all small animals could play freely."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/hutan.jpg",
+      "img": "assets/story_imgs/s2_p2.jpg",
       "audio": "",
       "text": "Saat senja tiba, tawa mereka masih terdengar hangat di seluruh padang. Persahabatan sejati tidak pernah melihat besar atau kecilnya tubuh.",
       "textEn": "As dusk fell, their warm laughter echoed across the meadow. True friendship never measures how big or small you are."

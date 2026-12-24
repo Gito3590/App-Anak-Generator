@@ -3,7 +3,7 @@
   "emoji": "🦕",
   "level": 3,
   "category": "Alam & Sains",
-  "cover": "assets/covers/dino.jpg",
+  "cover": "assets/book_covers/jejak-dino.jpg",
   "shortTitle": "Jejak Dino",
   "title": "Misteri Jejak Kaki Dinosaurus",
   "titleEn": "Mystery of the Dinosaur Footprints",
@@ -31,63 +31,63 @@
   "pages": [
     {
       "mood": "ceria",
-      "img": "assets/covers/dino.jpg",
+      "img": "assets/book_covers/jejak-dino.jpg",
       "audio": "",
       "text": "Di di museum sejarah alam, Arka — pecinta fosil cilik — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
       "textEn": "In di museum sejarah alam, Arka started the day with a warm smile and a curious heart."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/dino.jpg",
+      "img": "assets/book_covers/hujan-daun.jpg",
       "audio": "",
       "text": "Tiba-tiba, Arka mengikuti kelas paleontologi akhir pekan. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
       "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
     },
     {
       "mood": "tegang",
-      "img": "assets/covers/dino.jpg",
+      "img": "assets/book_covers/singa-kelinci.jpg",
       "audio": "",
       "text": "Namun tidak lama kemudian, ia melihat cetakan batu dengan tiga jari besar. Situasi ini membuat Arka sempat terdiam dan berpikir sejenak.",
       "textEn": "Soon after, a small challenge appeared. It made Arka pause and think carefully for a moment."
     },
     {
       "mood": "sedih",
-      "img": "assets/covers/dino.jpg",
+      "img": "assets/story_imgs/s2_p1.jpg",
       "audio": "",
       "text": "Pada awalnya, Arka mengukur jarak langkah memakai penggaris kecil. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
       "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
     },
     {
       "mood": "semangat",
-      "img": "assets/covers/dino.jpg",
+      "img": "assets/story_imgs/s2_p2.jpg",
       "audio": "",
       "text": "Lalu teringat sebuah ide baik: ia membandingkannya dengan gambar dinosaurus pemakan daun. Semangat Arka kembali menyala lebih terang!",
       "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
     },
     {
       "mood": "ceria",
-      "img": "assets/covers/dino.jpg",
+      "img": "assets/story_imgs/s2_p3.jpg",
       "audio": "",
       "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. rasa ingin tahunya membuat seluruh kelas ikut terpukau dengan penuh tawa dan rasa syukur.",
       "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/dino.jpg",
+      "img": "assets/story_imgs/s2_p4.jpg",
       "audio": "",
       "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Arka sebuah pelajaran berharga untuk esok hari.",
       "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/dino.jpg",
+      "img": "assets/story_imgs/s2_p5.jpg",
       "audio": "",
       "text": "Sorenya, Arka menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
       "textEn": "That afternoon, Arka retold the whole adventure while sketching the favorite moment in a notebook."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/dino.jpg",
+      "img": "assets/book_covers/kancil-sungai.jpg",
       "audio": "",
       "text": "Saat langit berubah pastel lembut, Arka tersenyum tenang mengetahui setiap tantangan selalu bisa diatasi dengan hati yang baik dan pikiran yang terbuka.",
       "textEn": "As the sky softened into gentle pastels, Arka smiled knowing every challenge can be met with kindness and curiosity."

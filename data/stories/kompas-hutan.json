@@ -3,7 +3,7 @@
   "emoji": "🧭",
   "level": 3,
   "category": "Petualangan",
-  "cover": "assets/covers/hutan.jpg",
+  "cover": "assets/book_covers/kompas-hutan.jpg",
   "shortTitle": "Kompas Hutan",
   "title": "Tersesat di Hutan Pinus",
   "titleEn": "Lost in the Pine Forest",
@@ -31,63 +31,63 @@
   "pages": [
     {
       "mood": "ceria",
-      "img": "assets/covers/hutan.jpg",
+      "img": "assets/book_covers/kompas-hutan.jpg",
       "audio": "",
       "text": "Di di jalur berkemah hutan pinus, Nino — pramuka siaga pemberani — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
       "textEn": "In di jalur berkemah hutan pinus, Nino started the day with a warm smile and a curious heart."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/hutan.jpg",
+      "img": "assets/book_covers/lebah-sari.jpg",
       "audio": "",
       "text": "Tiba-tiba, Nino berjalan sedikit terlalu cepat dari regu. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
       "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
     },
     {
       "mood": "tegang",
-      "img": "assets/covers/hutan.jpg",
+      "img": "assets/book_covers/hujan-daun.jpg",
       "audio": "",
       "text": "Namun tidak lama kemudian, semua pohon pinus terlihat sangat mirip. Situasi ini membuat Nino sempat terdiam dan berpikir sejenak.",
       "textEn": "Soon after, a small challenge appeared. It made Nino pause and think carefully for a moment."
     },
     {
       "mood": "sedih",
-      "img": "assets/covers/hutan.jpg",
+      "img": "assets/book_covers/singa-kelinci.jpg",
       "audio": "",
       "text": "Pada awalnya, Nino berhenti, menarik napas, lalu memeriksa kompasnya. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
       "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
     },
     {
       "mood": "semangat",
-      "img": "assets/covers/hutan.jpg",
+      "img": "assets/story_imgs/s2_p1.jpg",
       "audio": "",
       "text": "Lalu teringat sebuah ide baik: ia meniup peluit sesuai aturan keselamatan pramuka. Semangat Nino kembali menyala lebih terang!",
       "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
     },
     {
       "mood": "ceria",
-      "img": "assets/covers/hutan.jpg",
+      "img": "assets/story_imgs/s2_p2.jpg",
       "audio": "",
       "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. tak lama kemudian kakak pembina dan regunya datang menjemput dengan penuh tawa dan rasa syukur.",
       "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/hutan.jpg",
+      "img": "assets/story_imgs/s2_p3.jpg",
       "audio": "",
       "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Nino sebuah pelajaran berharga untuk esok hari.",
       "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/hutan.jpg",
+      "img": "assets/story_imgs/s2_p4.jpg",
       "audio": "",
       "text": "Sorenya, Nino menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
       "textEn": "That afternoon, Nino retold the whole adventure while sketching the favorite moment in a notebook."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/hutan.jpg",
+      "img": "assets/story_imgs/s2_p5.jpg",
       "audio": "",
       "text": "Saat langit berubah pastel lembut, Nino tersenyum tenang mengetahui setiap tantangan selalu bisa diatasi dengan hati yang baik dan pikiran yang terbuka.",
       "textEn": "As the sky softened into gentle pastels, Nino smiled knowing every challenge can be met with kindness and curiosity."

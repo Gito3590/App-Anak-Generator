@@ -3,7 +3,7 @@
   "emoji": "🌧️",
   "level": 1,
   "category": "Alam & Sains",
-  "cover": "assets/covers/alam.jpg",
+  "cover": "assets/book_covers/awan-puti.jpg",
   "shortTitle": "Awan Puti",
   "title": "Awan Baik Hati",
   "titleEn": "Puti the Kind Little Cloud",
@@ -66,14 +66,14 @@
     },
     {
       "mood": "penasaran",
-      "img": "assets/covers/kebun.jpg",
+      "img": "assets/book_covers/awan-puti.jpg",
       "audio": "",
       "text": "Di bawah pelangi, seekor lebah kecil terbang ke bunga matahari yang baru mekar. 'Terima kasih ya, Awan Puti! Sekarang maduku jadi manis lagi,' ucap lebah dengan riang.",
       "textEn": "Under the rainbow, a little bee buzzed to a fresh sunflower. 'Thank you, Cloud Puti! Now my nectar is sweet again,' said the bee happily."
     },
     {
       "mood": "hangat",
-      "img": "assets/covers/alam.jpg",
+      "img": "assets/story_imgs/s3_p1.jpg",
       "audio": "",
       "text": "Puti kembali melayang tinggi di langit cerah. Ia jadi tahu bahwa hujan kecil yang diberikan dengan tulus bisa menghidupkan seluruh taman yang indah.",
       "textEn": "Puti floated back up into the bright sky. She learned that even a gentle rain shared with love can bring a whole garden back to life."
