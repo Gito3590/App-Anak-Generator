@@ -132,6 +132,35 @@
       transform-origin: right center;
     }
 
+    /* Gentle Storybook Ken Burns Scene Motion */
+    @keyframes kbZoomIn {
+      0%   { transform: scale(1.0) translate(0, 0); }
+      100% { transform: scale(1.08) translate(-1.2%, -1%); }
+    }
+    @keyframes kbZoomOut {
+      0%   { transform: scale(1.08) translate(1%, 0.8%); }
+      100% { transform: scale(1.0) translate(0, 0); }
+    }
+    @keyframes kbPanRight {
+      0%   { transform: scale(1.07) translate(-2%, 0); }
+      100% { transform: scale(1.07) translate(2%, -1%); }
+    }
+    @keyframes kbPanLeft {
+      0%   { transform: scale(1.07) translate(2%, -0.5%); }
+      100% { transform: scale(1.07) translate(-2%, 0.8%); }
+    }
+    .kb-anim-0 { animation: kbZoomIn 9s ease-in-out infinite alternate; will-change: transform; }
+    .kb-anim-1 { animation: kbPanRight 10s ease-in-out infinite alternate; will-change: transform; }
+    .kb-anim-2 { animation: kbZoomOut 9s ease-in-out infinite alternate; will-change: transform; }
+    .kb-anim-3 { animation: kbPanLeft 10s ease-in-out infinite alternate; will-change: transform; }
+    .story-mood-ceria    { background: radial-gradient(circle at 80% 15%, rgba(254,240,138,0.16), transparent 60%); }
+    .story-mood-lembut   { background: radial-gradient(circle at 20% 20%, rgba(244,114,182,0.14), transparent 62%); }
+    .story-mood-tegang   { background: radial-gradient(circle at 50% 85%, rgba(124,58,237,0.18), transparent 62%); }
+    .story-mood-tenang   { background: radial-gradient(circle at 50% 15%, rgba(125,211,252,0.16), transparent 62%); }
+    .story-mood-bangga   { background: radial-gradient(circle at 80% 80%, rgba(253,186,116,0.18), transparent 62%); }
+    .story-mood-kagum    { background: radial-gradient(circle at 50% 50%, rgba(196,181,253,0.18), transparent 65%); }
+
+
     /* Print Styles - Clean A4 PDF Export */
     @media print {
       @page {
@@ -2918,7 +2947,8 @@ Nilai mood: ceria, penasaran, sedih, tegang, semangat, hangat.`;
               <div class="story-book-wrap">
                 <div class="${flipCls} bg-gradient-to-b from-amber-50/40 to-white border-2 border-purple-200 rounded-3xl overflow-hidden shadow-md">
                   <div class="relative aspect-[4/3] w-full bg-purple-50 overflow-hidden">
-                    <img src="${pg.img}" alt="${escapeHtml(displayTitle)} halaman ${learnState.storyPageIdx + 1}" class="w-full h-full object-cover" />
+                    <img key="${curStoryKey}-${learnState.storyPageIdx}" src="${pg.img}" alt="${escapeHtml(displayTitle)} halaman ${learnState.storyPageIdx + 1}" class="w-full h-full object-cover kb-anim-${learnState.storyPageIdx % 4}" />
+                    <div class="pointer-events-none absolute inset-0 story-mood-${pg.mood || 'ceria'}"></div>
                     <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/90 backdrop-blur-sm text-[11px] font-bold text-[#2e1065] shadow-sm">${st.emoji} ${escapeHtml(displayTitle)}</div>
                     <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-[#2e1065]/80 text-white text-[11px] font-bold">Hal ${learnState.storyPageIdx + 1} / ${st.pages.length}</div>
                     <div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full border text-[11px] font-bold shadow-sm ${m.cls}">${m.label}</div>

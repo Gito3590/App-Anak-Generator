@@ -1,0 +1,82 @@
+{
+  "id": "bebek-lala",
+  "emoji": "🦆",
+  "level": 1,
+  "category": "Budi Pekerti",
+  "cover": "assets/book_covers/bebek-lala.jpg",
+  "shortTitle": "Bebek Lala",
+  "title": "Lala Suka Mandi Pagi",
+  "titleEn": "Lala Loves Morning Baths",
+  "moral": "Pesan Moral: Menjaga kebersihan membuat tubuh segar dan sehat.",
+  "moralEn": "Moral: Staying clean keeps our body fresh and healthy.",
+  "discussion": "Siapa yang sudah rajin mandi pagi tanpa diminta hari ini?",
+  "discussionEn": "Who took a morning bath cheerfully without being reminded today?",
+  "quiz": {
+    "q": "Mengapa Lala senang setelah mandi?",
+    "qEn": "Why did Lala feel happy after her bath?",
+    "opts": [
+      "Bulunya bersih & segar",
+      "Airnya menjadi es",
+      "Ia tertidur di lumpur"
+    ],
+    "optsEn": [
+      "Her feathers felt clean & fresh",
+      "The water turned to ice",
+      "She slept in the mud"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": false,
+  "hasAiAudio": false,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/book_covers/bebek-lala.jpg",
+      "audio": "",
+      "text": "Di di kolam jernih belakang rumah, Lala — anak bebek kuning — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
+      "textEn": "In di kolam jernih belakang rumah, Lala started the day with a warm smile and a curious heart."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/book_covers/kado-ibu.jpg",
+      "audio": "",
+      "text": "Tiba-tiba, Lala suka bermain lumpur setelah hujan. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+    },
+    {
+      "mood": "tegang",
+      "img": "assets/book_covers/angklung-sari.jpg",
+      "audio": "",
+      "text": "Namun tidak lama kemudian, bulu kuningnya menjadi kotor dan lengket. Situasi ini membuat Lala sempat terdiam dan berpikir sejenak.",
+      "textEn": "Soon after, a small challenge appeared. It made Lala pause and think carefully for a moment."
+    },
+    {
+      "mood": "sedih",
+      "img": "assets/book_covers/kereta-cilik.jpg",
+      "audio": "",
+      "text": "Pada awalnya, Mama bebek mengajak Lala bermain busa di air bersih. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/book_covers/sampah-ajaib.jpg",
+      "audio": "",
+      "text": "Lalu teringat sebuah ide baik: kwek-kwek! Lala mengibaskan sayapnya penuh tawa. Semangat Lala kembali menyala lebih terang!",
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/book_covers/kebun-nenek.jpg",
+      "audio": "",
+      "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. kini bulu Lala berkilau bersih dan wangi dengan penuh tawa dan rasa syukur.",
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/book_covers/pelangi-desa.jpg",
+      "audio": "",
+      "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Lala sebuah pelajaran berharga untuk esok hari.",
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "awan-puti",
+  "emoji": "🌧️",
+  "level": 1,
+  "category": "Alam & Sains",
+  "cover": "assets/book_covers/awan-puti.jpg",
+  "shortTitle": "Awan Puti",
+  "title": "Awan Baik Hati",
+  "titleEn": "Puti the Kind Little Cloud",
+  "moral": "Pesan Moral: Berbagi kebaikan membuat lingkungan di sekitar kita ikut bahagia.",
+  "moralEn": "Moral: Sharing kindness makes everyone around us feel happy too.",
+  "discussion": "Kebaikan kecil apa yang bisa kita lakukan hari ini untuk tanaman atau teman di sekitar kita?",
+  "discussionEn": "What small act of kindness can we do today for someone or a plant nearby?",
+  "quiz": {
+    "q": "Apa yang muncul di langit setelah hujan turun membasahi taman?",
+    "qEn": "What appeared in the sky after the rain refreshed the garden?",
+    "opts": [
+      "Pelangi warna-warni",
+      "Salju tebal",
+      "Bintang jatuh"
+    ],
+    "optsEn": [
+      "A colorful rainbow",
+      "Heavy snow",
+      "A shooting star"
+    ],
+    "ansIdx": 0
+  },
+  "hasUniqueArt": true,
+  "hasAiAudio": true,
+  "pages": [
+    {
+      "mood": "ceria",
+      "img": "assets/story_imgs/s3_p1.jpg",
+      "audio": "assets/audio/s3_p1.mp3",
+      "text": "Di langit biru yang luas, seekor awan putih lembut bernama Puti senang sekali melayang-layang sambil memandangi taman hijau di bawahnya. Ia selalu tersenyum melihat kupu-kupu dan kolam kecil yang tenang.",
+      "textEn": "High in the wide blue sky, a fluffy white cloud named Puti loved floating above a green garden. She always smiled at the butterflies and the calm little pond below."
+    },
+    {
+      "mood": "sedih",
+      "img": "assets/story_imgs/s3_p2.jpg",
+      "audio": "assets/audio/s3_p2.mp3",
+      "text": "Namun pada musim kemarau yang panas, tanah di taman menjadi kering. Bunga-bunga matahari mulai menunduk layu karena sangat kehausan. Melihat itu, hati Puti merasa sedih dan ingin segera menolong.",
+      "textEn": "During the hot dry season, the garden soil turned dry. The sunflowers began to droop because they were so thirsty. Seeing this, Puti felt sad and wanted to help right away."
+    },
+    {
+      "mood": "semangat",
+      "img": "assets/story_imgs/s3_p3.jpg",
+      "audio": "assets/audio/s3_p3.mp3",
+      "text": "Puti sadar ia terlalu kecil jika bekerja sendirian. Maka ia melambai riang memanggil awan-awan sahabatnya di langit untuk berkumpul bersama dan menyiapkan hujan lembut bagi taman di bawah.",
+      "textEn": "Puti knew she was too small to do it alone. So she waved cheerfully to gather her cloud friends in the sky and prepare a gentle rain shower for the garden."
+    },
+    {
+      "mood": "ceria",
+      "img": "assets/story_imgs/s3_p4.jpg",
+      "audio": "assets/audio/s3_p4.mp3",
+      "text": "Tik… tik… tik…! Rintik air hujan yang sejuk mulai turun membasahi tanah dan daun. Semua bunga matahari dan bunga warna-warni kembali menegakkan kelopaknya sambil tertawa gembira.",
+      "textEn": "Drip… drop… drip! Cool raindrops began to fall softly on the soil and leaves. All the sunflowers and colorful blossoms lifted their petals again with joyful smiles."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/story_imgs/s3_p5.jpg",
+      "audio": "assets/audio/s3_p5.mp3",
+      "text": "Keesokan paginya, taman itu tampak segar dan bermekaran indah. Sebagai tanda terima kasih, muncul pelangi warna-warni besar di langit, membuat Puti dan matahari tersenyum bangga bersama.",
+      "textEn": "The next morning, the garden looked fresh and bloomed beautifully. As a thank-you, a bright rainbow arched across the sky, making Puti and the sun smile proudly together."
+    },
+    {
+      "mood": "penasaran",
+      "img": "assets/book_covers/awan-puti.jpg",
+      "audio": "",
+      "text": "Di bawah pelangi, seekor lebah kecil terbang ke bunga matahari yang baru mekar. 'Terima kasih ya, Awan Puti! Sekarang maduku jadi manis lagi,' ucap lebah dengan riang.",
+      "textEn": "Under the rainbow, a little bee buzzed to a fresh sunflower. 'Thank you, Cloud Puti! Now my nectar is sweet again,' said the bee happily."
+    },
+    {
+      "mood": "hangat",
+      "img": "assets/story_imgs/s3_p1.jpg",
+      "audio": "",
+      "text": "Puti kembali melayang tinggi di langit cerah. Ia jadi tahu bahwa hujan kecil yang diberikan dengan tulus bisa menghidupkan seluruh taman yang indah.",
+      "textEn": "Puti floated back up into the bright sky. She learned that even a gentle rain shared with love can bring a whole garden back to life."
+    }
+  ]
+}
