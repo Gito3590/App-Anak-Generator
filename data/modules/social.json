@@ -358,5 +358,1145 @@
       "7 sila"
     ],
     "ans": "5 sila"
+  },
+  {
+    "id": "ips-025",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "😊",
+    "title": "Senyum, Sapa, dan Salam",
+    "fact": "Menyapa teman, guru, dan tetangga dengan senyum ramah membuat lingkungan terasa hangat dan penuh persahabatan.",
+    "q": "Sikap ramah saat bertemu guru adalah?",
+    "opts": [
+      "Bersembunyi",
+      "Menyapa dengan sopan",
+      "Cemberut"
+    ],
+    "ans": "Menyapa dengan sopan"
+  },
+  {
+    "id": "ips-026",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "⏰",
+    "title": "Disiplin Waktu",
+    "fact": "Bangun pagi dan datang tepat waktu ke sekolah melatih kita menjadi anak yang bertanggung jawab dan dipercaya.",
+    "q": "Contoh sikap disiplin adalah?",
+    "opts": [
+      "Lupa tugas",
+      "Sering terlambat",
+      "Datang tepat waktu"
+    ],
+    "ans": "Datang tepat waktu"
+  },
+  {
+    "id": "ips-027",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🧹",
+    "title": "Merapikan Mainan Sendiri",
+    "fact": "Setelah selesai bermain, merapikan mainan kembali ke kotak melatih kemandirian dan membantu meringankan tugas orang tua.",
+    "q": "Apa yang dilakukan setelah selesai bermain?",
+    "opts": [
+      "Meninggalkannya berserakan",
+      "Menyuruh adik terus",
+      "Merapikan mainan"
+    ],
+    "ans": "Merapikan mainan"
+  },
+  {
+    "id": "ips-028",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "👂",
+    "title": "Mendengarkan Saat Orang Lain Bicara",
+    "fact": "Menunggu giliran berbicara dan mendengarkan dengan tenang adalah bentuk rasa hormat kepada teman dan orang tua.",
+    "q": "Saat teman sedang berbicara, sebaiknya kita?",
+    "opts": [
+      "Mendengarkan dengan baik",
+      "Memotong pembicaraan",
+      "Berteriak"
+    ],
+    "ans": "Mendengarkan dengan baik"
+  },
+  {
+    "id": "ips-029",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🤍",
+    "title": "Jujur Meski Sulit",
+    "fact": "Mengatakan kebenaran saat membuat kesalahan lebih mulia daripada berbohong karena kejujuran membangun kepercayaan.",
+    "q": "Mengapa kita harus berkata jujur?",
+    "opts": [
+      "Supaya takut",
+      "Agar dipercaya orang lain",
+      "Agar bisa marah"
+    ],
+    "ans": "Agar dipercaya orang lain"
+  },
+  {
+    "id": "ips-030",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🤝",
+    "title": "Berbagi dengan Adik & Teman",
+    "fact": "Berbagi makanan atau mainan membuat hati senang dan mempererat persahabatan di rumah maupun di sekolah.",
+    "q": "Manfaat suka berbagi adalah?",
+    "opts": [
+      "Menjadi pelit",
+      "Membuat sedih",
+      "Menambah teman & kebahagiaan"
+    ],
+    "ans": "Menambah teman & kebahagiaan"
+  },
+  {
+    "id": "ips-031",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🚦",
+    "title": "Menyeberang di Zebra Cross",
+    "fact": "Saat menyeberang jalan, gunakan zebra cross dan tengok kanan kiri didampingi orang dewasa agar selamat.",
+    "q": "Tempat aman menyeberang jalan disebut?",
+    "opts": [
+      "Rel kereta",
+      "Zebra cross",
+      "Tengah tikungan"
+    ],
+    "ans": "Zebra cross"
+  },
+  {
+    "id": "ips-032",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "👮",
+    "title": "Polisi Menjaga Keamanan",
+    "fact": "Polisi bertugas menjaga keamanan lingkungan dan mengatur lalu lintas di jalan raya agar tertib dan aman.",
+    "q": "Siapa yang mengatur lalu lintas di jalan raya?",
+    "opts": [
+      "Nelayan",
+      "Arsitek",
+      "Polisi"
+    ],
+    "ans": "Polisi"
+  },
+  {
+    "id": "ips-033",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🎣",
+    "title": "Nelayan di Lautan",
+    "fact": "Nelayan berangkat melaut menangkap ikan segar untuk kebutuhan pangan bergizi masyarakat di darat.",
+    "q": "Pekerjaan mencari ikan di laut adalah?",
+    "opts": [
+      "Petani",
+      "Nelayan",
+      "Pilot"
+    ],
+    "ans": "Nelayan"
+  },
+  {
+    "id": "ips-034",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "✈️",
+    "title": "Pilot Mengemudikan Pesawat",
+    "fact": "Pilot menerbangkan pesawat terbang dengan aman menghubungkan pulau-pulau di Indonesia yang luas.",
+    "q": "Orang yang mengemudikan pesawat disebut?",
+    "opts": [
+      "Nahkoda",
+      "Masinis",
+      "Pilot"
+    ],
+    "ans": "Pilot"
+  },
+  {
+    "id": "ips-035",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🚂",
+    "title": "Masinis Pengemudi Kereta",
+    "fact": "Masinis bertugas menjalankan kereta api di atas rel tepat waktu sesuai jadwal stasiun.",
+    "q": "Orang yang mengemudikan kereta api disebut?",
+    "opts": [
+      "Dokter",
+      "Sopir kapal",
+      "Masinis"
+    ],
+    "ans": "Masinis"
+  },
+  {
+    "id": "ips-036",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "⚓",
+    "title": "Nahkoda di Atas Kapal",
+    "fact": "Nahkoda adalah pemimpin pelayaran kapal laut agar penumpang dan barang sampai ke pelabuhan tujuan dengan selamat.",
+    "q": "Pemimpin kemudi kapal laut disebut?",
+    "opts": [
+      "Dalang",
+      "Pilot",
+      "Nahkoda"
+    ],
+    "ans": "Nahkoda"
+  },
+  {
+    "id": "ips-037",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "👨‍🍳",
+    "title": "Koki Memasak Lezat",
+    "fact": "Koki meracik masakan sehat dan lezat di dapur restoran dengan memperhatikan kebersihan bahan makanan.",
+    "q": "Profesi ahli memasak adalah?",
+    "opts": [
+      "Tukang pos",
+      "Koki",
+      "Arsitek"
+    ],
+    "ans": "Koki"
+  },
+  {
+    "id": "ips-038",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "📬",
+    "title": "Kurir & Pak Pos",
+    "fact": "Kurir dan petugas pos mengantarkan surat serta paket kiriman ke alamat rumah kita dengan rapi.",
+    "q": "Tugas Pak Pos adalah?",
+    "opts": [
+      "Mengantarkan surat & paket",
+      "Menambang batu",
+      "Menangkap ikan"
+    ],
+    "ans": "Mengantarkan surat & paket"
+  },
+  {
+    "id": "ips-039",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🏗️",
+    "title": "Arsitek Merancang Bangunan",
+    "fact": "Arsitek menggambar rancangan rumah, sekolah, dan jembatan agar kokoh, indah, dan nyaman digunakan.",
+    "q": "Orang yang merancang bangunan disebut?",
+    "opts": [
+      "Petani",
+      "Pelukis wajah",
+      "Arsitek"
+    ],
+    "ans": "Arsitek"
+  },
+  {
+    "id": "ips-040",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "📚",
+    "title": "Pustakawan Penjaga Buku",
+    "fact": "Pustakawan merapikan koleksi buku di perpustakaan dan membantu pengunjung menemukan buku bacaan yang tepat.",
+    "q": "Tempat meminjam banyak buku disebut?",
+    "opts": [
+      "Perpustakaan",
+      "Bengkel",
+      "Pasar ikan"
+    ],
+    "ans": "Perpustakaan"
+  },
+  {
+    "id": "ips-041",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "💰",
+    "title": "Menabung Sejak Kecil",
+    "fact": "Menyisihkan sebagian uang jajan ke celengan melatih kebiasaan hemat untuk kebutuhan penting di masa depan.",
+    "q": "Kebiasaan menyisihkan uang disebut?",
+    "opts": [
+      "Menabung",
+      "Menghilangkan",
+      "Memboroskan"
+    ],
+    "ans": "Menabung"
+  },
+  {
+    "id": "ips-042",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🧍",
+    "title": "Mengantre dengan Tertib",
+    "fact": "Berdiri rapi menunggu giliran di kasir atau loket disebut mengantre dan menghormati hak orang lain.",
+    "q": "Saat membeli tiket ramai kita harus?",
+    "opts": [
+      "Mengantre dengan tertib",
+      "Berlari",
+      "Menyerobot depan"
+    ],
+    "ans": "Mengantre dengan tertib"
+  },
+  {
+    "id": "ips-043",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🌳",
+    "title": "Menyayangi Hewan & Tumbuhan",
+    "fact": "Memberi makan hewan peliharaan dan menyiram tanaman secara rutin adalah wujud kasih sayang pada makhluk hidup.",
+    "q": "Cara merawat tanaman di rumah adalah?",
+    "opts": [
+      "Mematahkan ranting",
+      "Menutup dari matahari",
+      "Menyiram secara rutin"
+    ],
+    "ans": "Menyiram secara rutin"
+  },
+  {
+    "id": "ips-044",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "👨‍👩‍👧",
+    "title": "Keluarga Inti",
+    "fact": "Keluarga inti terdiri dari ayah, ibu, dan anak yang saling menyayangi dan melindungi di rumah.",
+    "q": "Siapa saja anggota keluarga inti?",
+    "opts": [
+      "Hanya tetangga",
+      "Teman sekolah",
+      "Ayah, ibu, dan anak"
+    ],
+    "ans": "Ayah, ibu, dan anak"
+  },
+  {
+    "id": "ips-045",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "👵",
+    "title": "Menghormati Orang Tua & Kakek Nenek",
+    "fact": "Berbicara lembut dan membantu kakek nenek adalah bentuk bakti dan penghormatan kepada orang yang lebih tua.",
+    "q": "Sikap baik kepada orang lebih tua adalah?",
+    "opts": [
+      "Mengabaikan",
+      "Berbicara lembut & sopan",
+      "Berteriak keras"
+    ],
+    "ans": "Berbicara lembut & sopan"
+  },
+  {
+    "id": "ips-046",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🏠",
+    "title": "Alamat Rumah Penting Diingat",
+    "fact": "Menghafal nama jalan dan nomor rumah sendiri penting untuk keselamatan jika suatu saat tersesat.",
+    "q": "Mengapa penting tahu alamat rumah sendiri?",
+    "opts": [
+      "Untuk pamer",
+      "Untuk keselamatan jika tersesat",
+      "Tidak penting"
+    ],
+    "ans": "Untuk keselamatan jika tersesat"
+  },
+  {
+    "id": "ips-047",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🏥",
+    "title": "Puskesmas & Rumah Sakit",
+    "fact": "Jika sakit berat atau butuh imunisasi, kita berkunjung ke puskesmas atau rumah sakit untuk diperiksa dokter.",
+    "q": "Tempat berobat warga di kecamatan adalah?",
+    "opts": [
+      "Stasiun",
+      "Puskesmas",
+      "Terminal"
+    ],
+    "ans": "Puskesmas"
+  },
+  {
+    "id": "ips-048",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🛒",
+    "title": "Pasar Tradisional",
+    "fact": "Di pasar tradisional terjadi jual beli sayur segar, buah, dan bumbu dapur langsung antara penjual dan pembeli.",
+    "q": "Kegiatan menukar uang dengan barang disebut?",
+    "opts": [
+      "Tidur siang",
+      "Olahraga",
+      "Jual beli"
+    ],
+    "ans": "Jual beli"
+  },
+  {
+    "id": "ips-049",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🪙",
+    "title": "Uang Rupiah Indonesia",
+    "fact": "Mata uang resmi negara kita adalah Rupiah. Kita harus menjaga uang kertas agar tidak robek atau dicoret-coret.",
+    "q": "Mata uang resmi Indonesia adalah?",
+    "opts": [
+      "Yen",
+      "Rupiah",
+      "Euro"
+    ],
+    "ans": "Rupiah"
+  },
+  {
+    "id": "ips-050",
+    "level": 1,
+    "category": "Budi Pekerti & Profesi",
+    "e": "🙏",
+    "title": "Toleransi Antar Agama",
+    "fact": "Di Indonesia ada 6 agama resmi yang hidup berdampingan damai. Kita harus saling menghormati teman yang berbeda agama.",
+    "q": "Sikap menghormati perbedaan agama disebut?",
+    "opts": [
+      "Egois",
+      "Permusuhan",
+      "Toleransi"
+    ],
+    "ans": "Toleransi"
+  },
+  {
+    "id": "ips-051",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🍙",
+    "title": "Kerak Telor Khas Betawi",
+    "fact": "Kerak telor adalah makanan khas Jakarta terbuat dari beras ketan, telur bebek, ebi, dan serundeng kelapa gurih.",
+    "q": "Kerak telor adalah kuliner khas kota?",
+    "opts": [
+      "Medan",
+      "Surabaya",
+      "Jakarta (Betawi)"
+    ],
+    "ans": "Jakarta (Betawi)"
+  },
+  {
+    "id": "ips-052",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🍜",
+    "title": "Rawon Hitam dari Jawa Timur",
+    "fact": "Rawon adalah sup daging khas Jawa Timur berkuah hitam unik yang berasal dari bumbu rempah kluwek.",
+    "q": "Warna hitam kuah rawon berasal dari bumbu?",
+    "opts": [
+      "Tinta",
+      "Kopi",
+      "Kluwek"
+    ],
+    "ans": "Kluwek"
+  },
+  {
+    "id": "ips-053",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🍢",
+    "title": "Sate Lilit dari Bali",
+    "fact": "Sate lilit khas Bali terbuat dari ikan cincang berbumbu rempah yang dililitkan pada batang serai harum.",
+    "q": "Tusuk sate lilit Bali biasanya memakai?",
+    "opts": [
+      "Batang serai",
+      "Kawat besi",
+      "Sedotan plastik"
+    ],
+    "ans": "Batang serai"
+  },
+  {
+    "id": "ips-054",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🍲",
+    "title": "Coto Makassar Sulawesi Selatan",
+    "fact": "Coto Makassar adalah soto daging berkuah kental kacang tanah sangrai yang biasa disantap bersama ketupat.",
+    "q": "Coto Makassar berasal dari provinsi?",
+    "opts": [
+      "Aceh",
+      "Bali",
+      "Sulawesi Selatan"
+    ],
+    "ans": "Sulawesi Selatan"
+  },
+  {
+    "id": "ips-055",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🥘",
+    "title": "Ayam Betutu Bali",
+    "fact": "Ayam betutu dimasak perlahan bersama bumbu rempah lengkap yang dibungkus daun pisang hingga sangat harum.",
+    "q": "Makanan khas Bali berbungkus daun pisang ini adalah?",
+    "opts": [
+      "Ayam Betutu",
+      "Pempek",
+      "Gudeg"
+    ],
+    "ans": "Ayam Betutu"
+  },
+  {
+    "id": "ips-056",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🍮",
+    "title": "Serabi Solo & Bandung",
+    "fact": "Serabi adalah kue tradisional dari tepung beras dan santan yang dipanggang di atas wajan tanah liat kecil.",
+    "q": "Bahan dasar kue serabi adalah?",
+    "opts": [
+      "Mie",
+      "Kentang rebus",
+      "Tepung beras & santan"
+    ],
+    "ans": "Tepung beras & santan"
+  },
+  {
+    "id": "ips-057",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🥟",
+    "title": "Siomay & Batagor Bandung",
+    "fact": "Bandung terkenal dengan siomay dan batagor berbahan ikan tenggiri dengan siraman sambal kacang lezat.",
+    "q": "Kota asal batagor dan siomay adalah?",
+    "opts": [
+      "Jayapura",
+      "Bandung",
+      "Makassar"
+    ],
+    "ans": "Bandung"
+  },
+  {
+    "id": "ips-058",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🥗",
+    "title": "Gado-Gado Sayuran Nusantara",
+    "fact": "Gado-gado berisi rebusan sayur segar, tahu, tempe, telur, dan lontong dengan saus kacang gurih.",
+    "q": "Saus utama pada gado-gado adalah?",
+    "opts": [
+      "Saus tomat manis",
+      "Cokelat",
+      "Saus kacang"
+    ],
+    "ans": "Saus kacang"
+  },
+  {
+    "id": "ips-059",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🍚",
+    "title": "Nasi Uduk Gurih",
+    "fact": "Nasi uduk dimasak bersama santan, daun salam, dan serai sehingga aromanya sangat harum untuk sarapan.",
+    "q": "Nasi uduk dimasak dengan tambahan?",
+    "opts": [
+      "Santan dan rempah",
+      "Sirup stroberi",
+      "Teh manis"
+    ],
+    "ans": "Santan dan rempah"
+  },
+  {
+    "id": "ips-060",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🍵",
+    "title": "Wedang Jahe Menghangatkan",
+    "fact": "Wedang jahe adalah minuman tradisional Indonesia dari jahe rebus dan gula merah yang menghangatkan badan.",
+    "q": "Manfaat minum wedang jahe saat hujan adalah?",
+    "opts": [
+      "Menghangatkan badan",
+      "Mendinginkan kepala",
+      "Membuat demam"
+    ],
+    "ans": "Menghangatkan badan"
+  },
+  {
+    "id": "ips-061",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🏡",
+    "title": "Rumah Joglo Jawa Tengah",
+    "fact": "Rumah Joglo adalah rumah adat Jawa dengan atap tinggi berbentuk limasan yang ditopang empat tiang utama soko guru.",
+    "q": "Rumah Joglo berasal dari budaya?",
+    "opts": [
+      "Jawa Tengah & Yogyakarta",
+      "Maluku",
+      "Papua"
+    ],
+    "ans": "Jawa Tengah & Yogyakarta"
+  },
+  {
+    "id": "ips-062",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🏠",
+    "title": "Rumah Tongkonan Toraja",
+    "fact": "Rumah Tongkonan di Sulawesi Selatan memiliki atap melengkung indah menyerupai perahu yang gagah.",
+    "q": "Atap Rumah Tongkonan berbentuk seperti?",
+    "opts": [
+      "Jamur",
+      "Perahu",
+      "Kubah bola"
+    ],
+    "ans": "Perahu"
+  },
+  {
+    "id": "ips-063",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🏘️",
+    "title": "Rumah Lamin Kalimantan Timur",
+    "fact": "Rumah Lamin adalah rumah panggung panjang suku Dayak yang mampu menampung banyak keluarga besar bersama-sama.",
+    "q": "Rumah adat panggung panjang suku Dayak disebut?",
+    "opts": [
+      "Honai",
+      "Rumah Lamin",
+      "Joglo"
+    ],
+    "ans": "Rumah Lamin"
+  },
+  {
+    "id": "ips-064",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🛕",
+    "title": "Rumah Bolon Sumatra Utara",
+    "fact": "Rumah Bolon adalah rumah adat suku Batak dengan hiasan ukiran khas berwarna merah, putih, dan hitam.",
+    "q": "Rumah Bolon berasal dari daerah?",
+    "opts": [
+      "Nusa Tenggara",
+      "Bali",
+      "Sumatra Utara"
+    ],
+    "ans": "Sumatra Utara"
+  },
+  {
+    "id": "ips-065",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🌴",
+    "title": "Pantai Parangtritis Yogyakarta",
+    "fact": "Parangtritis terkenal dengan hamparan pasir luas, ombak Samudra Hindia, dan pemandangan senja keemasan.",
+    "q": "Pantai Parangtritis terletak di provinsi?",
+    "opts": [
+      "DI Yogyakarta",
+      "Riau",
+      "Kalimantan Barat"
+    ],
+    "ans": "DI Yogyakarta"
+  },
+  {
+    "id": "ips-066",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🏔️",
+    "title": "Gunung Bromo Jawa Timur",
+    "fact": "Gunung Bromo terkenal dengan lautan pasir luas dan pemandangan matahari terbit yang memukau wisatawan dunia.",
+    "q": "Gunung Bromo berada di provinsi?",
+    "opts": [
+      "Papua",
+      "Aceh",
+      "Jawa Timur"
+    ],
+    "ans": "Jawa Timur"
+  },
+  {
+    "id": "ips-067",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🌊",
+    "title": "Danau Toba Sumatra Utara",
+    "fact": "Danau Toba adalah danau vulkanik terbesar di Indonesia dengan Pulau Samosir berada di tengah-tengahnya.",
+    "q": "Pulau di tengah Danau Toba bernama?",
+    "opts": [
+      "Pulau Bali",
+      "Pulau Seribu",
+      "Pulau Samosir"
+    ],
+    "ans": "Pulau Samosir"
+  },
+  {
+    "id": "ips-068",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🐠",
+    "title": "Raja Ampat Papua Barat",
+    "fact": "Raja Ampat dikenal memiliki keindahan terumbu karang dan keanekaragaman ikan laut terbaik di dunia.",
+    "q": "Keindahan utama Raja Ampat adalah?",
+    "opts": [
+      "Terumbu karang & laut",
+      "Padang pasir",
+      "Gurun es"
+    ],
+    "ans": "Terumbu karang & laut"
+  },
+  {
+    "id": "ips-069",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🌋",
+    "title": "Candi Borobudur Jawa Tengah",
+    "fact": "Candi Borobudur adalah candi Buddha terbesar di dunia yang dibangun dengan jutaan balok batu andesit tanpa semen.",
+    "q": "Candi Borobudur terletak di provinsi?",
+    "opts": [
+      "Lampung",
+      "Sulawesi Utara",
+      "Jawa Tengah"
+    ],
+    "ans": "Jawa Tengah"
+  },
+  {
+    "id": "ips-070",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🏛️",
+    "title": "Candi Prambanan",
+    "fact": "Candi Prambanan adalah kompleks candi Hindu megah berarsitektur tinggi menjulang di perbatasan Yogyakarta dan Jawa Tengah.",
+    "q": "Candi Prambanan merupakan peninggalan bercorak?",
+    "opts": [
+      "Kayu",
+      "Modern",
+      "Hindu"
+    ],
+    "ans": "Hindu"
+  },
+  {
+    "id": "ips-071",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🗼",
+    "title": "Monas Simbol Jakarta",
+    "fact": "Monumen Nasional (Monas) menjulang setinggi 132 meter dengan lidah api berlapis emas di puncaknya.",
+    "q": "Apa yang ada di puncak Monas?",
+    "opts": [
+      "Lampu merah",
+      "Lidah api berlapis emas",
+      "Kincir angin"
+    ],
+    "ans": "Lidah api berlapis emas"
+  },
+  {
+    "id": "ips-072",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🌉",
+    "title": "Jembatan Ampera Palembang",
+    "fact": "Jembatan Ampera membentang gagah di atas Sungai Musi dan menjadi ikon kebanggaan kota Palembang.",
+    "q": "Sungai besar di bawah Jembatan Ampera adalah?",
+    "opts": [
+      "Sungai Ciliwung",
+      "Sungai Kapuas",
+      "Sungai Musi"
+    ],
+    "ans": "Sungai Musi"
+  },
+  {
+    "id": "ips-073",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🌊",
+    "title": "Sungai Kapuas Terpanjang",
+    "fact": "Sungai Kapuas di Kalimantan Barat adalah sungai terpanjang di Indonesia yang menjadi jalur transportasi air penting.",
+    "q": "Sungai terpanjang di Indonesia adalah?",
+    "opts": [
+      "Sungai kecil desa",
+      "Sungai Kapuas",
+      "Kolam renang"
+    ],
+    "ans": "Sungai Kapuas"
+  },
+  {
+    "id": "ips-074",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🌋",
+    "title": "Gunung Jayawijaya Papua",
+    "fact": "Puncak Jayawijaya di Papua adalah gunung tertinggi di Indonesia yang bahkan memiliki salju abadi di puncaknya.",
+    "q": "Puncak gunung tertinggi di Indonesia berada di?",
+    "opts": [
+      "Jawa",
+      "Bali",
+      "Papua"
+    ],
+    "ans": "Papua"
+  },
+  {
+    "id": "ips-075",
+    "level": 2,
+    "category": "Kuliner & Daerah",
+    "e": "🌺",
+    "title": "Bunga Rafflesia Arnoldii",
+    "fact": "Rafflesia adalah bunga raksasa langka yang tumbuh alami di hutan hujan tropis Bengkulu dan Sumatra.",
+    "q": "Bunga langka raksasa asli Sumatra adalah?",
+    "opts": [
+      "Mawar mini",
+      "Rumput liar",
+      "Rafflesia Arnoldii"
+    ],
+    "ans": "Rafflesia Arnoldii"
+  },
+  {
+    "id": "ips-076",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "👑",
+    "title": "Hari Kemerdekaan 17 Agustus",
+    "fact": "Bangsa Indonesia memproklamasikan kemerdekaan pada tanggal 17 Agustus 1945 yang diperingati meriah setiap tahun.",
+    "q": "Kapan Hari Kemerdekaan Indonesia?",
+    "opts": [
+      "1 Januari 1990",
+      "10 Mei 2000",
+      "17 Agustus 1945"
+    ],
+    "ans": "17 Agustus 1945"
+  },
+  {
+    "id": "ips-077",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🇮🇩",
+    "title": "Arti Warna Bendera Merah Putih",
+    "fact": "Bendera Sang Saka Merah Putih melambangkan warna merah untuk keberanian dan warna putih untuk kesucian hati.",
+    "q": "Apa arti warna putih pada bendera Indonesia?",
+    "opts": [
+      "Kesucian",
+      "Kesedihan",
+      "Ketakutan"
+    ],
+    "ans": "Kesucian"
+  },
+  {
+    "id": "ips-078",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🎵",
+    "title": "Lagu Kebangsaan Indonesia Raya",
+    "fact": "Indonesia Raya diciptakan oleh Wage Rudolf Supratman dan selalu dinyanyikan khidmat saat upacara bendera.",
+    "q": "Siapa pencipta lagu Indonesia Raya?",
+    "opts": [
+      "Diponegoro",
+      "Kartini",
+      "W.R. Supratman"
+    ],
+    "ans": "W.R. Supratman"
+  },
+  {
+    "id": "ips-079",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "👩‍🎓",
+    "title": "R.A. Kartini Pahlawan Emansipasi",
+    "fact": "Raden Ajeng Kartini memperjuangkan hak pendidikan bagi perempuan Indonesia. Hari Kartini diperingati setiap 21 April.",
+    "q": "Tanggal berapa Hari Kartini diperingati?",
+    "opts": [
+      "17 Agustus",
+      "25 Desember",
+      "21 April"
+    ],
+    "ans": "21 April"
+  },
+  {
+    "id": "ips-080",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🗡️",
+    "title": "Pangeran Diponegoro",
+    "fact": "Pangeran Diponegoro adalah pahlawan nasional dari Jawa yang gagah berani memperjuangkan keadilan rakyat.",
+    "q": "Pangeran Diponegoro berjuang di tanah?",
+    "opts": [
+      "Kalimantan",
+      "Jawa",
+      "Papua"
+    ],
+    "ans": "Jawa"
+  },
+  {
+    "id": "ips-081",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🎓",
+    "title": "Ki Hajar Dewantara Bapak Pendidikan",
+    "fact": "Beliau mendirikan sekolah Taman Siswa dan dikenal dengan semboyan Tut Wuri Handayani di dunia pendidikan.",
+    "q": "Julukan Ki Hajar Dewantara adalah?",
+    "opts": [
+      "Bapak Pendidikan Nasional",
+      "Bapak Kereta",
+      "Bapak Laut"
+    ],
+    "ans": "Bapak Pendidikan Nasional"
+  },
+  {
+    "id": "ips-082",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "📚",
+    "title": "Sumpah Pemuda 28 Oktober 1928",
+    "fact": "Pemuda dari seluruh Nusantara bersumpah bertumpah darah satu, berbangsa satu, dan berbahasa satu: Indonesia.",
+    "q": "Kapan Sumpah Pemuda diperingati?",
+    "opts": [
+      "28 Oktober",
+      "15 Juli",
+      "1 Maret"
+    ],
+    "ans": "28 Oktober"
+  },
+  {
+    "id": "ips-083",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🎵",
+    "title": "Gamelan Jawa & Bali",
+    "fact": "Gamelan adalah orkestra alat musik tradisional seperti gong, kendang, dan saron yang dimainkan bersama dengan harmonis.",
+    "q": "Cara memainkan gong gamelan adalah?",
+    "opts": [
+      "Dipukul dengan pemukul lunak",
+      "Digesek",
+      "Ditiup"
+    ],
+    "ans": "Dipukul dengan pemukul lunak"
+  },
+  {
+    "id": "ips-084",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🎸",
+    "title": "Sasando dari Pulau Rote NTT",
+    "fact": "Sasando adalah alat musik petik tradisional unik dari NTT yang memiliki tabung resonansi dari daun lontar.",
+    "q": "Asal daerah alat musik Sasando adalah?",
+    "opts": [
+      "Aceh",
+      "Kalimantan",
+      "Nusa Tenggara Timur (Rote)"
+    ],
+    "ans": "Nusa Tenggara Timur (Rote)"
+  },
+  {
+    "id": "ips-085",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🥁",
+    "title": "Tifa dari Papua & Maluku",
+    "fact": "Tifa adalah alat musik pukul tradisional berbentuk tabung kayu berhias ukiran khas Indonesia Timur.",
+    "q": "Cara memainkan alat musik Tifa adalah?",
+    "opts": [
+      "D petik",
+      "Dipukul",
+      "Ditiup"
+    ],
+    "ans": "Dipukul"
+  },
+  {
+    "id": "ips-086",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🪕",
+    "title": "Kolintang Sulawesi Utara",
+    "fact": "Kolintang adalah alat musik pukul berbahan kayu ringan dari Minahasa yang menghasilkan nada jernih merdu.",
+    "q": "Kolintang berasal dari provinsi?",
+    "opts": [
+      "Sumatra Barat",
+      "Lampung",
+      "Sulawesi Utara"
+    ],
+    "ans": "Sulawesi Utara"
+  },
+  {
+    "id": "ips-087",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "💃",
+    "title": "Tari Kecak dari Bali",
+    "fact": "Tari Kecak dimainkan oleh puluhan penari laki-laki yang duduk melingkar menyerukan bunyi cak dengan kompak.",
+    "q": "Tari Kecak berasal dari pulau?",
+    "opts": [
+      "Bali",
+      "Sumatra",
+      "Kalimantan"
+    ],
+    "ans": "Bali"
+  },
+  {
+    "id": "ips-088",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🦁",
+    "title": "Reog Ponorogo Jawa Timur",
+    "fact": "Reog Ponorogo terkenal dengan topeng singa berhias bulu merak raksasa yang gagah dan penuh seni pertunjukan.",
+    "q": "Asal seni Reog berada di provinsi?",
+    "opts": [
+      "Papua",
+      "Riau",
+      "Jawa Timur"
+    ],
+    "ans": "Jawa Timur"
+  },
+  {
+    "id": "ips-089",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🎭",
+    "title": "Tari Piring Sumatra Barat",
+    "fact": "Penari Tari Piring menari lincah sambil memegang piring keramik di kedua telapak tangan tanpa terjatuh.",
+    "q": "Properti utama Tari Piring adalah?",
+    "opts": [
+      "Piring",
+      "Payung",
+      "Tombak"
+    ],
+    "ans": "Piring"
+  },
+  {
+    "id": "ips-090",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "👗",
+    "title": "Pakaian Adat Kebaya",
+    "fact": "Kebaya adalah busana tradisional perempuan Indonesia yang anggun dan sering dipadukan dengan kain batik atau songket.",
+    "q": "Pasangan bawahan tradisional kebaya biasanya?",
+    "opts": [
+      "Celana renang",
+      "Kain batik atau songket",
+      "Jaket hujan"
+    ],
+    "ans": "Kain batik atau songket"
+  },
+  {
+    "id": "ips-091",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🧵",
+    "title": "Kain Ulos Batak",
+    "fact": "Ulos adalah kain tenun tradisional masyarakat Batak Sumatra Utara yang melambangkan doa dan kasih sayang.",
+    "q": "Kain tenun Ulos berasal dari suku?",
+    "opts": [
+      "Bugis",
+      "Asmat",
+      "Batak"
+    ],
+    "ans": "Batak"
+  },
+  {
+    "id": "ips-092",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "✨",
+    "title": "Songket Palembang",
+    "fact": "Songket adalah kain tenun mewah Palembang yang dihiasi benang emas atau perak berkilauan indah.",
+    "q": "Ciri khas hiasan kain Songket adalah?",
+    "opts": [
+      "Cat air",
+      "Kertas koran",
+      "Benang emas atau perak"
+    ],
+    "ans": "Benang emas atau perak"
+  },
+  {
+    "id": "ips-093",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🧭",
+    "title": "Empat Arah Mata Angin",
+    "fact": "Empat arah mata angin utama adalah Utara, Selatan, Timur, dan Barat untuk membantu membaca peta dan arah perjalanan.",
+    "q": "Matahari terbit dari arah?",
+    "opts": [
+      "Barat",
+      "Timur",
+      "Selatan"
+    ],
+    "ans": "Timur"
+  },
+  {
+    "id": "ips-094",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🗺️",
+    "title": "Simbol Warna Biru di Peta",
+    "fact": "Pada peta geografis, warna biru melambangkan perairan seperti laut, sungai, dan danau, sedangkan hijau melambangkan dataran rendah.",
+    "q": "Warna biru pada peta menunjukkan?",
+    "opts": [
+      "Gunung api",
+      "Perairan / laut",
+      "Jalan raya"
+    ],
+    "ans": "Perairan / laut"
+  },
+  {
+    "id": "ips-095",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🌐",
+    "title": "Garis Khatulistiwa Pontianak",
+    "fact": "Kota Pontianak di Kalimantan Barat dilewati garis khatulistiwa sehingga memiliki Tugu Khatulistiwa yang terkenal.",
+    "q": "Kota Indonesia yang dilalui garis khatulistiwa adalah?",
+    "opts": [
+      "Bandung",
+      "Pontianak",
+      "Denpasar"
+    ],
+    "ans": "Pontianak"
+  },
+  {
+    "id": "ips-096",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🌿",
+    "title": "Rempah Nusantara Cengkih & Pala",
+    "fact": "Sejak zaman dahulu Indonesia terkenal sebagai negeri rempah penghasil cengkih, pala, lada, dan kayu manis.",
+    "q": "Contoh rempah asli Nusantara adalah?",
+    "opts": [
+      "Salju",
+      "Cengkih dan pala",
+      "Plastik"
+    ],
+    "ans": "Cengkih dan pala"
+  },
+  {
+    "id": "ips-097",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🌏",
+    "title": "Negara Tetangga Indonesia",
+    "fact": "Indonesia berbatasan darat langsung dengan Malaysia, Papua Nugini, dan Timor Leste di wilayah kepulauan.",
+    "q": "Salah satu negara tetangga darat Indonesia adalah?",
+    "opts": [
+      "Brasil",
+      "Malaysia",
+      "Mesir"
+    ],
+    "ans": "Malaysia"
+  },
+  {
+    "id": "ips-098",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🕊️",
+    "title": "Kerukunan Bertetangga",
+    "fact": "Menjaga kerukunan dengan tetangga berbeda suku membuat lingkungan kampung aman, damai, dan saling menolong.",
+    "q": "Manfaat hidup rukun bertetangga adalah?",
+    "opts": [
+      "Sering bertengkar",
+      "Lingkungan aman & damai",
+      "Sepi"
+    ],
+    "ans": "Lingkungan aman & damai"
+  },
+  {
+    "id": "ips-099",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🏛️",
+    "title": "Musyawarah untuk Mufakat",
+    "fact": "Saat ada pilihan bersama di kelas, warga Indonesia membiasakan musyawarah atau diskusi santai untuk sepakat bersama.",
+    "q": "Cara mengambil keputusan bersama yang baik adalah?",
+    "opts": [
+      "Musyawarah",
+      "Marah-marah",
+      "Memaksa kehendak"
+    ],
+    "ans": "Musyawarah"
+  },
+  {
+    "id": "ips-100",
+    "level": 3,
+    "category": "Budaya & Peta Nusantara",
+    "e": "🌱",
+    "title": "Cinta Produk Lokal",
+    "fact": "Membeli kerajinan tangan, makanan daerah, dan pakaian buatan pengrajin Indonesia membantu memajukan ekonomi negeri sendiri.",
+    "q": "Manfaat bangga memakai produk lokal adalah?",
+    "opts": [
+      "Boros",
+      "Membantu pengrajin Indonesia",
+      "Membuat sampah"
+    ],
+    "ans": "Membantu pengrajin Indonesia"
   }
 ]

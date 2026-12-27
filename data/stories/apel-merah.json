@@ -34,49 +34,63 @@
       "img": "assets/book_covers/apel-merah.jpg",
       "audio": "",
       "text": "Di di halaman rumah yang cerah, Pohon Apel — pohon apel mungil — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
-      "textEn": "In di halaman rumah yang cerah, Pohon Apel started the day with a warm smile and a curious heart."
+      "textEn": "In di halaman rumah yang cerah, Pohon Apel started the day with a warm smile and a curious heart.",
+      "focusPos": "50% 45%",
+      "focusZoom": 1.0
     },
     {
       "mood": "penasaran",
-      "img": "assets/book_covers/kebun-nenek.jpg",
+      "img": "assets/book_covers/apel-merah.jpg",
       "audio": "",
       "text": "Tiba-tiba, Pohon Apel tumbuh dari satu biji kecil. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
-      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail.",
+      "focusPos": "22% 28%",
+      "focusZoom": 1.28
     },
     {
       "mood": "tegang",
-      "img": "assets/book_covers/lebah-sari.jpg",
+      "img": "assets/book_covers/apel-merah.jpg",
       "audio": "",
       "text": "Namun tidak lama kemudian, musim panas membuat daunnya sedikit haus. Situasi ini membuat Pohon Apel sempat terdiam dan berpikir sejenak.",
-      "textEn": "Soon after, a small challenge appeared. It made Pohon Apel pause and think carefully for a moment."
+      "textEn": "Soon after, a small challenge appeared. It made Pohon Apel pause and think carefully for a moment.",
+      "focusPos": "78% 35%",
+      "focusZoom": 1.26
     },
     {
       "mood": "sedih",
-      "img": "assets/story_imgs/s3_p1.jpg",
+      "img": "assets/book_covers/apel-merah.jpg",
       "audio": "",
       "text": "Pada awalnya, Dina menyiraminya setiap pagi dengan gembira. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
-      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once.",
+      "focusPos": "50% 58%",
+      "focusZoom": 1.32
     },
     {
       "mood": "semangat",
-      "img": "assets/story_imgs/s3_p2.jpg",
+      "img": "assets/book_covers/apel-merah.jpg",
       "audio": "",
       "text": "Lalu teringat sebuah ide baik: kuncup bunga bermekaran menjadi apel merah manis. Semangat Pohon Apel kembali menyala lebih terang!",
-      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!",
+      "focusPos": "32% 72%",
+      "focusZoom": 1.22
     },
     {
       "mood": "ceria",
-      "img": "assets/story_imgs/s3_p3.jpg",
+      "img": "assets/book_covers/apel-merah.jpg",
       "audio": "",
       "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. Dina berbagi apel segar dengan tetangganya dengan penuh tawa dan rasa syukur.",
-      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude.",
+      "focusPos": "72% 68%",
+      "focusZoom": 1.24
     },
     {
       "mood": "hangat",
-      "img": "assets/story_imgs/s3_p4.jpg",
+      "img": "assets/book_covers/apel-merah.jpg",
       "audio": "",
       "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Pohon Apel sebuah pelajaran berharga untuk esok hari.",
-      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow.",
+      "focusPos": "50% 25%",
+      "focusZoom": 1.2
     }
   ]
 }

@@ -358,5 +358,1145 @@
       "Sampah plastik"
     ],
     "ans": "Cahaya matahari & angin"
+  },
+  {
+    "id": "ipa-025",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "👅",
+    "title": "Fungsi Lidah Mengecap Rasa",
+    "fact": "Lidah memiliki bintil pengecap yang mengenali rasa manis, asin, asam, dan pahit pada makanan.",
+    "q": "Rasa gula di lidah adalah?",
+    "opts": [
+      "Asin",
+      "Manis",
+      "Asam"
+    ],
+    "ans": "Manis"
+  },
+  {
+    "id": "ipa-026",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🖐️",
+    "title": "Kulit Merasakan Panas & Dingin",
+    "fact": "Kulit adalah organ terbesar tubuh yang melindungi otot dan merasakan sentuhan halus, kasar, panas, atau dingin.",
+    "q": "Organ tubuh untuk meraba benda disebut?",
+    "opts": [
+      "Rambut",
+      "Tulang",
+      "Kulit"
+    ],
+    "ans": "Kulit"
+  },
+  {
+    "id": "ipa-027",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🦴",
+    "title": "Rangka Menopang Tubuh",
+    "fact": "Tulang yang tersusun rapi membentuk rangka agar kita bisa berdiri tegak, berjalan, dan melindungi organ penting seperti otak.",
+    "q": "Apa fungsi utama tulang rangka?",
+    "opts": [
+      "Membuat suara",
+      "Mencium bau",
+      "Menopang tubuh"
+    ],
+    "ans": "Menopang tubuh"
+  },
+  {
+    "id": "ipa-028",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "❤️",
+    "title": "Jantung Memompa Darah",
+    "fact": "Jantung bekerja tanpa henti seperti pompa untuk mengalirkan darah berisi oksigen ke seluruh tubuh kita.",
+    "q": "Apa tugas utama jantung?",
+    "opts": [
+      "Mencerna nasi",
+      "Menyimpan air",
+      "Memompa darah"
+    ],
+    "ans": "Memompa darah"
+  },
+  {
+    "id": "ipa-029",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🫁",
+    "title": "Paru-Paru untuk Bernapas",
+    "fact": "Saat kita menarik napas, paru-paru menyerap oksigen dari udara segar dan mengeluarkan karbon dioksida.",
+    "q": "Gas sehat yang dihirup paru-paru adalah?",
+    "opts": [
+      "Asap kendaraan",
+      "Oksigen",
+      "Debu"
+    ],
+    "ans": "Oksigen"
+  },
+  {
+    "id": "ipa-030",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🧠",
+    "title": "Otak Pusat Berpikir",
+    "fact": "Otak mengatur semua gerak tubuh, ingatan, perasaan, dan cara kita belajar serta memecahkan masalah.",
+    "q": "Organ tubuh yang mengatur pikiran adalah?",
+    "opts": [
+      "Otak",
+      "Siku",
+      "Lutut"
+    ],
+    "ans": "Otak"
+  },
+  {
+    "id": "ipa-031",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "😴",
+    "title": "Tidur Cukup Membantu Tumbuh",
+    "fact": "Saat tidur malam 8–10 jam, tubuh memperbaiki sel yang lelah dan membantu kita tumbuh tinggi serta bersemangat pagi hari.",
+    "q": "Berapa lama tidur malam ideal anak?",
+    "opts": [
+      "2 jam",
+      "1 jam",
+      "8–10 jam"
+    ],
+    "ans": "8–10 jam"
+  },
+  {
+    "id": "ipa-032",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🧼",
+    "title": "Sabun Menghilangkan Kuman",
+    "fact": "Mencuci tangan dengan sabun dan air mengalir selama 20 detik membantu merontokkan kuman penyebab sakit perut.",
+    "q": "Apa cara terbaik menghilangkan kuman di tangan?",
+    "opts": [
+      "Lap ke baju",
+      "Tiup tangan",
+      "Cuci tangan pakai sabun"
+    ],
+    "ans": "Cuci tangan pakai sabun"
+  },
+  {
+    "id": "ipa-033",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🥕",
+    "title": "Wortel Baik untuk Mata",
+    "fact": "Wortel berwarna oranye kaya vitamin A yang menjaga kesehatan mata agar tetap jernih saat melihat dan membaca.",
+    "q": "Vitamin utama dalam wortel adalah?",
+    "opts": [
+      "Vitamin Z",
+      "Garam",
+      "Vitamin A"
+    ],
+    "ans": "Vitamin A"
+  },
+  {
+    "id": "ipa-034",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🥛",
+    "title": "Kalsium untuk Tulang Kuat",
+    "fact": "Susu, yogurt, dan ikan teri mengandung kalsium yang membantu tulang serta gigi tumbuh padat dan kuat.",
+    "q": "Makanan sumber kalsium yang baik adalah?",
+    "opts": [
+      "Permen kapas",
+      "Susu",
+      "Keripik pedas"
+    ],
+    "ans": "Susu"
+  },
+  {
+    "id": "ipa-035",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🔥",
+    "title": "Sumber Panas dari Api & Matahari",
+    "fact": "Benda yang menghasilkan energi panas disebut sumber panas, misalnya matahari, api kompor, dan setrika listrik.",
+    "q": "Contoh sumber panas alami adalah?",
+    "opts": [
+      "Matahari",
+      "Es batu",
+      "Kertas"
+    ],
+    "ans": "Matahari"
+  },
+  {
+    "id": "ipa-036",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🧊",
+    "title": "Es Mencair Jika Dipanaskan",
+    "fact": "Saat es batu dibiarkan di ruang hangat, es berubah wujud dari benda padat menjadi air cair.",
+    "q": "Perubahan es padat menjadi air disebut?",
+    "opts": [
+      "Menguap",
+      "Membeku",
+      "Mencair"
+    ],
+    "ans": "Mencair"
+  },
+  {
+    "id": "ipa-037",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "💨",
+    "title": "Udara Ada di Sekitar Kita",
+    "fact": "Udara tidak terlihat oleh mata tetapi bisa dirasakan saat angin bertiup atau saat kita mengipas wajah.",
+    "q": "Bagaimana kita membuktikan udara ada?",
+    "opts": [
+      "Merasakan tiupan angin",
+      "Menimbang pelangi",
+      "Melihat warna udara"
+    ],
+    "ans": "Merasakan tiupan angin"
+  },
+  {
+    "id": "ipa-038",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🔊",
+    "title": "Benda Bergetar Menghasilkan Bunyi",
+    "fact": "Saat kita memetik senar gitar atau memukul drum, bendanya bergetar dan menciptakan gelombang bunyi yang terdengar.",
+    "q": "Bunyi berasal dari benda yang?",
+    "opts": [
+      "Diam membeku",
+      "Berwarna biru",
+      "Bergetar"
+    ],
+    "ans": "Bergetar"
+  },
+  {
+    "id": "ipa-039",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "💡",
+    "title": "Lampu Listrik Menerangi Ruang",
+    "fact": "Lampu mengubah energi listrik menjadi cahaya agar kita bisa membaca dan beraktivitas dengan aman di malam hari.",
+    "q": "Energi listrik pada lampu berubah menjadi?",
+    "opts": [
+      "Cahaya",
+      "Es",
+      "Pasir"
+    ],
+    "ans": "Cahaya"
+  },
+  {
+    "id": "ipa-040",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🪞",
+    "title": "Cermin Memantulkan Cahaya",
+    "fact": "Permukaan cermin yang licin dan mengilap memantulkan cahaya dengan rapi sehingga wajah kita terlihat jelas.",
+    "q": "Kenapa kita bisa melihat wajah di cermin?",
+    "opts": [
+      "Cermin memantulkan cahaya",
+      "Cermin berisi air",
+      "Cermin menyerap warna"
+    ],
+    "ans": "Cermin memantulkan cahaya"
+  },
+  {
+    "id": "ipa-041",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🪨",
+    "title": "Batu Termasuk Benda Padat",
+    "fact": "Benda padat memiliki bentuk dan ukuran tetap walau dipindahkan ke wadah lain, contohnya batu, kayu, dan buku.",
+    "q": "Contoh benda padat di kelas adalah?",
+    "opts": [
+      "Air minum",
+      "Udara",
+      "Buku"
+    ],
+    "ans": "Buku"
+  },
+  {
+    "id": "ipa-042",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🥤",
+    "title": "Air Mengikuti Bentuk Wadahnya",
+    "fact": "Benda cair selalu mengalir dari tempat tinggi ke rendah dan bentuknya mengikuti wadah tempat ia dituang.",
+    "q": "Bagaimana bentuk air di dalam gelas?",
+    "opts": [
+      "Selalu bulat",
+      "Mengikuti bentuk gelas",
+      "Selalu kotak"
+    ],
+    "ans": "Mengikuti bentuk gelas"
+  },
+  {
+    "id": "ipa-043",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🎈",
+    "title": "Gas Mengisi Seluruh Ruang",
+    "fact": "Udara di dalam balon adalah benda gas yang menekan ke segala arah sehingga balon mengembang bulat.",
+    "q": "Wujud benda di dalam balon tiup adalah?",
+    "opts": [
+      "Batu",
+      "Padat",
+      "Gas"
+    ],
+    "ans": "Gas"
+  },
+  {
+    "id": "ipa-044",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "⚖️",
+    "title": "Benda Berat vs Ringan",
+    "fact": "Benda besar dan padat seperti batu terasa lebih berat daripada kapas yang ringan dan berongga.",
+    "q": "Mana yang lebih ringan?",
+    "opts": [
+      "Besi",
+      "Batu besar",
+      "Sehelai bulu"
+    ],
+    "ans": "Sehelai bulu"
+  },
+  {
+    "id": "ipa-045",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🍂",
+    "title": "Daun Kering Mengapung di Air",
+    "fact": "Benda yang lebih ringan dari air seperti daun dan gabus akan mengapung, sedangkan batu yang berat akan tenggelam.",
+    "q": "Apa yang terjadi jika batu jatuh ke air?",
+    "opts": [
+      "Tenggelam",
+      "Mengapung tinggi",
+      "Terbang"
+    ],
+    "ans": "Tenggelam"
+  },
+  {
+    "id": "ipa-046",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🌡️",
+    "title": "Termometer Pengukur Suhu",
+    "fact": "Saat demam, suhu tubuh naik. Dokter memakai termometer untuk mengetahui angka panas tubuh secara tepat.",
+    "q": "Alat untuk mengukur suhu tubuh adalah?",
+    "opts": [
+      "Jam dinding",
+      "Penggaris",
+      "Termometer"
+    ],
+    "ans": "Termometer"
+  },
+  {
+    "id": "ipa-047",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🔋",
+    "title": "Baterai Menyimpan Energi",
+    "fact": "Mainan mobil listrik dan senter menyala karena mendapat energi listrik dari baterai yang tersimpan di dalamnya.",
+    "q": "Sumber energi pada senter portabel adalah?",
+    "opts": [
+      "Kain",
+      "Baterai",
+      "Daun"
+    ],
+    "ans": "Baterai"
+  },
+  {
+    "id": "ipa-048",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🌿",
+    "title": "Menanam Pohon Membuat Udara Segar",
+    "fact": "Tumbuhan menyerap udara kotor dan melepaskan oksigen segar sehingga lingkungan terasa sejuk dan nyaman.",
+    "q": "Apa yang dilepaskan pohon ke udara saat siang?",
+    "opts": [
+      "Minyak",
+      "Oksigen",
+      "Asap"
+    ],
+    "ans": "Oksigen"
+  },
+  {
+    "id": "ipa-049",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🧹",
+    "title": "Kebersihan Mencegah Penyakit",
+    "fact": "Rumah yang bersih dan bebas genangan air mencegah nyamuk berkembang biak dan menjaga keluarga tetap sehat.",
+    "q": "Genangan air kotor dapat menjadi sarang?",
+    "opts": [
+      "Nyamuk",
+      "Kelinci",
+      "Kupu-kupu"
+    ],
+    "ans": "Nyamuk"
+  },
+  {
+    "id": "ipa-050",
+    "level": 1,
+    "category": "Tubuh & Alam",
+    "e": "🍎",
+    "title": "Serat Buah Baik untuk Pencernaan",
+    "fact": "Buah seperti apel, pepaya, dan pisang mengandung serat yang membantu perut mencerna makanan dengan lancar.",
+    "q": "Buah yang sangat baik untuk pencernaan adalah?",
+    "opts": [
+      "Pepaya",
+      "Plastik",
+      "Batu kerikil"
+    ],
+    "ans": "Pepaya"
+  },
+  {
+    "id": "ipa-051",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🌻",
+    "title": "Bunga Matahari Menghadap Cahaya",
+    "fact": "Bunga matahari muda selalu bergerak mengikuti arah datangnya cahaya matahari agar tumbuh sehat.",
+    "q": "Ke arah mana bunga matahari menghadap?",
+    "opts": [
+      "Ke dalam tanah",
+      "Cahaya matahari",
+      "Ke bawah batu"
+    ],
+    "ans": "Cahaya matahari"
+  },
+  {
+    "id": "ipa-052",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🌰",
+    "title": "Biji Tumbuh Jadi Tumbuhan Baru",
+    "fact": "Di dalam biji tersimpan calon tumbuhan kecil. Saat disiram air dan terkena tanah lembap, biji akan berkecambah.",
+    "q": "Apa yang dibutuhkan biji agar berkecambah?",
+    "opts": [
+      "Lem kertas",
+      "Air dan tanah lembap",
+      "Besi panas"
+    ],
+    "ans": "Air dan tanah lembap"
+  },
+  {
+    "id": "ipa-053",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🍌",
+    "title": "Tumbuhan Berkembang Biak dengan Tunas",
+    "fact": "Pohon pisang dan bambu menumbuhkan anakan baru bernama tunas tepat di samping batang induknya.",
+    "q": "Contoh tumbuhan bertunas adalah?",
+    "opts": [
+      "Batu karang",
+      "Jamur plastik",
+      "Pisang"
+    ],
+    "ans": "Pisang"
+  },
+  {
+    "id": "ipa-054",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🦇",
+    "title": "Kelelawar Hewan Malam",
+    "fact": "Kelelawar tidur di siang hari dan terbang mencari buah atau serangga di malam hari dengan bantuan pantulan suara.",
+    "q": "Kapan kelelawar aktif mencari makan?",
+    "opts": [
+      "Pagi sekali",
+      "Malam hari",
+      "Tengah hari"
+    ],
+    "ans": "Malam hari"
+  },
+  {
+    "id": "ipa-055",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🦒",
+    "title": "Leher Panjang Jerapah",
+    "fact": "Leher jerapah yang panjang memudahkan mereka menjangkau daun segar di puncak pohon tinggi.",
+    "q": "Apa kegunaan leher panjang jerapah?",
+    "opts": [
+      "Berenang di laut dalam",
+      "Menggali tanah",
+      "Menjangkau daun di pohon tinggi"
+    ],
+    "ans": "Menjangkau daun di pohon tinggi"
+  },
+  {
+    "id": "ipa-056",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🐫",
+    "title": "Punuk Unta Penyimpan Energi",
+    "fact": "Unta hidup di gurun panas. Punuknya menyimpan lemak sebagai cadangan energi saat sulit menemukan makanan.",
+    "q": "Apa yang tersimpan di punuk unta?",
+    "opts": [
+      "Lemak",
+      "Es batu",
+      "Pasir"
+    ],
+    "ans": "Lemak"
+  },
+  {
+    "id": "ipa-057",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🐧",
+    "title": "Penguin Burung yang Pandai Berenang",
+    "fact": "Penguin memiliki sayap berbentuk sirip dan bulu tebal berminyak yang membuatnya hangat dan lincah berenang di air dingin.",
+    "q": "Sayap penguin digunakan untuk?",
+    "opts": [
+      "Berenang",
+      "Memanjat pohon",
+      "Terbang jauh ke awan"
+    ],
+    "ans": "Berenang"
+  },
+  {
+    "id": "ipa-058",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🦉",
+    "title": "Burung Hantu Penglihatan Tajam",
+    "fact": "Burung hantu memiliki mata besar yang mampu melihat jelas di malam hari saat berburu tikus di ladang.",
+    "q": "Kelebihan mata burung hantu adalah?",
+    "opts": [
+      "Hanya melihat warna merah",
+      "Berubah jadi kaca",
+      "Tajam melihat di malam hari"
+    ],
+    "ans": "Tajam melihat di malam hari"
+  },
+  {
+    "id": "ipa-059",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🐜",
+    "title": "Semut Berkomunikasi dengan Antena",
+    "fact": "Semut saling menempelkan antena di kepala untuk berbagi informasi tentang arah makanan dan bahaya.",
+    "q": "Alat komunikasi utama semut adalah?",
+    "opts": [
+      "Gigi taring",
+      "Antena",
+      "Sayap besar"
+    ],
+    "ans": "Antena"
+  },
+  {
+    "id": "ipa-060",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🕷️",
+    "title": "Jaring Laba-Laba yang Kuat",
+    "fact": "Laba-laba memintal benang sutra tipis dari perutnya untuk membuat jaring perangkap serangga kecil.",
+    "q": "Laba-laba membuat jaring untuk?",
+    "opts": [
+      "Menangkap serangga",
+      "Membuat rumah kayu",
+      "Berenang"
+    ],
+    "ans": "Menangkap serangga"
+  },
+  {
+    "id": "ipa-061",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🐌",
+    "title": "Siput Membawa Cangkang",
+    "fact": "Siput memiliki tubuh lunak dan berjalan lambat dengan bantuan otot perut berlendir serta dilindungi cangkang spiral.",
+    "q": "Apa pelindung tubuh lunak siput?",
+    "opts": [
+      "Bulu tebal",
+      "Cangkang",
+      "Duri besi"
+    ],
+    "ans": "Cangkang"
+  },
+  {
+    "id": "ipa-062",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🦎",
+    "title": "Cicak Memutuskan Ekor",
+    "fact": "Saat merasa terancam, cicak bisa memutuskan ekornya agar musuh teralihkan lalu ekor barunya akan tumbuh lagi.",
+    "q": "Mengapa cicak memutuskan ekornya?",
+    "opts": [
+      "Mencari minum",
+      "Menghindari bahaya",
+      "Terbang"
+    ],
+    "ans": "Menghindari bahaya"
+  },
+  {
+    "id": "ipa-063",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🌾",
+    "title": "Rantai Makanan Sederhana",
+    "fact": "Padi dimakan tikus, lalu tikus dimakan ular atau burung hantu. Semua makhluk hidup saling bergantung untuk makan.",
+    "q": "Dalam rantai makanan, tumbuhan berperan sebagai?",
+    "opts": [
+      "Pemakan daging",
+      "Penghasil makanan (produsen)",
+      "Batu"
+    ],
+    "ans": "Penghasil makanan (produsen)"
+  },
+  {
+    "id": "ipa-064",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🐄",
+    "title": "Hewan Herbivora Pemakan Tumbuhan",
+    "fact": "Sapi, kambing, dan kelinci disebut herbivora karena makanannya berasal dari rumput, daun, dan sayuran.",
+    "q": "Contoh hewan pemakan tumbuhan adalah?",
+    "opts": [
+      "Elang",
+      "Singa",
+      "Kambing"
+    ],
+    "ans": "Kambing"
+  },
+  {
+    "id": "ipa-065",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🦁",
+    "title": "Hewan Karnivora Pemakan Daging",
+    "fact": "Singa, harimau, dan buaya disebut karnivora karena mereka memiliki gigi tajam untuk memakan daging.",
+    "q": "Hewan pemakan daging disebut?",
+    "opts": [
+      "Karnivora",
+      "Tumbuhan",
+      "Herbivora"
+    ],
+    "ans": "Karnivora"
+  },
+  {
+    "id": "ipa-066",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🐻",
+    "title": "Hewan Omnivora Pemakan Segalanya",
+    "fact": "Ayam, beruang, dan manusia termasuk omnivora karena dapat memakan makanan dari tumbuhan maupun hewan.",
+    "q": "Ayam memakan biji dan cacing sehingga disebut?",
+    "opts": [
+      "Karnivora murni",
+      "Omnivora",
+      "Benda mati"
+    ],
+    "ans": "Omnivora"
+  },
+  {
+    "id": "ipa-067",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🥚",
+    "title": "Hewan Berkembang Biak dengan Telur",
+    "fact": "Ayam, bebek, burung, penyu, dan ikan berkembang biak dengan bertelur yang menetas setelah dierami atau cukup hangat.",
+    "q": "Contoh hewan yang bertelur adalah?",
+    "opts": [
+      "Bebek",
+      "Kucing",
+      "Sapi"
+    ],
+    "ans": "Bebek"
+  },
+  {
+    "id": "ipa-068",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🐬",
+    "title": "Lumba-Lumba Bernapas dengan Paru-Paru",
+    "fact": "Walau hidup di laut, lumba-lumba adalah mamalia yang sesekali muncul ke permukaan untuk menghirup udara.",
+    "q": "Lumba-lumba bernapas menggunakan?",
+    "opts": [
+      "Insang ikan",
+      "Daun",
+      "Paru-paru"
+    ],
+    "ans": "Paru-paru"
+  },
+  {
+    "id": "ipa-069",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🌴",
+    "title": "Pohon Kelapa Banyak Manfaat",
+    "fact": "Dari akar, batang, daun, hingga buah kelapa semuanya bermanfaat bagi kehidupan manusia di daerah pesisir.",
+    "q": "Bagian kelapa yang diminum airnya adalah?",
+    "opts": [
+      "Bunga layu",
+      "Akar",
+      "Buah"
+    ],
+    "ans": "Buah"
+  },
+  {
+    "id": "ipa-070",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🍄",
+    "title": "Jamur Tumbuh di Tempat Lembap",
+    "fact": "Jamur tidak berwarna hijau dan tidak memasak makanan sendiri. Jamur tumbuh subur di kayu lapuk atau tanah lembap.",
+    "q": "Di mana jamur biasanya tumbuh subur?",
+    "opts": [
+      "Tempat lembap",
+      "Atas api",
+      "Gurun kering panas"
+    ],
+    "ans": "Tempat lembap"
+  },
+  {
+    "id": "ipa-071",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🌊",
+    "title": "Terumbu Karang Rumah Ikan",
+    "fact": "Terumbu karang bukan batu mati melainkan koloni hewan laut kecil yang menjadi rumah dan tempat berlindung bagi ikan.",
+    "q": "Apa fungsi terumbu karang di laut?",
+    "opts": [
+      "Jalan tol mobil",
+      "Sarang burung elang",
+      "Rumah bagi ikan"
+    ],
+    "ans": "Rumah bagi ikan"
+  },
+  {
+    "id": "ipa-072",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🐾",
+    "title": "Kaki Berselaput Bebek",
+    "fact": "Bebek dan angsa memiliki selaput di antara jari kakinya agar mudah mendayung saat berenang di kolam.",
+    "q": "Selaput kaki bebek berguna untuk?",
+    "opts": [
+      "Berenang di air",
+      "Memanjat kaca",
+      "Menggali batu"
+    ],
+    "ans": "Berenang di air"
+  },
+  {
+    "id": "ipa-073",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🦒",
+    "title": "Kamuflase Bunglon",
+    "fact": "Bunglon mampu mengubah warna kulitnya menyesuaikan warna daun atau batang pohon agar tersembunyi dari musuh.",
+    "q": "Kemampuan mengubah warna kulit bunglon disebut?",
+    "opts": [
+      "Erupsi",
+      "Fotosintesis",
+      "Kamuflase"
+    ],
+    "ans": "Kamuflase"
+  },
+  {
+    "id": "ipa-074",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🌱",
+    "title": "Akar Bakau Penahan Ombak",
+    "fact": "Pohon bakau di pinggir pantai memiliki akar kuat yang menahan ombak dan mencegah pengikisan tanah pantai.",
+    "q": "Apa manfaat hutan bakau di pantai?",
+    "opts": [
+      "Mencegah abrasi ombak",
+      "Menghasilkan listrik",
+      "Membuat es"
+    ],
+    "ans": "Mencegah abrasi ombak"
+  },
+  {
+    "id": "ipa-075",
+    "level": 2,
+    "category": "Hewan & Tumbuhan",
+    "e": "🍃",
+    "title": "Pori-Pori Daun Stomata",
+    "fact": "Daun memiliki lubang-lubang sangat kecil bernama stomata untuk keluar masuknya udara saat tumbuhan bernapas.",
+    "q": "Lubang udara kecil pada daun disebut?",
+    "opts": [
+      "Telinga",
+      "Kuku",
+      "Stomata"
+    ],
+    "ans": "Stomata"
+  },
+  {
+    "id": "ipa-076",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "☀️",
+    "title": "Matahari adalah Bintang Terdekat",
+    "fact": "Matahari tampak sangat besar dibanding bintang lain karena jaraknya paling dekat dengan planet bumi kita.",
+    "q": "Matahari sebenarnya termasuk benda langit apa?",
+    "opts": [
+      "Planet",
+      "Awan",
+      "Bintang"
+    ],
+    "ans": "Bintang"
+  },
+  {
+    "id": "ipa-077",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🪐",
+    "title": "Delapan Planet Tata Surya",
+    "fact": "Ada 8 planet yang mengelilingi matahari: Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, dan Neptunus.",
+    "q": "Berapa jumlah planet di tata surya?",
+    "opts": [
+      "8 planet",
+      "3 planet",
+      "20 planet"
+    ],
+    "ans": "8 planet"
+  },
+  {
+    "id": "ipa-078",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🔴",
+    "title": "Planet Merah Bernama Mars",
+    "fact": "Mars dijuluki planet merah karena permukaannya banyak tertutup debu besi yang berwarna kemerahan.",
+    "q": "Planet yang dijuluki planet merah adalah?",
+    "opts": [
+      "Mars",
+      "Jupiter",
+      "Neptunus"
+    ],
+    "ans": "Mars"
+  },
+  {
+    "id": "ipa-079",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🟤",
+    "title": "Jupiter Planet Terbesar",
+    "fact": "Jupiter adalah planet terbesar di tata surya. Ukurannya sangat raksasa hingga bisa memuat lebih dari seribu bumi.",
+    "q": "Planet terbesar di tata surya adalah?",
+    "opts": [
+      "Jupiter",
+      "Merkurius",
+      "Bumi"
+    ],
+    "ans": "Jupiter"
+  },
+  {
+    "id": "ipa-080",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🧭",
+    "title": "Gaya Gravitasi Bumi",
+    "fact": "Gravitasi adalah gaya tarik bumi yang membuat semua benda jatuh ke bawah dan menjaga kita tidak melayang di udara.",
+    "q": "Mengapa apel selalu jatuh ke tanah?",
+    "opts": [
+      "Sihir awan",
+      "Gaya gravitasi bumi",
+      "Ditiup ikan"
+    ],
+    "ans": "Gaya gravitasi bumi"
+  },
+  {
+    "id": "ipa-081",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "💧",
+    "title": "Siklus Air Tidak Pernah Berhenti",
+    "fact": "Air laut menguap, menjadi awan, turun sebagai hujan, mengalir ke sungai, lalu kembali lagi ke laut terus-menerus.",
+    "q": "Air hujan akhirnya mengalir kembali ke mana?",
+    "opts": [
+      "Bulan",
+      "Luar angkasa",
+      "Sungai dan laut"
+    ],
+    "ans": "Sungai dan laut"
+  },
+  {
+    "id": "ipa-082",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🌬️",
+    "title": "Angin Terjadi Karena Perbedaan Udara",
+    "fact": "Udara bergerak dari tempat dingin ke tempat panas. Gerakan udara inilah yang kita rasakan sebagai angin sepoi-sepoi.",
+    "q": "Apa yang dimaksud dengan angin?",
+    "opts": [
+      "Air yang membeku",
+      "Batu yang terbang",
+      "Udara yang bergerak"
+    ],
+    "ans": "Udara yang bergerak"
+  },
+  {
+    "id": "ipa-083",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🔥",
+    "title": "Hati-Hati Energi Listrik",
+    "fact": "Listrik sangat berguna tetapi berbahaya jika disentuh tangan basah. Kita tidak boleh bermain dekat stopkontak terbuka.",
+    "q": "Aturan aman memakai listrik adalah?",
+    "opts": [
+      "Siram dengan air",
+      "Colok pakai sendok logam",
+      "Jangan sentuh dengan tangan basah"
+    ],
+    "ans": "Jangan sentuh dengan tangan basah"
+  },
+  {
+    "id": "ipa-084",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "⚙️",
+    "title": "Pesawat Sederhana Roda",
+    "fact": "Roda pada sepeda, gerobak, dan mobil membantu mengurangi gesekan sehingga benda berat lebih mudah dipindahkan.",
+    "q": "Alat yang memudahkan memindahkan barang berat adalah?",
+    "opts": [
+      "Lem cair",
+      "Roda",
+      "Bantal"
+    ],
+    "ans": "Roda"
+  },
+  {
+    "id": "ipa-085",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🔭",
+    "title": "Teleskop untuk Mengamati Bintang",
+    "fact": "Ilmuwan menggunakan teleskop berlensa besar untuk melihat kawah bulan, planet, dan bintang jauh lebih jelas.",
+    "q": "Alat untuk mengamati benda langit jauh adalah?",
+    "opts": [
+      "Teleskop",
+      "Termometer",
+      "Stetoskop"
+    ],
+    "ans": "Teleskop"
+  },
+  {
+    "id": "ipa-086",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🔬",
+    "title": "Mikroskop Melihat Benda Super Kecil",
+    "fact": "Mikroskop memperbesar gambar benda yang tak terlihat mata telanjang seperti sel daun dan bakteri.",
+    "q": "Kegunaan mikroskop adalah?",
+    "opts": [
+      "Mengukur berat beras",
+      "Melihat benda sangat kecil",
+      "Mendengar lagu"
+    ],
+    "ans": "Melihat benda sangat kecil"
+  },
+  {
+    "id": "ipa-087",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🌊",
+    "title": "Pasang Surut Air Laut",
+    "fact": "Gaya tarik bulan ikut memengaruhi tinggi air laut di bumi sehingga terjadi pasang naik dan surut setiap hari.",
+    "q": "Benda langit yang memengaruhi pasang surut laut adalah?",
+    "opts": [
+      "Bulan",
+      "Awan tipis",
+      "Planet Mars"
+    ],
+    "ans": "Bulan"
+  },
+  {
+    "id": "ipa-088",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🌡️",
+    "title": "Perubahan Musim di Bumi",
+    "fact": "Kemiringan poros bumi saat mengelilingi matahari menyebabkan wilayah subtropis memiliki empat musim berbeda.",
+    "q": "Indonesia beriklim tropis dengan dua musim yaitu?",
+    "opts": [
+      "Musim hujan dan kemarau",
+      "Salju dan gugur",
+      "Semi dan es"
+    ],
+    "ans": "Musim hujan dan kemarau"
+  },
+  {
+    "id": "ipa-089",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🌱",
+    "title": "Kompos dari Sampah Organik",
+    "fact": "Sisa sayur, buah, dan daun kering bisa diolah menjadi pupuk kompos alami yang menyuburkan tanah tanaman.",
+    "q": "Sampah daun kering cocok diolah menjadi?",
+    "opts": [
+      "Pupuk kompos",
+      "Botol plastik",
+      "Kaca"
+    ],
+    "ans": "Pupuk kompos"
+  },
+  {
+    "id": "ipa-090",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "⚡",
+    "title": "Magnet Punya Dua Kutub",
+    "fact": "Setiap magnet memiliki kutub utara dan selatan. Kutub berbeda saling tarik-menarik, kutub sama saling tolak-menolak.",
+    "q": "Apa yang terjadi jika dua kutub magnet sama didekatkan?",
+    "opts": [
+      "Menyala jadi lampu",
+      "Tolak-menolak",
+      "Mencair"
+    ],
+    "ans": "Tolak-menolak"
+  },
+  {
+    "id": "ipa-091",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "📡",
+    "title": "Satelit Membantu Komunikasi",
+    "fact": "Satelit buatan yang mengorbit bumi membantu mengirim sinyal telepon, internet, dan prakiraan cuaca harian.",
+    "q": "Salah satu fungsi satelit cuaca adalah?",
+    "opts": [
+      "Menanam padi",
+      "Memantau awan dan cuaca",
+      "Memasak nasi"
+    ],
+    "ans": "Memantau awan dan cuaca"
+  },
+  {
+    "id": "ipa-092",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🪨",
+    "title": "Fosil Jejak Kehidupan Purba",
+    "fact": "Fosil adalah sisa atau jejak tulang hewan dan tumbuhan purba yang membatu di dalam tanah selama jutaan tahun.",
+    "q": "Sisa tulang dinosaurus yang membatu disebut?",
+    "opts": [
+      "Fosil",
+      "Plastik",
+      "Kertas"
+    ],
+    "ans": "Fosil"
+  },
+  {
+    "id": "ipa-093",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "💡",
+    "title": "Rangkaian Listrik Tertutup",
+    "fact": "Lampu baterai baru bisa menyala jika kabel tersambung rapi membentuk rangkaian tertutup tanpa bagian putus.",
+    "q": "Agar lampu senter menyala, rangkaian listrik harus?",
+    "opts": [
+      "Tertutup (tersambung)",
+      "Terputus",
+      "Dipotong"
+    ],
+    "ans": "Tertutup (tersambung)"
+  },
+  {
+    "id": "ipa-094",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🎵",
+    "title": "Perambatan Bunyi Lewat Benda",
+    "fact": "Bunyi paling cepat merambat melalui benda padat, lebih lambat di air, dan paling lambat di udara.",
+    "q": "Di medium mana bunyi merambat paling cepat?",
+    "opts": [
+      "Tidak ada",
+      "Ruang hampa",
+      "Benda padat"
+    ],
+    "ans": "Benda padat"
+  },
+  {
+    "id": "ipa-095",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "☀️",
+    "title": "Gerhana Matahari",
+    "fact": "Gerhana matahari terjadi saat bulan berada tepat di antara bumi dan matahari sehingga cahaya matahari terhalang sementara.",
+    "q": "Saat gerhana matahari, benda apa yang menghalangi?",
+    "opts": [
+      "Awan kecil",
+      "Bulan",
+      "Bintang jatuh"
+    ],
+    "ans": "Bulan"
+  },
+  {
+    "id": "ipa-096",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🌕",
+    "title": "Gerhana Bulan",
+    "fact": "Gerhana bulan terjadi ketika bumi berada tepat di antara matahari dan bulan sehingga bayangan bumi menutupi bulan.",
+    "q": "Pada gerhana bulan, posisi tengah ditempati?",
+    "opts": [
+      "Roket",
+      "Bumi",
+      "Jupiter"
+    ],
+    "ans": "Bumi"
+  },
+  {
+    "id": "ipa-097",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "💧",
+    "title": "Penyaringan Air Sederhana",
+    "fact": "Air keruh bisa disaring menjadi lebih jernih dengan lapisan pasir halus, kerikil, dan arang aktif.",
+    "q": "Bahan alami untuk menjernihkan air keruh adalah?",
+    "opts": [
+      "Pasir, kerikil, dan arang",
+      "Tinta hitam",
+      "Minyak goreng"
+    ],
+    "ans": "Pasir, kerikil, dan arang"
+  },
+  {
+    "id": "ipa-098",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🌬️",
+    "title": "Menghemat Air & Listrik",
+    "fact": "Mematikan lampu saat siang dan menutup keran saat menyikat gigi membantu menjaga energi dan bumi tetap lestari.",
+    "q": "Contoh perilaku hemat energi di rumah adalah?",
+    "opts": [
+      "Menyalakan semua lampu",
+      "Mematikan lampu saat siang",
+      "Membiarkan keran bocor"
+    ],
+    "ans": "Mematikan lampu saat siang"
+  },
+  {
+    "id": "ipa-099",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🧪",
+    "title": "Asam dan Manis pada Buah",
+    "fact": "Buah jeruk dan lemon terasa asam karena mengandung asam sitrat alami yang juga kaya vitamin C.",
+    "q": "Vitamin tinggi pada jeruk dan lemon adalah?",
+    "opts": [
+      "Zat besi padat",
+      "Vitamin C",
+      "Minyak bumi"
+    ],
+    "ans": "Vitamin C"
+  },
+  {
+    "id": "ipa-100",
+    "level": 3,
+    "category": "Cuaca & Angkasa",
+    "e": "🔥",
+    "title": "Hutan sebagai Paru-Paru Dunia",
+    "fact": "Hutan hujan tropis Indonesia sangat luas dan menghasilkan banyak oksigen sehingga disebut paru-paru dunia.",
+    "q": "Mengapa hutan disebut paru-paru dunia?",
+    "opts": [
+      "Menghasilkan banyak oksigen",
+      "Bentuknya mirip paru-paru",
+      "Berwarna putih"
+    ],
+    "ans": "Menghasilkan banyak oksigen"
   }
 ]

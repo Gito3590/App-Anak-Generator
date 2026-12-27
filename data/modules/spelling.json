@@ -250,5 +250,453 @@
     "e": "🦎",
     "w": "KOMODO",
     "hint": "Kadal raksasa asli Indonesia"
+  },
+  {
+    "id": "sp-037",
+    "level": 1,
+    "e": "☀️",
+    "w": "SORE",
+    "hint": "Waktu sebelum matahari terbenam"
+  },
+  {
+    "id": "sp-038",
+    "level": 1,
+    "e": "🐔",
+    "w": "AYAM",
+    "hint": "Hewan berkokok di pagi hari"
+  },
+  {
+    "id": "sp-039",
+    "level": 1,
+    "e": "🐄",
+    "w": "SAPI",
+    "hint": "Hewan penghasil susu segar"
+  },
+  {
+    "id": "sp-040",
+    "level": 1,
+    "e": "🦌",
+    "w": "RUSA",
+    "hint": "Hewan hutan bertanduk cabang"
+  },
+  {
+    "id": "sp-041",
+    "level": 1,
+    "e": "🏃",
+    "w": "BURU",
+    "hint": "Mengejar sesuatu cepat"
+  },
+  {
+    "id": "sp-042",
+    "level": 1,
+    "e": "🚗",
+    "w": "RODA",
+    "hint": "Lingkaran berputar pada mobil"
+  },
+  {
+    "id": "sp-043",
+    "level": 1,
+    "e": "🔥",
+    "w": "API",
+    "hint": "Panas & terang saat menyala"
+  },
+  {
+    "id": "sp-044",
+    "level": 1,
+    "e": "💧",
+    "w": "AIR",
+    "hint": "Cairan bening untuk minum"
+  },
+  {
+    "id": "sp-045",
+    "level": 1,
+    "e": "🌙",
+    "w": "MALU",
+    "hint": "Perasaan sungkan saat disorot"
+  },
+  {
+    "id": "sp-046",
+    "level": 1,
+    "e": "🍚",
+    "w": "NASI",
+    "hint": "Makanan pokok orang Indonesia"
+  },
+  {
+    "id": "sp-047",
+    "level": 1,
+    "e": "🍰",
+    "w": "KUE",
+    "hint": "Camilan manis saat ulang tahun"
+  },
+  {
+    "id": "sp-048",
+    "level": 1,
+    "e": "🍵",
+    "w": "TEH",
+    "hint": "Minuman hangat dari daun seduh"
+  },
+  {
+    "id": "sp-049",
+    "level": 1,
+    "e": "🧂",
+    "w": "GULA",
+    "hint": "Pemanis alami dari tebu"
+  },
+  {
+    "id": "sp-050",
+    "level": 1,
+    "e": "🎒",
+    "w": "TAS",
+    "hint": "Wadah membawa buku ke sekolah"
+  },
+  {
+    "id": "sp-051",
+    "level": 1,
+    "e": "👟",
+    "w": "KAKI",
+    "hint": "Anggota tubuh untuk berjalan"
+  },
+  {
+    "id": "sp-052",
+    "level": 1,
+    "e": "✋",
+    "w": "JARI",
+    "hint": "Bagian ujung tangan ada lima"
+  },
+  {
+    "id": "sp-053",
+    "level": 1,
+    "e": "🦷",
+    "w": "GIGI",
+    "hint": "Dipakai mengunyah makanan"
+  },
+  {
+    "id": "sp-054",
+    "level": 1,
+    "e": "❤️",
+    "w": "HATI",
+    "hint": "Organ penuh kasih sayang"
+  },
+  {
+    "id": "sp-055",
+    "level": 1,
+    "e": "👨",
+    "w": "BABA",
+    "hint": "Panggilan ayah dalam bahasa lain"
+  },
+  {
+    "id": "sp-056",
+    "level": 1,
+    "e": "🏠",
+    "w": "ATAP",
+    "hint": "Penutup paling atas pada rumah"
+  },
+  {
+    "id": "sp-057",
+    "level": 1,
+    "e": "🪟",
+    "w": "KACA",
+    "hint": "Benda bening pada jendela"
+  },
+  {
+    "id": "sp-058",
+    "level": 2,
+    "e": "🐼",
+    "w": "PANDA",
+    "hint": "Beruang lucu hitam putih"
+  },
+  {
+    "id": "sp-059",
+    "level": 2,
+    "e": "🐑",
+    "w": "DOMBA",
+    "hint": "Hewan berbulu keriting tebal"
+  },
+  {
+    "id": "sp-060",
+    "level": 2,
+    "e": "🦅",
+    "w": "ELANG",
+    "hint": "Burung pemangsa terbang tinggi"
+  },
+  {
+    "id": "sp-061",
+    "level": 2,
+    "e": "🐜",
+    "w": "SEMUT",
+    "hint": "Serangga kecil suka gotong royong"
+  },
+  {
+    "id": "sp-062",
+    "level": 2,
+    "e": "🐝",
+    "w": "LEBAH",
+    "hint": "Serangga penghasil madu manis"
+  },
+  {
+    "id": "sp-063",
+    "level": 2,
+    "e": "🍎",
+    "w": "JAMBU",
+    "hint": "Buah segar berbiji merah atau putih"
+  },
+  {
+    "id": "sp-064",
+    "level": 2,
+    "e": "🍊",
+    "w": "JERUK",
+    "hint": "Buah bundar kaya vitamin C"
+  },
+  {
+    "id": "sp-065",
+    "level": 2,
+    "e": "🌰",
+    "w": "SALAK",
+    "hint": "Buah berkulit sisik cokelat"
+  },
+  {
+    "id": "sp-066",
+    "level": 2,
+    "e": "🥚",
+    "w": "TELUR",
+    "hint": "Lauk bergizi hasil ayam"
+  },
+  {
+    "id": "sp-067",
+    "level": 2,
+    "e": "🥬",
+    "w": "SAYUR",
+    "hint": "Makanan sehat hijau dari kebun"
+  },
+  {
+    "id": "sp-068",
+    "level": 2,
+    "e": "☁️",
+    "w": "ANGIN",
+    "hint": "Udara sepoi yang bergerak"
+  },
+  {
+    "id": "sp-069",
+    "level": 2,
+    "e": "🌊",
+    "w": "OMBAK",
+    "hint": "Gelombang air di tepi pantai"
+  },
+  {
+    "id": "sp-070",
+    "level": 2,
+    "e": "⛰️",
+    "w": "BUKIT",
+    "hint": "Tanah tinggi lebih kecil dari gunung"
+  },
+  {
+    "id": "sp-071",
+    "level": 2,
+    "e": "🏕️",
+    "w": "TENDA",
+    "hint": "Rumah kain saat berkemah"
+  },
+  {
+    "id": "sp-072",
+    "level": 2,
+    "e": "🎶",
+    "w": "MUSIK",
+    "hint": "Alunan nada indah terdengar"
+  },
+  {
+    "id": "sp-073",
+    "level": 2,
+    "e": "🎁",
+    "w": "KADO",
+    "hint": "Hadiah spesial berbungkus pita"
+  },
+  {
+    "id": "sp-074",
+    "level": 2,
+    "e": "⏰",
+    "w": "WAKTU",
+    "hint": "Berjalan terus detik demi detik"
+  },
+  {
+    "id": "sp-075",
+    "level": 2,
+    "e": "🧹",
+    "w": "SAPU",
+    "hint": "Alat pembersih lantai dari ijuk"
+  },
+  {
+    "id": "sp-076",
+    "level": 2,
+    "e": "🧼",
+    "w": "SABUN",
+    "hint": "Membuat tangan wangi bebas kuman"
+  },
+  {
+    "id": "sp-077",
+    "level": 2,
+    "e": "🛏️",
+    "w": "KASUR",
+    "hint": "Tempat empuk untuk tidur malam"
+  },
+  {
+    "id": "sp-078",
+    "level": 2,
+    "e": "🧥",
+    "w": "JAKET",
+    "hint": "Pakaian hangat saat cuaca dingin"
+  },
+  {
+    "id": "sp-079",
+    "level": 3,
+    "e": "🐬",
+    "w": "LUMBA",
+    "hint": "Hewan laut cerdas sahabat pelaut"
+  },
+  {
+    "id": "sp-080",
+    "level": 3,
+    "e": "🐯",
+    "w": "HARIMAU",
+    "hint": "Kucing besar Loreng asal hutan"
+  },
+  {
+    "id": "sp-081",
+    "level": 3,
+    "e": "🐊",
+    "w": "BUAYA",
+    "hint": "Reptil besar hidup di sungai"
+  },
+  {
+    "id": "sp-082",
+    "level": 3,
+    "e": "🪰",
+    "w": "CAPUNG",
+    "hint": "Serangga bersayap tipis suka terbang di sawah"
+  },
+  {
+    "id": "sp-083",
+    "level": 3,
+    "e": "🥭",
+    "w": "MANGGA",
+    "hint": "Buah tropis manis saat matang"
+  },
+  {
+    "id": "sp-084",
+    "level": 3,
+    "e": "🥑",
+    "w": "ALPUKAT",
+    "hint": "Buah hijau lembut cocok untuk jus"
+  },
+  {
+    "id": "sp-085",
+    "level": 3,
+    "e": "🍈",
+    "w": "PEPAYA",
+    "hint": "Buah lembut jingga baik untuk perut"
+  },
+  {
+    "id": "sp-086",
+    "level": 3,
+    "e": "🥕",
+    "w": "WORTEL",
+    "hint": "Sayuran oranye baik untuk mata"
+  },
+  {
+    "id": "sp-087",
+    "level": 3,
+    "e": "🥔",
+    "w": "KENTANG",
+    "hint": "Umbi kuning sumber tenaga"
+  },
+  {
+    "id": "sp-088",
+    "level": 3,
+    "e": "⛰️",
+    "w": "GUNUNG",
+    "hint": "Bentang alam tinggi menjulang"
+  },
+  {
+    "id": "sp-089",
+    "level": 3,
+    "e": "🌊",
+    "w": "LAUTAN",
+    "hint": "Hamparan air asin sangat luas"
+  },
+  {
+    "id": "sp-090",
+    "level": 3,
+    "e": "🏝️",
+    "w": "PULAU",
+    "hint": "Daratan yang dikelilingi air"
+  },
+  {
+    "id": "sp-091",
+    "level": 3,
+    "e": "🌦️",
+    "w": "GERIMIS",
+    "hint": "Hujan rintik-rintik sangat halus"
+  },
+  {
+    "id": "sp-092",
+    "level": 3,
+    "e": "📚",
+    "w": "PERPUSTAKAAN",
+    "hint": "Tempat menyimpan & membaca banyak buku"
+  },
+  {
+    "id": "sp-093",
+    "level": 3,
+    "e": "👨‍⚕️",
+    "w": "DOKTER",
+    "hint": "Pahlawan kesehatan pengobat orang sakit"
+  },
+  {
+    "id": "sp-094",
+    "level": 3,
+    "e": "🧒",
+    "w": "PELAJAR",
+    "hint": "Anak rajin yang menuntut ilmu"
+  },
+  {
+    "id": "sp-095",
+    "level": 3,
+    "e": "✈️",
+    "w": "BANDARA",
+    "hint": "Tempat pesawat lepas landas & mendarat"
+  },
+  {
+    "id": "sp-096",
+    "level": 3,
+    "e": "🚂",
+    "w": "STASIUN",
+    "hint": "Tempat pemberhentian kereta api"
+  },
+  {
+    "id": "sp-097",
+    "level": 3,
+    "e": "🚢",
+    "w": "PELABUHAN",
+    "hint": "Tempat bersandarnya kapal laut"
+  },
+  {
+    "id": "sp-098",
+    "level": 3,
+    "e": "🎨",
+    "w": "PELUKIS",
+    "hint": "Seniman pembuat gambar indah"
+  },
+  {
+    "id": "sp-099",
+    "level": 3,
+    "e": "🏆",
+    "w": "JUARA",
+    "hint": "Pemenang lomba yang berprestasi"
+  },
+  {
+    "id": "sp-100",
+    "level": 1,
+    "e": "🧱",
+    "w": "BATU",
+    "hint": "Benda keras dari alam"
   }
 ]

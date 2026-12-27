@@ -34,63 +34,81 @@
       "img": "assets/book_covers/layar-pinisi.jpg",
       "audio": "",
       "text": "Di di galangan kapal kayu tepi pantai, Raka — cucu pelaut dari Sulawesi Selatan — memulai hari dengan senyum hangat dan hati penuh rasa ingin tahu.",
-      "textEn": "In di galangan kapal kayu tepi pantai, Raka started the day with a warm smile and a curious heart."
+      "textEn": "In di galangan kapal kayu tepi pantai, Raka started the day with a warm smile and a curious heart.",
+      "focusPos": "50% 45%",
+      "focusZoom": 1.0
     },
     {
       "mood": "penasaran",
-      "img": "assets/story_imgs/s1_p5.jpg",
+      "img": "assets/book_covers/layar-pinisi.jpg",
       "audio": "",
       "text": "Tiba-tiba, Raka mengamati perajin menyusun papan perahu Pinisi. Matanya berbinar memperhatikan setiap detail seru di sekitarnya.",
-      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail."
+      "textEn": "Before long, something exciting happened right nearby. Eyes sparkled with curiosity at every little detail.",
+      "focusPos": "22% 28%",
+      "focusZoom": 1.28
     },
     {
       "mood": "tegang",
-      "img": "assets/story_imgs/s1_p6.jpg",
+      "img": "assets/book_covers/layar-pinisi.jpg",
       "audio": "",
       "text": "Namun tidak lama kemudian, ia takjub tidak semua sambungan memakai paku besi. Situasi ini membuat Raka sempat terdiam dan berpikir sejenak.",
-      "textEn": "Soon after, a small challenge appeared. It made Raka pause and think carefully for a moment."
+      "textEn": "Soon after, a small challenge appeared. It made Raka pause and think carefully for a moment.",
+      "focusPos": "78% 35%",
+      "focusZoom": 1.26
     },
     {
       "mood": "sedih",
-      "img": "assets/book_covers/ikan-terumbu.jpg",
+      "img": "assets/book_covers/layar-pinisi.jpg",
       "audio": "",
       "text": "Pada awalnya, Kakek menjelaskan bagaimana layar menangkap angin musim. Rasanya agak sulit jika semua harus dihadapi dengan tergesa-gesa.",
-      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once."
+      "textEn": "At first, it felt a little tricky—especially when trying to rush through everything at once.",
+      "focusPos": "50% 58%",
+      "focusZoom": 1.32
     },
     {
       "mood": "semangat",
-      "img": "assets/book_covers/lentera-laut.jpg",
+      "img": "assets/book_covers/layar-pinisi.jpg",
       "audio": "",
       "text": "Lalu teringat sebuah ide baik: saat perahu meluncur ke laut, seluruh desa bersorak bangga. Semangat Raka kembali menyala lebih terang!",
-      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!"
+      "textEn": "Then came a bright idea to solve it step by step. Courage and excitement lit up again!",
+      "focusPos": "32% 72%",
+      "focusZoom": 1.22
     },
     {
       "mood": "ceria",
-      "img": "assets/book_covers/penyu-tiko.jpg",
+      "img": "assets/book_covers/layar-pinisi.jpg",
       "audio": "",
       "text": "Langkah demi langkah mulai menunjukkan hasil yang menyenangkan. Raka bercita-cita menjaga budaya bahari Indonesia dengan penuh tawa dan rasa syukur.",
-      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude."
+      "textEn": "Step by step, things began working out wonderfully, bringing cheerful smiles and gratitude.",
+      "focusPos": "72% 68%",
+      "focusZoom": 1.24
     },
     {
       "mood": "hangat",
-      "img": "assets/book_covers/komodo-pulau.jpg",
+      "img": "assets/book_covers/layar-pinisi.jpg",
       "audio": "",
       "text": "Semua yang terlibat merasa lega dan bangga. Pengalaman hari ini mengajarkan Raka sebuah pelajaran berharga untuk esok hari.",
-      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow."
+      "textEn": "Everyone felt proud and relieved. Today's adventure taught a gentle lesson to carry forward tomorrow.",
+      "focusPos": "50% 25%",
+      "focusZoom": 1.2
     },
     {
       "mood": "penasaran",
-      "img": "assets/story_imgs/s1_p1.jpg",
+      "img": "assets/book_covers/layar-pinisi.jpg",
       "audio": "",
       "text": "Sorenya, Raka menceritakan kembali kisah seru itu sambil menggambar momen favoritnya di buku catatan.",
-      "textEn": "That afternoon, Raka retold the whole adventure while sketching the favorite moment in a notebook."
+      "textEn": "That afternoon, Raka retold the whole adventure while sketching the favorite moment in a notebook.",
+      "focusPos": "28% 52%",
+      "focusZoom": 1.18
     },
     {
       "mood": "hangat",
-      "img": "assets/story_imgs/s1_p2.jpg",
+      "img": "assets/book_covers/layar-pinisi.jpg",
       "audio": "",
       "text": "Saat langit berubah pastel lembut, Raka tersenyum tenang mengetahui setiap tantangan selalu bisa diatasi dengan hati yang baik dan pikiran yang terbuka.",
-      "textEn": "As the sky softened into gentle pastels, Raka smiled knowing every challenge can be met with kindness and curiosity."
+      "textEn": "As the sky softened into gentle pastels, Raka smiled knowing every challenge can be met with kindness and curiosity.",
+      "focusPos": "50% 50%",
+      "focusZoom": 1.02
     }
   ]
 }
