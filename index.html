@@ -9,9 +9,99 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
+/* ============================================================
+   6 SISTEM UI/UX SIAP PAKAI
+   1. /spacingsystem  2. /typestyle  3. /semanticcolor
+   4. /visualhierarchy 5. /thumbzone  6. /microinteraction
+   ============================================================ */
+:root {
+  /* 1. Spacing System (kelipatan 4px / 8px) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+
+  /* 2. Type Style (skala font konsisten) */
+  --fs-xs: 11.5px;
+  --fs-sm: 12.5px;
+  --fs-base: 14px;
+  --fs-md: 15px;
+  --fs-lg: 17px;
+
+  /* 3. Semantic Color (warna fungsi sistem) */
+  --sem-primary: #4338ca;
+  --sem-primary-soft: #eef2ff;
+  --sem-primary-border: #c7d2fe;
+  --sem-success: #047857;
+  --sem-success-soft: #ecfdf5;
+  --sem-success-border: #a7f3d0;
+  --sem-warning: #b45309;
+  --sem-warning-soft: #fffbeb;
+  --sem-danger: #b91c1c;
+  --sem-danger-soft: #fef2f2;
+  --sem-danger-border: #fecaca;
+
+  /* 5 & 6. Thumb Zone & Motion Curve */
+  --tap-min: 44px;
+  --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 4. Visual Hierarchy (kartu aktif lebih menonjol) */
+.card {
+  padding: var(--sp-5);
+  border: 1px solid rgba(24, 24, 27, 0.09);
+  box-shadow: 0 2px 6px -2px rgba(24, 24, 27, 0.05);
+  transition: box-shadow 0.22s var(--ease-ui), border-color 0.22s var(--ease-ui);
+}
+.card:focus-within {
+  border-color: rgba(24, 24, 27, 0.18);
+  box-shadow: 0 10px 26px -14px rgba(24, 24, 27, 0.16);
+}
+
+/* Angka/badge selalu sejajar rapi */
+.badge, .count, .stat {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 5. Thumb Zone & Safe Area HP */
+.btn, .input, .select, .tab {
+  min-height: var(--tap-min);
+  transition: transform 0.14s var(--ease-ui), background 0.18s var(--ease-ui), border-color 0.18s var(--ease-ui);
+}
+.mobile-bar {
+  padding: 10px var(--sp-4) calc(10px + env(safe-area-inset-bottom, 0px));
+  gap: var(--sp-2);
+}
+
+/* 6. Microinteraction & Aksesibilitas */
+.btn:active, .tab:active {
+  transform: scale(0.975);
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2.5px solid var(--sem-primary);
+  outline-offset: 2px;
+}
     :root {
-      --bg-cream: #faf8ff;
-      --ink: #2e1065;
+      --bg-cream: #fafafa;
+      --ink: #18181b;
+    }
+    /* Crisp, accessible microinteractions across web app controls (non-print) */
+    @media screen {
+      button, select, input[type="text"], input[type="number"] {
+        transition: transform 0.14s var(--ease-ui), background-color 0.18s var(--ease-ui), border-color 0.18s var(--ease-ui);
+      }
+      button:active {
+        transform: scale(0.975);
+      }
+      .tabular-nums, [id*="Star"], [id*="Count"], [id*="Badge"] {
+        font-variant-numeric: tabular-nums;
+      }
     }
     * { box-sizing: border-box; }
     body {
@@ -2748,7 +2838,7 @@
               }">📚 Rak Cerita (${allCatalog.length} Buku)</button>
               <button type="button" id="btnStorySubCreate" class="px-3.5 py-1.5 rounded-xl text-xs font-bold transition ${
                 learnState.storySubMode === "create" ? "bg-gradient-to-r from-pink-500 to-violet-600 text-white shadow-sm" : "bg-pink-50 text-pink-700 hover:bg-pink-100 border border-pink-200"
-              }">✍️ Buat Cerita Sendiri (AI / Manual)</button>
+              }">✍️ Buat Cerita Sendiri (AI / Manual) <span class="ml-1 px-1.5 py-0.5 rounded-full bg-amber-300 text-amber-950 text-[9px] font-black tracking-wide align-middle">BETA</span></button>
             </div>
           `;
 
@@ -2803,6 +2893,10 @@
               <div class="max-w-2xl mx-auto">
                 ${subBar}
                 <div class="space-y-4">
+                  <div class="bg-amber-50 border border-amber-200 rounded-2xl px-3.5 py-2.5 text-[11px] text-amber-900 font-medium flex items-start gap-2">
+                    <span class="px-1.5 py-0.5 rounded-md bg-amber-300 text-amber-950 text-[9px] font-black shrink-0 mt-0.5">BETA</span>
+                    <span>Fitur eksperimental — bisa dicoba gratis sambil terus kami sempurnakan agar langkahnya makin simpel di update berikutnya.</span>
+                  </div>
                   <div class="bg-gradient-to-br from-purple-50 via-white to-pink-50 border-2 border-purple-200 rounded-3xl p-4 space-y-3">
                     <div>
                       <h4 class="font-fredoka text-sm font-bold text-[#2e1065]">✨ Bikin Otomatis dengan Gemini / ChatGPT</h4>
